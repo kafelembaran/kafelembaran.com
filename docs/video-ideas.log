@@ -164,3 +164,15 @@ POSTED
      partners incl. Malaysia; AI wealth fund study (Dialog Negara 25 Nov); power disruption 4 Kelana Jaya LRT
      stations + free shuttle buses (25 Nov); PM backs mental health in school curriculum (25 Nov).
    Engagement: ends with "Berapa penjodoh bilangan anda jumpa?" -> answer in pinned comment.
+
+11. Komputer kuantum? / Kenapa Malaysia tergesa-gesa (quantum-safe migration, Malaysia angle)
+   Status:   VIDEO v1 rendered 30 Nov, 2:20 (voice 2:29 raw). New panels rsa / qubits (log scale) / harvest in panels.py.
+             Awaiting user review. Forced alignment failed on this voice (pocketsphinx returned None); DP alignment used, key-word triggers checked with whisper.
+             TTS style got an extra Malay-R line after the user heard pelat R.
+             Not political, not finance -> TikTok WITH book + Shopee Video. Book: AI Untuk Pemula (weak fit; swap if user has a better link).
+   Facts: RSA = factoring product of two big primes; Shor 1994; qubit estimates 1 billion (2012) -> 20M/8 h (Gidney+Ekera 2019)
+     -> under 1M noisy qubits, under a week (Gidney, Google, May 2025); today's accurate machines ~100-1000 qubits;
+     harvest now, decrypt later; NIST FIPS 203/204/205 (Aug 2024), IR 8547 deprecate 2030 / disallow 2035;
+     past migrations 10+ years. Malaysia: Fahmi 9 Nov (fast-track quantum-resistant encryption; MCMC with MKN, NACSA, telcos);
+     National Science Council (PM) on quantum 24 Nov; UTeM first quantum computing degree.
+   Hook links back to the Riemann episode (15k views).

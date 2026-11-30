@@ -1,0 +1,335 @@
+{
+ "slug": "kafelembaran-komputer-kuantum",
+ "date": "2026-11-30",
+ "style": "kopitiam",
+ "title": [
+  "Komputer kuantum?",
+  "Kenapa Malaysia tergesa-gesa"
+ ],
+ "book": {
+  "title": "AI Untuk Pemula",
+  "slip_lines": [
+   "AI Untuk",
+   "Pemula"
+  ],
+  "author": "The Patriots",
+  "shopee": "https://s.shopee.com.my/30pm8FUcWl"
+ },
+ "say_as": {
+  "Shor": "Shor",
+  "NIST": "nist",
+  "NACSA": "nak-sa",
+  "UTeM": "yu-tem"
+ },
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Nak faham teknologi yang sedang mengubah dunia? Baca A I Untuk Pemula, terbitan The Patriots. Link kat bio.",
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kata laluan bank",
+    "sub": "selamat?"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Bukti Riemann: tidak",
+     "Komputer kuantum: mungkin"
+    ]
+   },
+   "say": [
+    "Dalam video Hipotesis Riemann, saya kata bukti itu tak akan pecahkan kata laluan bank anda.",
+    "Tapi ada satu mesin yang mungkin boleh... komputer kuantum."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "RSA",
+    "sub": "kunci data bank anda"
+   },
+   "panel": {
+    "type": "rsa",
+    "mul_at": 9.0,
+    "rev_at": 13.3
+   },
+   "say": [
+    "Mula dengan kunci.",
+    {
+     "say": "Bila anda log masuk bank, data anda dikunci dengan kaedah bernama R S A.",
+     "show": "Bila anda log masuk bank, data anda dikunci dengan kaedah bernama RSA."
+    },
+    "Ambil dua nombor perdana yang sangat besar, darabkan.",
+    "Mendarab itu mudah.",
+    "Tapi kalau diberi hasilnya sahaja, untuk cari semula dua nombor asal itu... komputer biasa perlukan berbilion tahun."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "1994",
+    "sub": "algoritma Peter Shor"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Komputer kuantum",
+     "boleh buat dengan pantas"
+    ]
+   },
+   "say": [
+    {
+     "say": "Tahun sembilan belas sembilan puluh empat, Peter Shor tunjukkan, komputer kuantum boleh buat kerja ini dengan pantas.",
+     "show": "Tahun 1994, Peter Shor tunjukkan, komputer kuantum boleh buat kerja ini dengan pantas."
+    },
+    "Masalahnya, mesin itu perlu sangat besar."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "1 juta",
+    "sub": "qubit untuk pecah RSA"
+   },
+   "panel": {
+    "type": "qubits",
+    "at": [
+     3.5,
+     6.2,
+     9.7
+    ],
+    "today_at": 14.8
+   },
+   "say": [
+    "Lihat bagaimana anggarannya jatuh.",
+    {
+     "say": "Tahun dua ribu dua belas, perlu satu bilion kiu-bit.",
+     "show": "Tahun 2012, perlu 1 bilion qubit."
+    },
+    {
+     "say": "Tahun dua ribu sembilan belas, dua puluh juta.",
+     "show": "Tahun 2019, 20 juta."
+    },
+    {
+     "say": "Mei tahun lepas, Google kata... kurang daripada satu juta, dalam masa kurang seminggu.",
+     "show": "Mei 2025, Google kata... kurang daripada 1 juta, dalam masa kurang seminggu."
+    },
+    {
+     "say": "Mesin hari ini? Yang cukup tepat, cuma ratusan hingga seribu kiu-bit.",
+     "show": "Mesin hari ini? Yang cukup tepat, cuma ratusan hingga 1,000 qubit."
+    },
+    "Masih jauh."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kenapa tergesa-gesa?",
+    "sub": "mesin belum wujud"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Mesin belum wujud.",
+     "Kenapa sekarang?"
+    ]
+   },
+   "say": [
+    "Jadi kenapa Malaysia tergesa-gesa?",
+    {
+     "say": "Hirup kopi dulu...",
+     "sfx_after": "ahh_A"
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Curi sekarang",
+    "sub": "buka kemudian"
+   },
+   "panel": {
+    "type": "harvest",
+    "store_at": 4.2,
+    "open_at": 7.2
+   },
+   "say": [
+    "Sebabnya, ada taktik bernama curi sekarang, buka kemudian.",
+    {
+     "say": "Data yang disulitkan hari ini boleh dicuri dan disimpan... lalu dibuka sepuluh tahun lagi, bila mesinnya sudah ada.",
+     "show": "Data yang disulitkan hari ini boleh dicuri dan disimpan... lalu dibuka 10 tahun lagi, bila mesinnya sudah ada."
+    },
+    "Rekod perubatan, rahsia negara, kontrak... semuanya masih penting ketika itu."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "10+ tahun",
+    "sub": "untuk tukar kunci"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Tukar kunci",
+     "bukan kerja sehari"
+    ]
+   },
+   "say": [
+    "Dan menukar kunci bukan kerja sehari.",
+    {
+     "say": "Pertukaran seperti ini biasanya ambil lebih sepuluh tahun.",
+     "show": "Pertukaran seperti ini biasanya ambil lebih 10 tahun."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "2035",
+    "sub": "RSA dilarang (NIST)"
+   },
+   "panel": {
+    "type": "timeline",
+    "start": 2024,
+    "end": 2035,
+    "ticks": [
+     2030
+    ],
+    "left": "Kunci baru",
+    "right": "RSA dilarang",
+    "caption": "{n} tahun untuk bertukar"
+   },
+   "say": [
+    {
+     "say": "Sebab itu NIST di Amerika sudah terbitkan piawaian kunci baharu pada tahun dua ribu dua puluh empat.",
+     "show": "Sebab itu NIST di Amerika sudah terbitkan piawaian kunci baharu pada tahun 2024."
+    },
+    {
+     "say": "R S A dijadual dihentikan menjelang dua ribu tiga puluh, dan dilarang sepenuhnya pada dua ribu tiga puluh lima.",
+     "show": "RSA dijadual dihentikan menjelang 2030, dan dilarang sepenuhnya pada 2035."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "9 Nov",
+    "sub": "Fahmi Fadzil, Menteri Komunikasi"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Penyulitan tahan kuantum",
+     "MCMC + MKN + NACSA + telko"
+    ]
+   },
+   "say": [
+    {
+     "say": "Malaysia pula? Sembilan November, Menteri Komunikasi Fahmi Fadzil kata kerajaan sedang menimbang untuk mempercepatkan penyulitan tahan kuantum.",
+     "show": "Malaysia pula? 9 November, Menteri Komunikasi Fahmi Fadzil kata kerajaan sedang menimbang untuk mempercepatkan penyulitan tahan kuantum."
+    },
+    "M C M C akan berbincang dengan Majlis Keselamatan Negara, NACSA dan syarikat telekomunikasi."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Majlis Sains Negara",
+    "sub": "teknologi kuantum"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "UTeM: ijazah kuantum",
+     "pertama di Malaysia"
+    ]
+   },
+   "say": [
+    {
+     "say": "Dua puluh empat November, Majlis Sains Negara yang dipengerusikan Perdana Menteri membincangkan teknologi kuantum.",
+     "show": "24 November, Majlis Sains Negara yang dipengerusikan Perdana Menteri membincangkan teknologi kuantum."
+    },
+    "Dan UTeM kini menawarkan ijazah pengkomputeran kuantum pertama di negara ini."
+   ]
+  },
+  {
+   "head": {
+    "kind": "stamp",
+    "text": "SELAMAT",
+    "sub": "buat masa ini"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Hari ini: selamat",
+     "Tukar kunci: mula sekarang"
+    ]
+   },
+   "say": [
+    "Jadi... akaun bank anda selamat hari ini.",
+    "Tapi kerja menukar kunci perlu bermula sekarang, supaya siap sebelum mesin itu tiba."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan untuk anda",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Data apa perlu rahsia",
+     "10 tahun lagi?"
+    ]
+   },
+   "say": [
+    "Soalan untuk anda.",
+    {
+     "say": "Data apa yang anda mahu kekal rahsia sepuluh tahun lagi? Tulis di komen.",
+     "show": "Data apa yang anda mahu kekal rahsia 10 tahun lagi? Tulis di komen."
+    }
+   ]
+  }
+ ],
+ "sources": [
+  "https://blog.google/security/tracking-cost-of-quantum-factori/",
+  "https://arxiv.org/abs/2505.15917",
+  "https://www.entrust.com/blog/2024/12/nists-urgent-call-deprecating-traditional-crypto-by-2030",
+  "https://www.thevibes.com/articles/news/129334/malaysia-considers-fast-tracking-quantum-migration-to-strengthen-national-data-security",
+  "https://www.nst.com.my/news/nation/2026/11/1585044/malaysia-steps-focus-quantum-technology-regenerative-medicine",
+  "https://www.thestar.com.my/news/nation/2026/07/29/utem-is-first-m039sian-uni-to-offer-degree-in-quantum-computing-technology"
+ ],
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "post": {
+  "caption": "Komputer kuantum? Kenapa Malaysia tergesa-gesa. Diterangkan di antara dua hirupan kopi ☕\n\nKunci RSA yang melindungi data bank bergantung pada sukarnya mencari semula dua nombor perdana besar daripada hasil darabnya. Pada 1994, Peter Shor tunjukkan komputer kuantum boleh buat kerja ini dengan pantas. Anggaran qubit yang diperlukan untuk pecahkan RSA-2048 jatuh dari 1 bilion (2012) ke 20 juta (2019) dan kurang daripada 1 juta (Google, Mei 2025). Mesin yang cukup tepat hari ini baru ratusan hingga seribu qubit.\n\nKenapa bersiap sekarang? Taktik curi sekarang, buka kemudian, dan pertukaran kunci biasanya ambil lebih 10 tahun. NIST terbitkan piawaian kunci baharu pada 2024; RSA dijadual dihentikan menjelang 2030 dan dilarang pada 2035. Di Malaysia, Menteri Komunikasi Fahmi Fadzil (9 Nov) kata kerajaan menimbang untuk mempercepatkan penyulitan tahan kuantum, MCMC akan berbincang dengan MKN, NACSA dan syarikat telko. Majlis Sains Negara turut bincang teknologi kuantum, dan UTeM tawarkan ijazah pengkomputeran kuantum pertama di negara ini.\n\nAkaun bank anda selamat hari ini. Data apa yang anda mahu kekal rahsia 10 tahun lagi? Tulis di komen.\n\nBuku: AI Untuk Pemula, The Patriots. Link kat bio (link affiliate).\n\nSumber: Gidney, How to factor 2048 bit RSA integers with less than a million noisy qubits (Google Quantum AI, 2025); NIST IR 8547 (2024); The Vibes, 9 Nov 2026; New Straits Times, 24 Nov 2026; The Star, 29 Jul 2026.\nSuara dijana AI.",
+  "caption_nobook": "Komputer kuantum? Kenapa Malaysia tergesa-gesa. Diterangkan di antara dua hirupan kopi ☕\n\nKunci RSA yang melindungi data bank bergantung pada sukarnya mencari semula dua nombor perdana besar daripada hasil darabnya. Pada 1994, Peter Shor tunjukkan komputer kuantum boleh buat kerja ini dengan pantas. Anggaran qubit yang diperlukan untuk pecahkan RSA-2048 jatuh dari 1 bilion (2012) ke 20 juta (2019) dan kurang daripada 1 juta (Google, Mei 2025). Mesin yang cukup tepat hari ini baru ratusan hingga seribu qubit.\n\nKenapa bersiap sekarang? Taktik curi sekarang, buka kemudian, dan pertukaran kunci biasanya ambil lebih 10 tahun. NIST terbitkan piawaian kunci baharu pada 2024; RSA dijadual dihentikan menjelang 2030 dan dilarang pada 2035. Di Malaysia, Menteri Komunikasi Fahmi Fadzil (9 Nov) kata kerajaan menimbang untuk mempercepatkan penyulitan tahan kuantum, MCMC akan berbincang dengan MKN, NACSA dan syarikat telko. Majlis Sains Negara turut bincang teknologi kuantum, dan UTeM tawarkan ijazah pengkomputeran kuantum pertama di negara ini.\n\nAkaun bank anda selamat hari ini. Data apa yang anda mahu kekal rahsia 10 tahun lagi? Tulis di komen.\n\nSumber: Gidney, How to factor 2048 bit RSA integers with less than a million noisy qubits (Google Quantum AI, 2025); NIST IR 8547 (2024); The Vibes, 9 Nov 2026; New Straits Times, 24 Nov 2026; The Star, 29 Jul 2026.\nSuara dijana AI.",
+  "hashtags": [
+   "duahirupankopi",
+   "kafelembaran",
+   "komputerkuantum",
+   "quantumcomputing",
+   "keselamatansiber",
+   "sains",
+   "teknologi",
+   "bukumalaysia"
+  ],
+  "youtube_title": "Komputer kuantum? Kenapa Malaysia tergesa-gesa | Dua Hirupan Kopi",
+  "youtube_tags": [
+   "komputer kuantum",
+   "quantum computing",
+   "RSA",
+   "post-quantum",
+   "NIST",
+   "NACSA",
+   "MCMC",
+   "UTeM",
+   "keselamatan siber"
+  ],
+  "category": "EDUCATION",
+  "political": false
+ },
+ "shopee_caption": "Komputer kuantum boleh pecahkan kunci data bank? Kenapa Malaysia bersiap sekarang. Nak faham teknologi yang mengubah dunia, baca AI Untuk Pemula."
+}

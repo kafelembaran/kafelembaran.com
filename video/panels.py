@@ -601,3 +601,85 @@ MATHS_TYPES.update({"foil", "freqscale", "standing", "eye"})
 _info_maths_prev4 = info_maths
 def info_maths(P, age):
     return info_hantu(P, age) if P["type"] in {"foil", "freqscale", "standing", "eye"} else _info_maths_prev4(P, age)
+
+# ---------------- added 30 Nov 2026: quantum episode (rsa, qubits, harvest) ----------------
+def info_kuantum(P, age):
+    t = P["type"]; im = Image.new("RGBA", (CW, CH), PANEL_BG); d = ImageDraw.Draw(im)
+    fi = lambda s, w=700: F(FONTMAP.get("inter", "inter"), s, w)
+    fa = lambda s: F(FONTMAP.get("anton", "anton"), s)
+    if t == "rsa":
+        # {"type":"rsa","mul_at":a,"rev_at":b}  p x q -> N easy (gold), N -> p x q hard (red)
+        ma, ra = P.get("mul_at", 0.5), P.get("rev_at", 99)
+        q1 = ease_out((age - ma) / 0.8) if age > ma else 0
+        y1, y2 = 150, 380
+        d.text((160, y1), "p × q", font=fa(92), fill=FG if q1 else MUTED, anchor="mm")
+        if q1:
+            x0, x1 = 300, 300 + 300 * q1
+            d.line([(x0, y1), (x1, y1)], fill=FG, width=10); d.polygon([(x1 + 22, y1), (x1 - 6, y1 - 20), (x1 - 6, y1 + 20)], fill=FG)
+            if q1 > 0.95:
+                d.text((800, y1), "N", font=fa(110), fill=FG, anchor="mm")
+                d.text((450, y1 - 60), "mudah", font=fi(52, 800), fill=FG, anchor="mm")
+        if age > ra:
+            q2 = ease_out((age - ra) / 0.8)
+            d.text((800, y2), "N", font=fa(110), fill=FG, anchor="mm")
+            x0, x1 = 660, 660 - 300 * q2
+            d.line([(x0, y2), (x1, y2)], fill=RED, width=10); d.polygon([(x1 - 22, y2), (x1 + 6, y2 - 20), (x1 + 6, y2 + 20)], fill=RED)
+            if q2 > 0.95:
+                d.text((160, y2), "p × q ?", font=fa(92), fill=RED, anchor="mm")
+                d.text((510, y2 + 75), "berbilion tahun", font=fi(52, 800), fill=RED, anchor="mm")
+    elif t == "qubits":
+        # {"type":"qubits","at":[t2012,t2019,t2025],"today_at":t}  log-scale bars, 100 .. 1e9 qubits
+        rows = [("2012", 1e9, "1 bilion"), ("2019", 2e7, "20 juta"), ("2025", 1e6, "1 juta")]
+        at = P.get("at") or [0.5, 2.0, 3.5]; L, R = 170, CW - 40; lo, hi = 2, 9
+        X = lambda v: L + (R - L) * (math.log10(v) - lo) / (hi - lo)
+        top, rh = 20, 115
+        for i, (yr, v, lab) in enumerate(rows):
+            y = top + i * rh + rh / 2; q = ease_out((age - at[i]) / 0.7) if age > at[i] else 0
+            d.text((10, y), yr, font=fi(52, 800), fill=FG if q else DIM, anchor="lm")
+            d.rounded_rectangle([L, y - 26, R, y + 26], radius=20, fill=DIM)
+            if q:
+                xe = L + (X(v) - L) * q
+                d.rounded_rectangle([L, y - 26, max(L + 40, xe), y + 26], radius=20, fill=FG)
+                if q > 0.9:
+                    tw = text_w(fi(46, 800), lab)
+                    if xe - L > tw + 40: d.text((xe - 18, y), lab, font=fi(46, 800), fill=INK_ON, anchor="rm")
+                    else: d.text((xe + 14, y), lab, font=fi(46, 800), fill=FG, anchor="lm")
+        ya = top + 3 * rh + 30
+        d.line([(L, ya), (R, ya)], fill=MUTED, width=3)
+        for v, lab in ((1e2, "100"), (1e3, "1 ribu"), (1e6, "1 juta")):
+            d.line([(X(v), ya), (X(v), ya + 12)], fill=MUTED, width=3)
+            d.text((X(v), ya + 38), lab, font=fi(38, 700), fill=MUTED, anchor="mm")
+        d.line([(R, ya), (R, ya + 12)], fill=MUTED, width=3); d.text((R, ya + 38), "1 bilion", font=fi(38, 700), fill=MUTED, anchor="rm")
+        d.text((R, ya + 80), "qubit diperlukan", font=fi(40, 700), fill=MUTED, anchor="rm")
+        ta = P.get("today_at")
+        if ta is not None and age > ta:
+            q = ease_out((age - ta) / 0.6); x0, x1 = X(100), X(1000)
+            d.rectangle([x0, top, x0 + (x1 - x0) * q, ya], fill=(RED[0], RED[1], RED[2], 110))
+            if q > 0.9: d.text((x1 + 14, ya - 30), "mesin hari ini", font=fi(48, 800), fill=RED, anchor="lm")
+    elif t == "harvest":
+        # {"type":"harvest","store_at":a,"open_at":b}  locked files go into a vault; +10 years later they open
+        sa, oa = P.get("store_at", 0.5), P.get("open_at", 99)
+        vx0, vy0, vx1, vy1 = 600, 110, 900, 440
+        d.rounded_rectangle([vx0, vy0, vx1, vy1], radius=24, outline=FG, width=6)
+        d.text(((vx0 + vx1) / 2, vy0 - 45), "simpanan", font=fi(46, 700), fill=MUTED, anchor="mm")
+        opened = age > oa; qo = ease_out((age - oa) / 0.6) if opened else 0
+        for k in range(3):
+            st = sa + k * 0.5; q = ease_out((age - st) / 0.8) if age > st else 0
+            tx, ty = 660 + k * 90, 300
+            x = 90 + (tx - 90) * q; y = 160 + k * 110 + (ty - 160 - k * 110) * q
+            d.rounded_rectangle([x - 32, y - 10, x + 32, y + 50], radius=8, fill=FG)
+            lift = 26 * qo
+            d.arc([x - 22, y - 46 - lift, x + 22, y - 2 - lift], 180, 360, fill=FG, width=9)
+            d.line([(x - 22, y - 24 - lift), (x - 22, y - 8 if not opened else y - 24 - lift + 10)], fill=FG, width=9)
+            d.line([(x + 22, y - 24 - lift), (x + 22, y - 8)], fill=FG, width=9) if not opened else None
+        if opened and qo > 0.5:
+            d.text((300, 300), "+10 tahun", font=fa(96), fill=RED, anchor="mm")
+            d.text((300, 400), "kunci dibuka", font=fi(54, 800), fill=RED, anchor="mm")
+        elif age > sa + 1.5:
+            d.text((300, 300), "dicuri hari ini", font=fi(56, 800), fill=FG, anchor="mm")
+    return im
+
+MATHS_TYPES.update({"rsa", "qubits", "harvest"})
+_info_maths_prev5 = info_maths
+def info_maths(P, age):
+    return info_kuantum(P, age) if P["type"] in {"rsa", "qubits", "harvest"} else _info_maths_prev5(P, age)

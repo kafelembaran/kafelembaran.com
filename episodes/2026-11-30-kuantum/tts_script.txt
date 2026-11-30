@@ -1,0 +1,22 @@
+AI STUDIO: Gemini Flash TTS (Audio tab), Speaker 1 - Enzo, Friendly. Download -> voice.wav
+STYLE: Read in Malaysian Malay, calm and relaxed, like a friend explaining the news over coffee at a kopitiam. Clear, steady pace of about 140 words per minute. Keep exactly the same speed from the first line to the last; do not slow down towards the end or before numbers. Short pause at each "...". Neutral tone, not dramatic. Pronounce every "r" the Malay way: a short tapped r with the tip of the tongue, as in "rahsia", "perlu", "besar". Do not use an English r or a French throat r. Say "R S A" as "ar es ei". Say "Shor" as "Shor". Say "NIST" as "nist". Say "NACSA" as "nak-sa". Say "UTeM" as "yu-tem".
+
+--- paste below ---
+
+Biar saya terangkan isu ini... di antara dua hirupan kopi.
+
+Dalam video Hipotesis Riemann, saya kata bukti itu tak akan pecahkan kata laluan bank anda. Tapi ada satu mesin yang mungkin boleh... komputer kuantum.
+Mula dengan kunci. Bila anda log masuk bank, data anda dikunci dengan kaedah bernama R S A. Ambil dua nombor perdana yang sangat besar, darabkan. Mendarab itu mudah. Tapi kalau diberi hasilnya sahaja, untuk cari semula dua nombor asal itu... komputer biasa perlukan berbilion tahun.
+Tahun sembilan belas sembilan puluh empat, Peter Shor tunjukkan, komputer kuantum boleh buat kerja ini dengan pantas. Masalahnya, mesin itu perlu sangat besar.
+Lihat bagaimana anggarannya jatuh. Tahun dua ribu dua belas, perlu satu bilion kiu-bit. Tahun dua ribu sembilan belas, dua puluh juta. Mei tahun lepas, Google kata... kurang daripada satu juta, dalam masa kurang seminggu.
+Mesin hari ini? Yang cukup tepat, cuma ratusan hingga seribu kiu-bit. Masih jauh.
+Jadi kenapa Malaysia tergesa-gesa?
+Hirup kopi dulu...
+Sebabnya, ada taktik bernama curi sekarang, buka kemudian. Data yang disulitkan hari ini boleh dicuri dan disimpan... lalu dibuka sepuluh tahun lagi, bila mesinnya sudah ada. Rekod perubatan, rahsia negara, kontrak... semuanya masih penting ketika itu.
+Dan menukar kunci bukan kerja sehari. Pertukaran seperti ini biasanya ambil lebih sepuluh tahun. Sebab itu NIST di Amerika sudah terbitkan piawaian kunci baharu pada tahun dua ribu dua puluh empat. R S A dijadual dihentikan menjelang dua ribu tiga puluh, dan dilarang sepenuhnya pada dua ribu tiga puluh lima.
+Malaysia pula? Sembilan November, Menteri Komunikasi Fahmi Fadzil kata kerajaan sedang menimbang untuk mempercepatkan penyulitan tahan kuantum. M C M C akan berbincang dengan Majlis Keselamatan Negara, NACSA dan syarikat telekomunikasi.
+Dua puluh empat November, Majlis Sains Negara yang dipengerusikan Perdana Menteri membincangkan teknologi kuantum. Dan UTeM kini menawarkan ijazah pengkomputeran kuantum pertama di negara ini.
+Jadi... akaun bank anda selamat hari ini. Tapi kerja menukar kunci perlu bermula sekarang, supaya siap sebelum mesin itu tiba.
+Soalan untuk anda. Data apa yang anda mahu kekal rahsia sepuluh tahun lagi? Tulis di komen.
+
+Nak faham teknologi yang sedang mengubah dunia? Baca A I Untuk Pemula, terbitan The Patriots. Link kat bio.
