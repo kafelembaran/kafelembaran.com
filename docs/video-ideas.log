@@ -167,7 +167,8 @@ POSTED
 
 11. Komputer kuantum? / Kenapa Malaysia tergesa-gesa (quantum-safe migration, Malaysia angle)
    Status:   VIDEO v1 rendered 30 Nov, 2:20 (voice 2:29 raw). New panels rsa / qubits (log scale) / harvest in panels.py.
-             Awaiting user review. Forced alignment failed on this voice (pocketsphinx returned None); DP alignment used, key-word triggers checked with whisper.
+             SCHEDULED Mon 30 Nov 18:04 (TikTok with book, commercial ON, AIGC; YouTube short EDUCATION; IG Reel).
+             Metricool id 447273243 / uuid -6941442097907416824. Forced alignment failed on this voice (pocketsphinx returned None); DP alignment used, key-word triggers checked with whisper.
              TTS style got an extra Malay-R line after the user heard pelat R.
              Not political, not finance -> TikTok WITH book + Shopee Video. Book: AI Untuk Pemula (weak fit; swap if user has a better link).
    Facts: RSA = factoring product of two big primes; Shor 1994; qubit estimates 1 billion (2012) -> 20M/8 h (Gidney+Ekera 2019)
