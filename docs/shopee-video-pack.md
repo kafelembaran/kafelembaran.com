@@ -12,5 +12,6 @@ Political episodes (Clark memo, Formula 1955) and Minggu Lepas (no book) are NOT
 | shopee-kejatuhan-jensen-huang.mp4 | Adikuasa (Ayman Rashdan Wong) | Kejatuhan Jensen Huang dan kenapa ia penting untuk Malaysia ☕ #nvidia #geopolitik #duahirupankopi |
 | shopee-hantu-19hz.mp4 | Ilmu Alam Melayu: Mistik, Manuskrip & Mitologi | Hantu 19 Hz? Bila kipas jadi hantu ☕ Bunyi yang tak didengar, mata yang bergetar. #hantu #sains #duahirupankopi |
 | shopee-komputer-kuantum.mp4 | AI Untuk Pemula | Komputer kuantum boleh pecahkan kunci data bank? Kenapa Malaysia bersiap sekarang ☕ #kuantum #teknologi #duahirupankopi |
+| shopee-relau-sungai-batu.mp4 | Ilmu Alam Melayu: Mistik, Manuskrip & Mitologi | Relau purba Sungai Batu: besi yang tak pernah cair ☕ Tuyere, bloomery dan pedang Qala'i. #sungaibatu #sejarah #duahirupankopi |
 
 From now on: every new episode with a book gets a Shopee file + caption at render time.
