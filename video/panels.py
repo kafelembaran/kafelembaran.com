@@ -683,3 +683,106 @@ MATHS_TYPES.update({"rsa", "qubits", "harvest"})
 _info_maths_prev5 = info_maths
 def info_maths(P, age):
     return info_kuantum(P, age) if P["type"] in {"rsa", "qubits", "harvest"} else _info_maths_prev5(P, age)
+
+# ---------------- added 1 Dec 2026: Sungai Batu furnace episode (thermo, bloom, tuyere, myth) ----------------
+def info_relau(P, age):
+    t = P["type"]; im = Image.new("RGBA", (CW, CH), PANEL_BG); d = ImageDraw.Draw(im)
+    fi = lambda s, w=700: F(FONTMAP.get("inter", "inter"), s, w)
+    fa = lambda s: F(FONTMAP.get("anton", "anton"), s)
+    q = lambda at, dur=0.7: (ease_out((age - at) / dur) if age > at else 0)
+    if t == "thermo":
+        # {"type":"thermo","iron_at":a,"furnace_at":b}  scale 0..1600 C
+        L, R = 60, CW - 60; X = lambda v: L + (R - L) * v / 1600
+        y = 250
+        d.rounded_rectangle([L, y - 34, R, y + 34], radius=30, fill=DIM)
+        qf = q(P.get("furnace_at", 99), 1.0)
+        if qf:
+            xe = L + (X(1200) - L) * qf
+            d.rounded_rectangle([L, y - 34, max(L + 60, xe), y + 34], radius=30, fill=FG)
+            if qf > 0.9:
+                d.text((X(1200) + 10, y - 62), "relau ~1,200°C", font=fi(46, 800), fill=FG, anchor="rm")
+        qi = q(P.get("iron_at", 99), 0.5)
+        if qi:
+            xi = X(1538)
+            d.line([(xi, y - 90), (xi, y + 90)], fill=RED, width=8)
+            d.text((xi, y + 130), "besi cair 1,538°C", font=fi(46, 800), fill=RED, anchor="rm" if xi > CW - 250 else "mm")
+        for v in (0, 500, 1000):
+            d.text((X(v), y + 60), f"{v:,}", font=fi(34, 600), fill=MUTED, anchor="mm")
+        if qf > 0.95 and qi:
+            d.text((CW / 2, 70), "tak cukup panas untuk mencair", font=fi(50, 800), fill=RED, anchor="mm")
+    elif t == "bloom":
+        # {"type":"bloom","at":[ore, co, iron, slag]}
+        at = P.get("at") or [0.3, 1.5, 3.0, 4.5]
+        def box(x, y, w, h, label, col, qq, sub=None):
+            if not qq: return
+            a = int(255 * qq)
+            d.rounded_rectangle([x - w / 2, y - h / 2, x + w / 2, y + h / 2], radius=22, outline=col + (a,) if len(col) == 3 else col, width=6)
+            d.text((x, y - (16 if sub else 0)), label, font=fi(44, 800), fill=col, anchor="mm")
+            if sub: d.text((x, y + 30), sub, font=fi(30, 600), fill=MUTED, anchor="mm")
+        def arrow(x0, y0, x1, y1, qq, col):
+            if not qq: return
+            xe, ye = x0 + (x1 - x0) * qq, y0 + (y1 - y0) * qq
+            d.line([(x0, y0), (xe, ye)], fill=col, width=8)
+            if qq > 0.95:
+                ang = math.atan2(y1 - y0, x1 - x0); s = 22
+                d.polygon([(x1, y1), (x1 - s * math.cos(ang - 0.5), y1 - s * math.sin(ang - 0.5)), (x1 - s * math.cos(ang + 0.5), y1 - s * math.sin(ang + 0.5))], fill=col)
+        box(150, 150, 280, 120, "Bijih besi", FG, q(at[0]), "hematit, magnetit")
+        box(150, 340, 280, 120, "Arang", FG, q(at[0]), "karbon")
+        arrow(290, 340, 390, 260, q(at[1]), FG); arrow(290, 150, 390, 230, q(at[1]), FG)
+        box(480, 245, 170, 100, "Gas CO", RED, q(at[1] + 0.3))
+        if q(at[1] + 0.3) > 0.9: d.text((480, 330), "tarik oksigen", font=fi(32, 700), fill=RED, anchor="mm")
+        arrow(565, 220, 685, 150, q(at[2]), FG)
+        box(815, 140, 260, 120, "Besi span", FG, q(at[2] + 0.3), "pepejal")
+        arrow(565, 270, 685, 350, q(at[3]), MUTED)
+        box(815, 360, 260, 120, "Sanga", MUTED, q(at[3] + 0.3), "cair, keluar")
+    elif t == "tuyere":
+        # {"type":"tuyere","dims_at":a,"blow_at":b}
+        # furnace (right), clay pipe (middle), bellows (left)
+        fx0, fx1, fy0, fy1 = 640, 900, 70, 470
+        d.polygon([(fx0 + 30, fy0), (fx1 - 30, fy0), (fx1, fy1), (fx0, fy1)], outline=FG, fill=None, width=8)
+        d.text(((fx0 + fx1) / 2, fy0 - 35), "relau", font=fi(40, 700), fill=MUTED, anchor="mm")
+        blow = age > P.get("blow_at", 99)
+        fl = 1.0 + (0.35 * (0.5 + 0.5 * math.sin(age * 6)) if blow else 0)
+        cx, cy = (fx0 + fx1) / 2, fy1 - 70
+        for k, (col, r) in enumerate(((RED, 95), (GOLD, 60))):
+            rr = r * fl
+            d.polygon([(cx - rr * 0.8, cy + 30), (cx, cy - rr * 1.6), (cx + rr * 0.8, cy + 30)], fill=col)
+        py = fy1 - 90; px0, px1 = 300, fx0 + 40
+        d.rounded_rectangle([px0, py - 26, px1, py + 26], radius=14, fill=(176, 120, 82, 255))
+        d.ellipse([px1 - 12, py - 14, px1 + 16, py + 14], fill=PANEL_BG)
+        # bellows
+        bx0, bx1 = 40, 280; sq = (0.5 + 0.5 * math.sin(age * 6)) if blow else 0
+        h = 120 - 50 * sq
+        d.polygon([(bx0, py - h), (bx1, py - 26), (bx1, py + 26), (bx0, py + h)], outline=FG, width=6)
+        d.text(((bx0 + bx1) / 2, py + 110), "pam angin", font=fi(38, 700), fill=MUTED, anchor="mm")
+        d.text(((px0 + px1) / 2, py + 75), "tuyere", font=fi(46, 800), fill=FG, anchor="mm")
+        if age > P.get("dims_at", 99):
+            qd = q(P["dims_at"], 0.6)
+            d.line([(px0, py - 70), (px0 + (px1 - px0) * qd, py - 70)], fill=RED, width=4)
+            if qd > 0.9:
+                d.text(((px0 + px1) / 2, py - 110), "~27 cm", font=fi(40, 800), fill=RED, anchor="mm")
+        if blow:
+            for k in range(4):
+                x = px0 + ((age * 260 + k * 90) % (px1 - px0))
+                d.polygon([(x + 18, py), (x - 6, py - 12), (x - 6, py + 12)], fill=PANEL_BG)
+            d.text((cx, fy0 + 60), "suhu naik", font=fi(44, 800), fill=RED, anchor="mm")
+    elif t == "myth":
+        # {"type":"myth","strike_at":a,"facts_at":[t1,t2,t3,t4]}
+        d.text((CW / 2, 80), "2 juta relau?", font=fa(88), fill=FG, anchor="mm")
+        qs = q(P.get("strike_at", 99), 0.5)
+        if qs:
+            tw = text_w(fa(88), "2 juta relau?")
+            d.line([(CW / 2 - tw / 2 - 10, 85), (CW / 2 - tw / 2 - 10 + (tw + 20) * qs, 85)], fill=RED, width=12)
+        facts = [("2 juta = anggaran tuyere", RED), ("101 tuyere lengkap", FG), ("100,000+ serpihan", FG), ("Relau: 2-3 sisa setiap bengkel", FG)]
+        fa_ = P.get("facts_at") or [99] * 4
+        for i, (txt, col) in enumerate(facts):
+            qq = q(fa_[i], 0.5)
+            if qq:
+                y = 190 + i * 80 + 20 * (1 - qq)
+                d.text((CW / 2, y), txt, font=fi(52, 800), fill=col, anchor="mm")
+    return im
+
+MATHS_TYPES.update({"thermo", "bloom", "tuyere", "myth"})
+_info_maths_prev6 = info_maths
+def info_maths(P, age):
+    return info_relau(P, age) if P["type"] in {"thermo", "bloom", "tuyere", "myth"} else _info_maths_prev6(P, age)

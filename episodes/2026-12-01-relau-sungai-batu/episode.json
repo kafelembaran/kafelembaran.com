@@ -1,0 +1,268 @@
+{
+ "slug": "kafelembaran-relau-sungai-batu",
+ "date": "2026-12-01",
+ "style": "kopitiam",
+ "title": [
+  "Relau purba Kedah",
+  "Besi yang tak pernah cair"
+ ],
+ "book": {
+  "title": "Ilmu Alam Melayu",
+  "slip_lines": [
+   "Ilmu Alam",
+   "Melayu"
+  ],
+  "author": "Naim Tamdjis",
+  "shopee": "https://s.shopee.com.my/6AmhcCSg7D"
+ },
+ "say_as": {
+  "tuyere": "tu-yer",
+  "bloomery": "blu-me-ri",
+  "al-Kindi": "al-kin-di",
+  "Qalah": "ka-lah",
+  "Qala'i": "ka-la-i",
+  "al-Mu'tasim": "al-mu-ta-sim"
+ },
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Nak kenal ilmu dan teknologi Melayu dari manuskrip lama? Baca Ilmu Alam Melayu. Link kat bio.",
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "Besi tak pernah cair",
+    "sub": "Sungai Batu, Kedah"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "17 bengkel peleburan besi",
+     "di Sungai Batu"
+    ]
+   },
+   "say": [
+    {
+     "say": "Di Sungai Batu, Kedah, ahli arkeologi menemui tujuh belas bengkel peleburan besi purba.",
+     "show": "Di Sungai Batu, Kedah, ahli arkeologi menemui 17 bengkel peleburan besi purba."
+    },
+    "Tapi ada satu perkara yang ramai tak tahu... besi di sini tak pernah cair."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "1,200°C",
+    "sub": "suhu relau Sungai Batu"
+   },
+   "panel": {
+    "type": "thermo",
+    "iron_at": 2.0,
+    "furnace_at": 6.8
+   },
+   "say": [
+    {
+     "say": "Besi tulen cair pada seribu lima ratus tiga puluh lapan darjah Celsius.",
+     "show": "Besi tulen cair pada 1,538 darjah Celsius."
+    },
+    {
+     "say": "Relau Sungai Batu cuma mencapai sekitar seribu dua ratus darjah.",
+     "show": "Relau Sungai Batu cuma mencapai sekitar 1,200 darjah."
+    },
+    "Jadi bagaimana mereka dapat besi?"
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kaedah bloomery",
+    "sub": "besi tanpa mencair"
+   },
+   "panel": {
+    "type": "bloom",
+    "at": [
+     2.9,
+     8.6,
+     13.7,
+     17.6
+    ]
+   },
+   "say": [
+    "Rahsianya ialah kaedah bloomery.",
+    "Bijih besi, iaitu hematit dan magnetit, dibakar bersama arang kayu.",
+    "Arang yang terbakar menghasilkan gas karbon monoksida.",
+    "Gas ini menarik oksigen keluar dari bijih... dan yang tinggal ialah besi, dalam bentuk ketulan berliang seperti span.",
+    "Batuan yang tak berguna pula cair dan mengalir keluar sebagai sanga."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "Tuyere",
+    "sub": "paip angin tanah liat"
+   },
+   "panel": {
+    "type": "tuyere",
+    "dims_at": 8.0,
+    "blow_at": 17.8
+   },
+   "say": [
+    "Tapi api arang biasa tak cukup panas.",
+    "Di sinilah peranan tuyere.",
+    {
+     "say": "Tuyere ialah paip tanah liat, panjangnya sekitar dua puluh tujuh sentimeter, dengan lubang sebesar ibu jari di tengahnya.",
+     "show": "Tuyere ialah paip tanah liat, panjangnya sekitar 27 sentimeter, dengan lubang sebesar ibu jari di tengahnya."
+    },
+    "Satu hujung dimasukkan ke dalam relau.",
+    "Hujung yang lain disambung ke alat pengepam angin.",
+    "Setiap kali angin dipam, oksigen masuk terus ke tengah api... dan suhu naik.",
+    {
+     "say": "Hirup kopi dulu...",
+     "sfx_after": "ahh_A"
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Piawaian kilang?",
+    "sub": "tuyere hampir seragam"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Tanah liat + pasir kuarza",
+     "Bijih besi: 1-11 km"
+    ]
+   },
+   "say": [
+    "Yang menarik, saiz tuyere di Sungai Batu hampir seragam, seolah-olah dibuat ikut piawaian kilang.",
+    "Tanah liatnya diambil dari tebing sungai berdekatan, dan dicampur pasir kuarza supaya tak mudah retak bila dipanaskan.",
+    {
+     "say": "Bijih besinya pula datang dari kawasan satu hingga sebelas kilometer dari situ.",
+     "show": "Bijih besinya pula datang dari kawasan 1 hingga 11 kilometer dari situ."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "stamp",
+    "text": "MITOS",
+    "sub": "2 juta relau?"
+   },
+   "panel": {
+    "type": "myth",
+    "strike_at": 5.0,
+    "facts_at": [
+     6.8,
+     10.8,
+     13.4,
+     15.0
+    ]
+   },
+   "say": [
+    "Mungkin anda pernah dengar, ada dua juta relau di sini.",
+    "Sebenarnya, dua juta itu anggaran bilangan tuyere, bukan relau.",
+    {
+     "say": "Kajian yang diterbitkan setakat ini mengira seratus satu tuyere lengkap, dan lebih seratus ribu serpihan.",
+     "show": "Kajian yang diterbitkan setakat ini mengira 101 tuyere lengkap, dan lebih 100,000 serpihan."
+    },
+    "Relau pula, hanya dua hingga tiga sisa di setiap bengkel."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "Berapa tua?",
+    "sub": "masih dipertikaikan"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Abad ke-6 Sebelum Masihi?",
+     "Abad ke-2 Masihi?"
+    ]
+   },
+   "say": [
+    "Umurnya masih dipertikaikan.",
+    "Ada kajian kata abad keenam sebelum Masihi.",
+    "Ada yang kata abad kedua Masihi.",
+    "Tapi ada satu catatan bertulis yang menarik."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "Abad ke-9",
+    "sub": "al-Kindi, Baghdad"
+   },
+   "panel": {
+    "type": "chain",
+    "steps": [
+     "Yaman",
+     "India",
+     "Qalah"
+    ],
+    "highlight": 2,
+    "note": "pedang Qala'i"
+   },
+   "say": [
+    "Pada abad kesembilan, di Baghdad, ahli falsafah dan saintis al-Kindi menulis sebuah risalah tentang pedang, untuk Khalifah Abbasiyah, al-Mu'tasim.",
+    "Dalam risalah itu, beliau mengasingkan pedang mengikut asal besinya.",
+    "Bagi pedang lama yang terbaik, beliau menyenaraikan tiga sumber... Yaman, India, dan satu tempat bernama Qalah.",
+    "Pedang dari situ digelar pedang Qala'i."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Di mana Qalah?",
+    "sub": "debat sejak 1718"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Kedah?",
+     "Atau tempat lain?"
+    ]
+   },
+   "say": [
+    "Di mana Qalah?",
+    "Ramai sejarawan percaya ia pelabuhan di pantai Kedah.",
+    {
+     "say": "Tapi sejak tahun seribu tujuh ratus lapan belas, para sarjana masih berdebat, dan ada yang meletakkannya di tempat lain di Semenanjung.",
+     "show": "Tapi sejak tahun 1718, para sarjana masih berdebat, dan ada yang meletakkannya di tempat lain di Semenanjung."
+    },
+    "Kalau benar Qalah ialah Kedah... besi dari relau seperti di Sungai Batu mungkin pernah ditempa menjadi pedang di Timur Tengah."
+   ]
+  }
+ ],
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "post": {
+  "caption": "Relau purba Kedah: besi yang tak pernah cair. Diterangkan di antara dua hirupan kopi ☕\n\nDi Sungai Batu, Lembah Bujang, ahli arkeologi temui 17 bengkel peleburan besi. Relaunya cuma capai sekitar 1,200°C, sedangkan besi tulen cair pada 1,538°C. Rahsianya kaedah bloomery: gas karbon monoksida dari arang menarik oksigen keluar dari bijih, meninggalkan besi pepejal berliang, manakala sanga cair dan mengalir keluar.\n\nTuyere ialah paip tanah liat (sekitar 27 cm) yang menyalurkan angin dari pam ke dalam relau untuk menaikkan suhu. Saiznya hampir seragam. Angka 2 juta yang popular ialah anggaran tuyere, bukan relau; kajian yang diterbitkan mengira 101 tuyere lengkap dan lebih 100,000 serpihan.\n\nUmurnya masih dipertikaikan (abad ke-6 SM atau abad ke-2 M). Pada abad ke-9, al-Kindi menyenaraikan pedang Qala'i bersama Yaman dan India; ramai sejarawan percaya Qalah ialah Kedah, tetapi lokasinya masih dibahaskan.\n\nPernah tengok tukang besi kampung tempa parang? Tulis di komen.\n\nBuku: Ilmu Alam Melayu. Link kat bio (link affiliate).\n\nSumber: Mohd Mokhtar & Saidin, Warta Geologi 46(2) 2020; Abd Halim et al., Heliyon 2023; Abd Halim et al., L'Anthropologie 2025; Nasha Rodziadi Khaw et al., Kajian Malaysia 2021; Hoyland & Gilmour, Medieval Islamic Swords and Swordmaking (2006).\nSuara dijana AI.",
+  "caption_nobook": "Relau purba Kedah: besi yang tak pernah cair. Diterangkan di antara dua hirupan kopi ☕\n\nDi Sungai Batu, Lembah Bujang, ahli arkeologi temui 17 bengkel peleburan besi. Relaunya cuma capai sekitar 1,200°C, sedangkan besi tulen cair pada 1,538°C. Rahsianya kaedah bloomery: gas karbon monoksida dari arang menarik oksigen keluar dari bijih, meninggalkan besi pepejal berliang, manakala sanga cair dan mengalir keluar.\n\nTuyere ialah paip tanah liat (sekitar 27 cm) yang menyalurkan angin dari pam ke dalam relau untuk menaikkan suhu. Saiznya hampir seragam. Angka 2 juta yang popular ialah anggaran tuyere, bukan relau; kajian yang diterbitkan mengira 101 tuyere lengkap dan lebih 100,000 serpihan.\n\nUmurnya masih dipertikaikan (abad ke-6 SM atau abad ke-2 M). Pada abad ke-9, al-Kindi menyenaraikan pedang Qala'i bersama Yaman dan India; ramai sejarawan percaya Qalah ialah Kedah, tetapi lokasinya masih dibahaskan.\n\nPernah tengok tukang besi kampung tempa parang? Tulis di komen.\n\nSumber: Mohd Mokhtar & Saidin, Warta Geologi 46(2) 2020; Abd Halim et al., Heliyon 2023; Abd Halim et al., L'Anthropologie 2025; Nasha Rodziadi Khaw et al., Kajian Malaysia 2021; Hoyland & Gilmour, Medieval Islamic Swords and Swordmaking (2006).\nSuara dijana AI.",
+  "hashtags": [
+   "duahirupankopi",
+   "kafelembaran",
+   "sungaibatu",
+   "lembahbujang",
+   "kedahtua",
+   "sejarahmalaysia",
+   "sains",
+   "bukumalaysia"
+  ],
+  "youtube_title": "Relau purba Kedah: besi yang tak pernah cair | Dua Hirupan Kopi",
+  "youtube_tags": [
+   "Sungai Batu",
+   "Lembah Bujang",
+   "Kedah Tua",
+   "tuyere",
+   "bloomery",
+   "peleburan besi",
+   "al-Kindi",
+   "sejarah Malaysia"
+  ],
+  "category": "EDUCATION",
+  "political": false
+ },
+ "shopee_caption": "Relau purba Sungai Batu: besi yang tak pernah cair ☕ Tuyere, bloomery dan pedang Qala'i. #sungaibatu #sejarah #duahirupankopi"
+}

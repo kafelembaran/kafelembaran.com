@@ -1,0 +1,20 @@
+AI STUDIO: Gemini Flash TTS (Audio tab), Speaker 1 - Enzo, Friendly. Download -> voice.wav
+STYLE: Read in Malaysian Malay, calm and relaxed, like a friend explaining the news over coffee at a kopitiam. Clear, steady pace of about 140 words per minute. Keep exactly the same speed from the first line to the last; do not slow down towards the end or before numbers. Short pause at each "...". Neutral tone, not dramatic. Pronounce every "r" the Malay way: a short tapped r with the tip of the tongue, as in "relau", "rahsia", "besar". Do not use an English r or a French throat r. Say "tuyere" as "tu-yer". Say "bloomery" as "blu-me-ri". Say "al-Kindi" as "al-kin-di". Say "Qalah" as "ka-lah". Say "Qala'i" as "ka-la-i". Say "al-Mu'tasim" as "al-mu-ta-sim".
+
+--- paste below ---
+
+Biar saya terangkan isu ini... di antara dua hirupan kopi.
+
+Di Sungai Batu, Kedah, ahli arkeologi menemui tujuh belas bengkel peleburan besi purba. Tapi ada satu perkara yang ramai tak tahu... besi di sini tak pernah cair.
+Besi tulen cair pada seribu lima ratus tiga puluh lapan darjah Celsius. Relau Sungai Batu cuma mencapai sekitar seribu dua ratus darjah. Jadi bagaimana mereka dapat besi?
+Rahsianya ialah kaedah bloomery. Bijih besi, iaitu hematit dan magnetit, dibakar bersama arang kayu. Arang yang terbakar menghasilkan gas karbon monoksida. Gas ini menarik oksigen keluar dari bijih... dan yang tinggal ialah besi, dalam bentuk ketulan berliang seperti span. Batuan yang tak berguna pula cair dan mengalir keluar sebagai sanga.
+Tapi api arang biasa tak cukup panas. Di sinilah peranan tuyere.
+Tuyere ialah paip tanah liat, panjangnya sekitar dua puluh tujuh sentimeter, dengan lubang sebesar ibu jari di tengahnya. Satu hujung dimasukkan ke dalam relau. Hujung yang lain disambung ke alat pengepam angin. Setiap kali angin dipam, oksigen masuk terus ke tengah api... dan suhu naik.
+Hirup kopi dulu...
+Yang menarik, saiz tuyere di Sungai Batu hampir seragam, seolah-olah dibuat ikut piawaian kilang. Tanah liatnya diambil dari tebing sungai berdekatan, dan dicampur pasir kuarza supaya tak mudah retak bila dipanaskan. Bijih besinya pula datang dari kawasan satu hingga sebelas kilometer dari situ.
+Mungkin anda pernah dengar, ada dua juta relau di sini. Sebenarnya, dua juta itu anggaran bilangan tuyere, bukan relau. Kajian yang diterbitkan setakat ini mengira seratus satu tuyere lengkap, dan lebih seratus ribu serpihan. Relau pula, hanya dua hingga tiga sisa di setiap bengkel.
+Umurnya masih dipertikaikan. Ada kajian kata abad keenam sebelum Masihi. Ada yang kata abad kedua Masihi. Tapi ada satu catatan bertulis yang menarik.
+Pada abad kesembilan, di Baghdad, ahli falsafah dan saintis al-Kindi menulis sebuah risalah tentang pedang, untuk Khalifah Abbasiyah, al-Mu'tasim. Dalam risalah itu, beliau mengasingkan pedang mengikut asal besinya. Bagi pedang lama yang terbaik, beliau menyenaraikan tiga sumber... Yaman, India, dan satu tempat bernama Qalah. Pedang dari situ digelar pedang Qala'i.
+Di mana Qalah? Ramai sejarawan percaya ia pelabuhan di pantai Kedah. Tapi sejak tahun seribu tujuh ratus lapan belas, para sarjana masih berdebat, dan ada yang meletakkannya di tempat lain di Semenanjung. Kalau benar Qalah ialah Kedah... besi dari relau seperti di Sungai Batu mungkin pernah ditempa menjadi pedang di Timur Tengah.
+
+Nak kenal ilmu dan teknologi Melayu dari manuskrip lama? Baca Ilmu Alam Melayu. Link kat bio.
