@@ -2,6 +2,7 @@
 """Generate voice.wav for an episode from its tts_script.txt with Gemini TTS (one block).
 Usage: GEMINI_API_KEY=... python3 scripts/tts.py episodes/<episode-dir> [...]
 Writes voice.wav and tts_result.json (status, model, voice, error text; never the key) next to the script."""
+import subprocess, shutil
 import base64, json, os, sys, urllib.request, urllib.error, urllib.parse
 
 API = "https://generativelanguage.googleapis.com/v1beta"
@@ -93,6 +94,34 @@ def synth(text, style, voice, model):
     return base64.b64decode(data), None
 
 
+DEFAULT_VOICE = "auto-ms"     # override per script with "VOICE: enzo" or a voice id
+MAX_SECONDS = 178.0           # Shorts / Reels limit is 180 s
+
+
+def _dur(path):
+    out = subprocess.run(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", path],
+                         capture_output=True, text=True).stdout.strip()
+    return float(out or 0)
+
+
+def finish_audio(ep):
+    """Keep the raw take as voice_raw.wav, shorten long pauses, and speed up (max 6%) only if over 178 s."""
+    if not shutil.which("ffmpeg"): return {"skipped": "no ffmpeg"}
+    raw, out = os.path.join(ep, "voice_raw.wav"), os.path.join(ep, "voice.wav")
+    shutil.copyfile(out, raw)
+    tight = "silenceremove=stop_periods=-1:stop_duration=0.55:stop_threshold=-45dB:stop_silence=0.45"
+    tmp = out + ".tmp.wav"
+    subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", raw, "-af", tight, tmp], check=True)
+    d = _dur(tmp); tempo = 1.0
+    if d > MAX_SECONDS:
+        tempo = min(1.06, d / MAX_SECONDS)
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", tmp, "-af", f"atempo={tempo:.4f}", out], check=True)
+        os.remove(tmp)
+    else:
+        os.replace(tmp, out)
+    return {"raw_s": round(_dur(raw), 1), "final_s": round(_dur(out), 1), "tempo": round(tempo, 4)}
+
+
 def main():
     if not KEY: sys.exit("GEMINI_API_KEY is not set")
     enzo, notes = find_voice()
@@ -102,7 +131,8 @@ def main():
         res = {"episode": ep, "words": len(text.split()), "voice_lookup": notes, "attempts": []}
         done = False
         sv = globals().pop("SCRIPT_VOICE", None)
-        first = pick_malay(notes) if sv == "auto-ms" else (sv or enzo)
+        sv = sv or DEFAULT_VOICE            # channel default: native Malay voice (no pelat r)
+        first = pick_malay(notes) if sv == "auto-ms" else (enzo if sv.lower() == "enzo" else sv)
         res["voice_wanted"] = sv
         os.makedirs("docs", exist_ok=True)
         json.dump(notes.get("malay_voices", []), open("docs/tts_voices_malay.json", "w"), ensure_ascii=False, indent=1)
@@ -112,6 +142,7 @@ def main():
                 res["attempts"].append({"model": model, "voice": voice, "ok": wav is not None, "error": err})
                 if wav:
                     open(os.path.join(ep, "voice.wav"), "wb").write(wav)
+                    res["post"] = finish_audio(ep)
                     res.update(status="ok", model=model, voice=voice, bytes=len(wav)); done = True; break
             if done: break
         if not done: res["status"] = "failed"

@@ -441,3 +441,10 @@ CHANGE LOG
 - Photos: push episodes/<ep>/photo_queries.txt -> GitHub Action "Find free-licence photos" -> photos/cNN.jpg + candidates.json
   (Wikimedia Commons + Openverse; only CC0/PD/CC BY/CC BY-SA). Pick 2-3 photos max, places only, credit on screen + caption + docs/photo-credits.md.
 - Panel types: "peta" (series map with dot), "photo" (slow zoom, label, credit).
+
+## 2026-12-02 Voice is now fixed (permanent)
+- Default TTS voice: native Malay ms-my-concierge-1 (picked by VOICE auto-ms, now the default even with no VOICE line). Reason: Enzo is American, gives a pelat r.
+- Opt out per episode only with "VOICE: enzo" or a voice id.
+- scripts/tts.py keeps the raw take as voice_raw.wav, shortens pauses longer than 0.55 s, and speeds up (max 6%) only when audio is over 178 s (Shorts/Reels 3-min limit).
+- Write Malay acronyms that are words in normal case (Budi, Ron, Sara), not capitals, or the voice spells them out.
+- Aim for about 420 words max per script (voice runs ~147 wpm).

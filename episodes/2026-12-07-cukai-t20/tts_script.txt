@@ -1,6 +1,6 @@
 AI STUDIO: Gemini Flash TTS (Audio tab), Speaker 1 - Enzo, Friendly. Download -> voice.wav
 VOICE: auto-ms
-STYLE: Read in Malaysian Malay, calm and relaxed, like a friend explaining the news over coffee at a kopitiam. Clear, steady pace of about 145 words per minute. Keep exactly the same speed from the first line to the last; do not slow down towards the end or before numbers. Short pause at each "...". Neutral tone, not dramatic. Pronounce every "r" the Malay way: a short tapped r with the tip of the tongue, as in "ringgit", "rendah", "progresif". Do not use an English r or a French throat r. Say "T20" as "ti dua puluh". Say "M40" as "em empat puluh". Say "B40" as "bi empat puluh". Say "SST" as "es es ti". Say "BUDI" as the Malay word "budi" and "RON" as "ron".
+STYLE: Read in Malaysian Malay, calm and relaxed, like a friend explaining the news over coffee at a kopitiam. Clear, steady pace of about 145 words per minute. Keep exactly the same speed from the first line to the last; do not slow down towards the end or before numbers. Short pause at each "...". Neutral tone, not dramatic. Pronounce every "r" the Malay way: a short tapped r with the tip of the tongue, as in "ringgit", "rendah", "progresif". Do not use an English r or a French throat r. Say "T20" as "ti dua puluh". Say "M40" as "em empat puluh". Say "B40" as "bi empat puluh". Say "SST" as "es es ti". Say "Budi" as the ordinary Malay word "budi" (bu-di), never spelled out letter by letter. Say "Ron" as one word "ron".
 
 --- paste below ---
 
@@ -17,7 +17,7 @@ Lagi pun, B40 membelanjakan kira-kira lapan puluh lima peratus pendapatannya. T2
 Pembayar cukai terbesar pula? Syarikat... sekitar sembilan puluh tujuh bilion ringgit tahun lepas, lebih dua kali ganda cukai individu. Seluruh hasil kerajaan persekutuan pula sekitar tiga ratus tiga puluh enam bilion. Jadi sembilan puluh peratus oleh T20 itu, cuma kira-kira dua belas peratus daripada hasil negara.
 Cukai juga bukan jalan sehala.
 Pertama, pelepasan cukai. Pelepasan gaya hidup, sehingga dua ribu lima ratus ringgit untuk buku, telefon, komputer dan internet. Pengecas kereta elektrik, dua ribu lima ratus. Tapi ia cuma membantu pembayar cukai pendapatan. Pelepasan seribu ringgit menjimatkan dua ratus lima puluh ringgit pada kadar cukai dua puluh lima peratus. Tiga puluh ringgit pada kadar tiga peratus. Dan kosong bagi yang tidak bercukai.
-Kedua, subsidi, untuk semua rakyat. BUDI sembilan puluh lima, petrol RON sembilan puluh lima bersubsidi, kini digunakan hampir empat belas juta orang. Tahun depan, subsidi bahan api dijangka sekitar empat puluh bilion ringgit... hampir sama besar dengan seluruh cukai pendapatan individu.
+Kedua, subsidi, untuk semua rakyat. Budi sembilan puluh lima, petrol Ron sembilan puluh lima bersubsidi, kini digunakan hampir empat belas juta orang. Tahun depan, subsidi bahan api dijangka sekitar empat puluh bilion ringgit... hampir sama besar dengan seluruh cukai pendapatan individu.
 Kesimpulannya... T20 memang menanggung hampir semua cukai pendapatan. Tapi semua orang menyumbang, dan semua orang menerima. Bila jumpa angka sembilan puluh peratus, tanya dulu... sembilan puluh peratus daripada apa?
 Soalan untuk anda. Adakah sistem cukai kita adil? Tulis di komen.
 
