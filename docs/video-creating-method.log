@@ -448,3 +448,4 @@ CHANGE LOG
 - scripts/tts.py keeps the raw take as voice_raw.wav, shortens pauses longer than 0.55 s, and speeds up (max 6%) only when audio is over 178 s (Shorts/Reels 3-min limit).
 - Write Malay acronyms that are words in normal case (Budi, Ron, Sara), not capitals, or the voice spells them out.
 - Aim for about 420 words max per script (voice runs ~147 wpm).
+- 2026-12-02 18:33: Cukai T20 (90% daripada apa?) posted YouTube Short + Instagram Reel via Metricool id 450754882. Finance topic: no TikTok. Enzo voice for this episode (user choice); Malay take kept as voice_ms.wav.
