@@ -1,0 +1,292 @@
+{
+ "slug": "kafelembaran-pekan-rebel-gunung-semanggol",
+ "date": "2026-12-02",
+ "style": "kopitiam",
+ "title": [
+  "Pekan rebel Malaysia",
+  "Gunung Semanggol, Perak"
+ ],
+ "book": {
+  "title": "Ilmu Alam Melayu",
+  "slip_lines": [
+   "Ilmu Alam",
+   "Melayu"
+  ],
+  "author": "Naim Tamdjis",
+  "shopee": "https://s.shopee.com.my/6AmhcCSg7D"
+ },
+ "say_as": {
+  "Semanggol": "se-mang-gol",
+  "al-Baqir": "al-ba-kir",
+  "Ma'ahad": "ma-a-had",
+  "PEPERMAS": "pe-per-mas",
+  "MATA": "ma-ta",
+  "UMNO": "um-no",
+  "R&R": "ar en ar"
+ },
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Nak faham sejarah dan pemikiran Melayu lama? Baca Ilmu Alam Melayu. Link kat bio.",
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pekan Kecil, Cerita Besar",
+    "sub": "siri setiap Rabu"
+   },
+   "panel": {
+    "type": "peta",
+    "town": "Gunung Semanggol",
+    "sub": "Kerian, Perak",
+    "lat": 5.0,
+    "lon": 100.64,
+    "dot_at": 3.3
+   },
+   "say": [
+    "Pekan Kecil, Cerita Besar.",
+    "Hari ini... Gunung Semanggol, Kerian, Perak.",
+    "Ramai kenal Gunung Semanggol sebagai tempat berhenti rehat di lebuh raya.",
+    "Tapi sepuluh tahun sebelum Merdeka, ketika Tanah Melayu masih dijajah British, semangat menentang penjajah sudah menyala di pekan kecil ini."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "1934",
+    "sub": "Ma'ahad Il-Ihya Assyarif"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Kedai empat pintu",
+     "Ustaz Abu Bakar al-Baqir"
+    ]
+   },
+   "say": [
+    {
+     "say": "Ceritanya bermula pada tahun seribu sembilan ratus tiga puluh empat.",
+     "show": "Ceritanya bermula pada tahun 1934."
+    },
+    "Sebuah sekolah agama dibuka, Ma'ahad Il-Ihya Assyarif, dipimpin oleh seorang anak tempatan, Ustaz Abu Bakar al-Baqir.",
+    "Mulanya, cuma di sebuah kedai empat pintu."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kenapa dijajah?",
+    "sub": "soalan anak muda"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Bukan sekadar",
+     "sekolah agama"
+    ]
+   },
+   "say": [
+    "Sekolah kecil ini bukan sekadar tempat belajar agama.",
+    "Ia tempat anak muda mula bertanya... kenapa tanah air sendiri diperintah orang luar?"
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "Mac 1947",
+    "sub": "kiri dan kanan"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Kiri + kanan",
+     "di bawah satu bumbung"
+    ]
+   },
+   "say": [
+    "Selepas Perang Dunia Kedua, Gunung Semanggol menjadi tempat berkumpul.",
+    {
+     "say": "Pada Mac seribu sembilan ratus empat puluh tujuh, satu pertemuan diadakan di sekolah ini.",
+     "show": "Pada Mac 1947, satu pertemuan diadakan di sekolah ini."
+    },
+    "Hadir pemimpin cawangan Parti Kebangsaan Melayu Malaya dari golongan kiri... dan ahli UMNO dari golongan kanan, yang turut membawa bendera dan surat UMNO.",
+    "Kiri dan kanan, duduk di bawah satu bumbung, membincangkan masalah yang sama... ekonomi orang Melayu."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Hasilnya",
+    "sub": "lahir dua badan"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "PEPERMAS: ekonomi",
+     "MATA: majlis agama"
+    ]
+   },
+   "say": [
+    "Hasilnya, lahir sebuah pusat ekonomi Melayu se-Malaya, PEPERMAS... dan sebuah majlis agama tertinggi, MATA.",
+    {
+     "say": "Hirup kopi dulu...",
+     "sfx_after": "ahh_A"
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "Mac 1948",
+    "sub": "Hizbul Muslimin"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Parti Islam pertama",
+     "di Tanah Melayu"
+    ]
+   },
+   "say": [
+    {
+     "say": "Setahun kemudian, pada Mac seribu sembilan ratus empat puluh lapan, lahir pula Hizbul Muslimin, parti Islam pertama di Tanah Melayu yang memperjuangkan kemerdekaan.",
+     "show": "Setahun kemudian, pada Mac 1948, lahir pula Hizbul Muslimin, parti Islam pertama di Tanah Melayu yang memperjuangkan kemerdekaan."
+    },
+    "Gerakan ini begitu berpengaruh sehingga Gunung Semanggol digelar bahaya dari gunung."
+   ]
+  },
+  {
+   "head": {
+    "kind": "stamp",
+    "text": "DITAHAN",
+    "sub": "1948 hingga 1952"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Darurat diisytiharkan",
+     "al-Baqir dipenjarakan"
+    ]
+   },
+   "say": [
+    "Kemudian British mengisytiharkan darurat.",
+    {
+     "say": "Ustaz Abu Bakar al-Baqir ditahan dan dipenjarakan dari tahun empat puluh lapan hingga lima puluh dua.",
+     "show": "Ustaz Abu Bakar al-Baqir ditahan dan dipenjarakan dari tahun 1948 hingga 1952."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "1957",
+    "sub": "Merdeka"
+   },
+   "panel": {
+    "type": "timeline",
+    "start": 1934,
+    "end": 1957,
+    "ticks": [
+     1948
+    ],
+    "left": "Ma'ahad dibuka",
+    "right": "Merdeka",
+    "caption": "{n} tahun"
+   },
+   "say": [
+    "Tapi semangat itu tak padam.",
+    {
+     "say": "Sekolahnya terus hidup... dan sembilan tahun kemudian, pada tahun seribu sembilan ratus lima puluh tujuh, Tanah Melayu merdeka.",
+     "show": "Sekolahnya terus hidup... dan 9 tahun kemudian, pada tahun 1957, Tanah Melayu merdeka."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Dikaji semula",
+    "sub": "USM, UMS, UM"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Tidak pernah diharamkan",
+     "dibubarkan sendiri"
+    ]
+   },
+   "say": [
+    "Sejarah ini kini dikaji semula oleh ahli akademik.",
+    "Seorang penyelidik Universiti Sains Malaysia menyebut al-Baqir sebagai tokoh kemerdekaan yang jarang diperkatakan.",
+    "Kajian dari Universiti Malaysia Sabah menggelarnya ulama dan pejuang kemerdekaan.",
+    "Dan seorang sejarawan Universiti Malaya tahun lepas menilai semula tempat Hizbul Muslimin dalam sejarah kemerdekaan... termasuk penemuan bahawa parti itu tidak pernah diharamkan, sebaliknya dibubarkan oleh pemimpinnya sendiri."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Mercu tanda",
+    "sub": "Arkib Negara"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Ulama, penulis tafsir",
+     "dan pemimpin"
+    ]
+   },
+   "say": [
+    "Hari ini, Ma'ahad di Gunung Semanggol direkodkan oleh Arkib Negara sebagai salah satu mercu tanda sejarah.",
+    "Dari pekan inilah lahir ulama, penulis tafsir dan pemimpin."
+   ]
+  },
+  {
+   "head": {
+    "kind": "stamp",
+    "text": "REBEL",
+    "sub": "pekan kecil, semangat besar"
+   },
+   "panel": {
+    "type": "peta",
+    "town": "Pekan rebel Malaysia",
+    "sub": "Gunung Semanggol",
+    "lat": 5.0,
+    "lon": 100.64,
+    "dot_at": 0.3
+   },
+   "say": [
+    "Jadi, bila anda berhenti di R&R Gunung Semanggol... ingatlah.",
+    "Pekan kecil ini pernah menjadi pekan rebel Malaysia.",
+    "Rebel yang melawan penjajah... dan membantu menyalakan semangat merdeka.",
+    "Pekan kecil mana patut saya cerita minggu depan? Tulis di komen."
+   ]
+  }
+ ],
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "post": {
+  "caption": "Pekan Kecil, Cerita Besar #1: Gunung Semanggol, Kerian, Perak. Pekan rebel Malaysia ☕\n\nPada 1934, Ma'ahad Il-Ihya Assyarif dibuka di sebuah kedai empat pintu, dipimpin Ustaz Abu Bakar al-Baqir. Pada Mac 1947, pemimpin cawangan PKMM (kiri) dan ahli UMNO (kanan) bertemu di sekolah ini membincangkan ekonomi orang Melayu, lalu lahir PEPERMAS dan MATA. Pada Mac 1948 lahir Hizbul Muslimin, parti Islam pertama di Tanah Melayu.\n\nSelepas darurat diisytiharkan, al-Baqir ditahan British. Sembilan tahun kemudian, Tanah Melayu merdeka. Kajian terkini (USM, UMS, UM) menilai semula sejarah ini, termasuk penemuan bahawa Hizbul Muslimin tidak pernah diharamkan, sebaliknya dibubarkan oleh pemimpinnya sendiri.\n\nPekan kecil mana patut saya cerita minggu depan? Tulis di komen.\n\nBuku: Ilmu Alam Melayu. Link kat bio (link affiliate).\n\nSumber: Mohamad Muzammil Mohamad Noor (USM), Jurnal Perspektif UPSI; Kamarul Afendey Hamimi & Ahmad Zullaili Zamri, MANU (UMS) 2018; Abu Hanifah Haris (UM), Kemanusiaan 32(1) 2025; Arkib Negara Malaysia, Pustaka Ilmu: Mercu Tanda.\nSuara dijana AI.",
+  "caption_nobook": "Pekan Kecil, Cerita Besar #1: Gunung Semanggol, Kerian, Perak. Pekan rebel Malaysia ☕\n\nPada 1934, Ma'ahad Il-Ihya Assyarif dibuka di sebuah kedai empat pintu, dipimpin Ustaz Abu Bakar al-Baqir. Pada Mac 1947, pemimpin cawangan PKMM (kiri) dan ahli UMNO (kanan) bertemu di sekolah ini membincangkan ekonomi orang Melayu, lalu lahir PEPERMAS dan MATA. Pada Mac 1948 lahir Hizbul Muslimin, parti Islam pertama di Tanah Melayu.\n\nSelepas darurat diisytiharkan, al-Baqir ditahan British. Sembilan tahun kemudian, Tanah Melayu merdeka. Kajian terkini (USM, UMS, UM) menilai semula sejarah ini, termasuk penemuan bahawa Hizbul Muslimin tidak pernah diharamkan, sebaliknya dibubarkan oleh pemimpinnya sendiri.\n\nPekan kecil mana patut saya cerita minggu depan? Tulis di komen.\n\nSumber: Mohamad Muzammil Mohamad Noor (USM), Jurnal Perspektif UPSI; Kamarul Afendey Hamimi & Ahmad Zullaili Zamri, MANU (UMS) 2018; Abu Hanifah Haris (UM), Kemanusiaan 32(1) 2025; Arkib Negara Malaysia, Pustaka Ilmu: Mercu Tanda.\nSuara dijana AI.",
+  "hashtags": [
+   "duahirupankopi",
+   "kafelembaran",
+   "pekankecilceritabesar",
+   "gunungsemanggol",
+   "sejarahmalaysia",
+   "merdeka",
+   "perak",
+   "bukumalaysia"
+  ],
+  "youtube_title": "Pekan rebel Malaysia: Gunung Semanggol | Pekan Kecil, Cerita Besar",
+  "youtube_tags": [
+   "Gunung Semanggol",
+   "Pekan Kecil Cerita Besar",
+   "sejarah Malaysia",
+   "Abu Bakar al-Baqir",
+   "Hizbul Muslimin",
+   "Merdeka",
+   "Kerian",
+   "Perak"
+  ],
+  "category": "EDUCATION",
+  "political": true
+ },
+ "shopee_caption": "Pekan rebel Malaysia: Gunung Semanggol ☕ Pekan Kecil, Cerita Besar #1. #sejarahmalaysia #merdeka #duahirupankopi"
+}

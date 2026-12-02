@@ -786,3 +786,47 @@ MATHS_TYPES.update({"thermo", "bloom", "tuyere", "myth"})
 _info_maths_prev6 = info_maths
 def info_maths(P, age):
     return info_relau(P, age) if P["type"] in {"thermo", "bloom", "tuyere", "myth"} else _info_maths_prev6(P, age)
+
+# ---------------- added 2 Dec 2026: Pekan Kecil series map (peta) ----------------
+_PETA = None
+def info_peta(P, age):
+    """{"type":"peta","town":"Gunung Semanggol","sub":"Kerian, Perak","lat":5.0,"lon":100.64,"dot_at":0.4}"""
+    global _PETA
+    if _PETA is None:
+        import json as _j
+        _PETA = _j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "malaysia_lowres.json")))
+    im = Image.new("RGBA", (CW, CH), PANEL_BG); d = ImageDraw.Draw(im)
+    fi = lambda s, w=700: F(FONTMAP.get("inter", "inter"), s, w)
+    fa = lambda s: F(FONTMAP.get("anton", "anton"), s)
+    lon0, lat1, k, x0, y0 = 99.4, 7.0, 82.0, 0, 20
+    X = lambda lon: x0 + (lon - lon0) * k
+    Y = lambda lat: y0 + (lat1 - lat) * k
+    for name, polys in _PETA.items():
+        for poly in polys:
+            pts = [(X(a), Y(b)) for a, b in poly]
+            if name == "Malaysia":
+                d.polygon(pts, fill=MUTED, outline=FG, width=4)
+            else:
+                d.polygon(pts, fill=None, outline=DIM, width=3)
+    da = P.get("dot_at", 0.4)
+    if age > da:
+        q = ease_out((age - da) / 0.6)
+        cx, cy = X(P["lon"]), Y(P["lat"])
+        pr = 14 + 26 * ((age - da) % 1.4) / 1.4
+        a = int(200 * (1 - ((age - da) % 1.4) / 1.4))
+        d.ellipse([cx - pr, cy - pr, cx + pr, cy + pr], outline=(RED[0], RED[1], RED[2], a), width=5)
+        r = 13 * q
+        d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED)
+        if q > 0.6:
+            lx, ly = 470, 170
+            town = P.get("town", ""); sz = 76
+            while sz > 40 and text_w(fa(sz), town) > CW - lx - 20: sz -= 4
+            d.line([(cx + 16, cy), (lx - 16, ly)], fill=RED, width=4)
+            d.text((lx, ly), town, font=fa(sz), fill=FG, anchor="lm")
+            d.text((lx, ly + 75), P.get("sub", ""), font=fi(46, 700), fill=MUTED, anchor="lm")
+    return im
+
+MATHS_TYPES.update({"peta"})
+_info_maths_prev7 = info_maths
+def info_maths(P, age):
+    return info_peta(P, age) if P["type"] == "peta" else _info_maths_prev7(P, age)

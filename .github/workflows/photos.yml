@@ -1,0 +1,47 @@
+name: Find free-licence photos
+
+on:
+  push:
+    branches: [main]
+    paths: ["episodes/**/photo_queries.txt"]
+  workflow_dispatch:
+    inputs:
+      episode:
+        description: "Episode folder, e.g. episodes/2026-12-02-pekan-rebel"
+        required: true
+
+permissions:
+  contents: write
+
+concurrency:
+  group: photos
+  cancel-in-progress: false
+
+jobs:
+  photos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Find episodes
+        id: eps
+        env:
+          MANUAL: ${{ github.event.inputs.episode }}
+        run: |
+          if [ -n "$MANUAL" ]; then echo "list=$MANUAL" >> "$GITHUB_OUTPUT"; else
+            echo "list=$(git diff --name-only HEAD~1 HEAD -- 'episodes/**/photo_queries.txt' | xargs -r -n1 dirname | tr '\n' ' ')" >> "$GITHUB_OUTPUT"; fi
+      - name: Search and download
+        if: steps.eps.outputs.list != ''
+        run: python3 scripts/fetch_photos.py ${{ steps.eps.outputs.list }}
+      - name: Save back to the repo
+        if: steps.eps.outputs.list != ''
+        run: |
+          git config user.name "kafelembaran-photos"
+          git config user.email "actions@users.noreply.github.com"
+          git add -f episodes/*/photos 2>/dev/null || true
+          git diff --cached --quiet || git commit -m "Photos: candidates for ${{ steps.eps.outputs.list }}"
+          git pull --rebase -q && git push -q
