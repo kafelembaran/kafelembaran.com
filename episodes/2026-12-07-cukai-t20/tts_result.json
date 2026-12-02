@@ -1,6 +1,6 @@
 {
  "episode": "episodes/2026-12-07-cukai-t20",
- "words": 353,
+ "words": 437,
  "voice_lookup": {
   "sample": [
    {
@@ -165,5 +165,5 @@
  "status": "ok",
  "model": "gemini-3.8-flash-tts",
  "voice": "ms-my-concierge-1",
- "bytes": 6906320
+ "bytes": 8745200
 }
