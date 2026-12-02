@@ -861,3 +861,127 @@ MATHS_TYPES.update({"photo"})
 _info_maths_prev8 = info_maths
 def info_maths(P, age):
     return info_photo(P, age) if P["type"] == "photo" else _info_maths_prev8(P, age)
+
+
+# ---------------- added 2 Dec 2026: Cukai T20 episode (stack, stairs, kelapa, revenue, hbars, list) ----------------
+def info_cukai(P, age):
+    t = P["type"]; im = Image.new("RGBA", (CW, CH), PANEL_BG); d = ImageDraw.Draw(im)
+    fi = lambda s, w=700: F(FONTMAP.get("inter", "inter"), s, w)
+    fa = lambda s: F(FONTMAP.get("anton", "anton"), s)
+    q = lambda at, dur=0.7: (ease_out((age - at) / dur) if age > at else 0)
+    cols = {"accent": GOLD, "fg": FG, "muted": MUTED, "dim": DIM, "red": RED}
+    def fit(s, size, maxw, w=800):
+        while size > 22 and text_w(fi(size, w), s) > maxw: size -= 2
+        return fi(size, w)
+    if t == "stack":
+        # {"type":"stack","rows":[{"label":"Cukai pendapatan","parts":[["B40",0.6,"muted","<1%"],...],"at":0.2}],"group":{"row":1,"parts":[0,1],"text":"RM62","at":3}}
+        rows = P["rows"]; L, R = 40, CW - 40; rh = 210 if len(rows) > 1 else 300
+        y0 = 70 if len(rows) > 1 else 160
+        for i, row in enumerate(rows):
+            qq = q(row.get("at", 0.2), 1.0)
+            if not qq: continue
+            y = y0 + i * rh
+            d.text((L, y), row["label"], font=fi(40, 800), fill=FG, anchor="lm")
+            tot = sum(p[1] for p in row["parts"]); x = L
+            for j, part in enumerate(row["parts"]):
+                name, v, c = part[0], part[1], part[2] if len(part) > 2 else "fg"
+                w = (R - L) * v / tot * qq; col = cols.get(c, FG)
+                if w > 1: d.rectangle([x, y + 34, x + w, y + 110], fill=col)
+                txt = part[3] if len(part) > 3 else f"{v:g}%"
+                if qq > 0.95:
+                    if w > 130:
+                        d.text((x + w / 2, y + 60), name, font=fi(32, 800), fill=INK_ON, anchor="mm")
+                        d.text((x + w / 2, y + 94), txt, font=fi(28, 700), fill=INK_ON, anchor="mm")
+                    else:
+                        d.text((x + 6, y + 140), f"{name} {txt}", font=fi(28, 700), fill=col, anchor="lm")
+                x += w
+        g = P.get("group")
+        if g and q(g.get("at", 99)):
+            qg = q(g["at"], 0.5); row = rows[g["row"]]; tot = sum(p[1] for p in row["parts"])
+            a = L + (R - L) * sum(p[1] for p in row["parts"][:g["parts"][0]]) / tot
+            b = L + (R - L) * sum(p[1] for p in row["parts"][:g["parts"][-1] + 1]) / tot
+            y = y0 + g["row"] * rh + 124
+            d.line([(a + 4, y), (a + 4, y + 18), (b - 4, y + 18), (b - 4, y)], fill=RED, width=6)
+            d.text(((a + b) / 2, y + 52), g["text"], font=fi(int(40 * (0.6 + 0.4 * qg)), 900), fill=RED, anchor="mm")
+    elif t == "stairs":
+        # {"type":"stairs","climb_at":0.5,"pace":0.35}  YA2025 resident rates
+        bands = [("5k", 0), ("20k", 1), ("35k", 3), ("50k", 6), ("70k", 11), ("100k", 19), ("400k", 25), ("600k", 26), ("2j", 28), ("2j+", 30)]
+        n = len(bands); L, R, B, T = 40, CW - 40, 470, 90; sw = (R - L) / n
+        k = int(max(0, age - P.get("climb_at", 0.4)) / P.get("pace", 0.35)) + 1
+        for i, (lab, rate) in enumerate(bands):
+            h = 24 + (B - T - 24) * rate / 30; on = i < k
+            d.rectangle([L + i * sw + 3, B - h, L + (i + 1) * sw - 3, B], fill=GOLD if on and i == min(k, n) - 1 else (FG if on else DIM))
+            if on: d.text((L + i * sw + sw / 2, B - h - 26), f"{rate}%", font=fi(30, 800), fill=FG, anchor="mm")
+            d.text((L + i * sw + sw / 2, B + 26), lab, font=fi(24, 600), fill=MUTED, anchor="mm")
+        d.text((L, 36), P.get("title", "Kadar cukai ikut lapisan pendapatan setahun"), font=fi(30, 700), fill=MUTED, anchor="lm")
+    elif t == "kelapa":
+        # {"type":"kelapa","import_at":a,"zoom_at":b}  donut: 70% local, 30% import, then 98% of the import slice
+        cx, cy, r = 240, 280, 190
+        ql = q(0.2, 1.0)
+        if ql:
+            d.pieslice([cx - r, cy - r, cx + r, cy + r], -90, -90 + 360 * 0.70 * ql, fill=FG)
+        qi = q(P.get("import_at", 1.5), 0.8)
+        if qi:
+            d.pieslice([cx - r, cy - r, cx + r, cy + r], -90 + 252, -90 + 252 + 108 * qi, fill=GOLD)
+        d.ellipse([cx - r * 0.5, cy - r * 0.5, cx + r * 0.5, cy + r * 0.5], fill=PANEL_BG if PANEL_BG[3] else (0, 0, 0, 0))
+        X0 = 500
+        def numlab(y, num, lab, col):
+            d.text((X0, y), num, font=fa(80), fill=col, anchor="lm")
+            d.text((X0 + text_w(fa(80), num) + 18, y + 6), lab, font=fi(40, 700), fill=col, anchor="lm")
+        if ql > 0.9: numlab(95, "70%", "tempatan", FG)
+        if qi > 0.9: numlab(205, "30%", "import", GOLD)
+        qz = q(P.get("zoom_at", 99), 0.6)
+        if qz:
+            for j, (txt, col) in enumerate((("98% daripada 30% itu", FG), ("dari Indonesia", FG), ("= kira-kira 29%", RED), ("daripada semua kelapa", RED))):
+                d.text((X0, 300 + j * 52), txt, font=fit(txt, 36, CW - X0 - 20, 800), fill=col, anchor="lm")
+    elif t == "revenue":
+        # {"type":"revenue","t20_at":a}  federal revenue 2025, RM bil
+        parts = [("Syarikat", 97, GOLD), ("SST", 56, FG), ("Individu", 45, MUTED), ("Lain-lain", 138, DIM)]
+        L, R, y = 40, CW - 40, 200; tot = 336; x = L; qq = q(0.2, 1.4)
+        d.text((CW / 2, 70), "Hasil kerajaan persekutuan 2025: RM336 bil", font=fit("Hasil kerajaan persekutuan 2025: RM336 bil", 38, CW - 60), fill=FG, anchor="mm")
+        for name, v, c in parts:
+            w = (R - L) * v / tot * qq
+            if w > 1: d.rectangle([x, y, x + w, y + 110], fill=c)
+            if qq > 0.95:
+                d.text((x + w / 2, y + 140), name, font=fi(28, 800), fill=FG, anchor="mm")
+                d.text((x + w / 2, y + 176), f"RM{v}b", font=fi(28, 700), fill=MUTED, anchor="mm")
+            if name == "Individu": xi = x
+            x += w
+        qt = q(P.get("t20_at", 99), 0.6)
+        if qt:
+            wt = (R - L) * 40 / tot
+            d.rectangle([xi, y - 16, xi + wt, y + 126], outline=RED, width=7)
+            d.text((xi + wt / 2, y - 50), "T20 ≈ 12%", font=fi(int(46 * (0.6 + 0.4 * qt)), 900), fill=RED, anchor="mm")
+    elif t == "hbars":
+        # {"type":"hbars","title":"...","rows":[["label",value,"accent","RM40b"],...],"at":[..]}
+        rows = P["rows"]; mx = P.get("max") or max(r[1] for r in rows); at = P.get("at") or [0.2 + 0.5 * i for i in range(len(rows))]
+        L, R = 40, CW - 40; top = 110 if P.get("title") else 50; rh = (CH - top - 20) / len(rows)
+        if P.get("title"): d.text((CW / 2, 50), P["title"], font=fit(P["title"], 40, CW - 60), fill=FG, anchor="mm")
+        for i, r in enumerate(rows):
+            qq = q(at[i], 1.0)
+            if not qq: continue
+            y = top + i * rh; col = cols.get(r[2] if len(r) > 2 else "fg", FG)
+            d.text((L, y + 22), r[0], font=fit(r[0], 36, R - L - 200), fill=FG, anchor="lm")
+            w = max(8, (R - L - 210) * r[1] / mx * qq)
+            d.rectangle([L, y + 50, L + w, y + 50 + min(80, rh - 70)], fill=col)
+            val = r[3] if len(r) > 3 else f"{r[1]:g}"
+            if qq > 0.9: d.text((L + w + 16, y + 50 + min(80, rh - 70) / 2), val, font=fi(44, 900), fill=col, anchor="lm")
+    elif t == "list":
+        # {"type":"list","title":"...","rows":[["Gaya hidup","RM2,500","buku, telefon, komputer, internet"],...],"at":[..],"foot":"...","foot_at":x}
+        rows = P["rows"]; at = P.get("at") or [0.3 + 0.8 * i for i in range(len(rows))]
+        if P.get("title"): d.text((CW / 2, 50), P["title"], font=fit(P["title"], 40, CW - 60), fill=FG, anchor="mm")
+        for i, r in enumerate(rows):
+            qq = q(at[i], 0.5)
+            if not qq: continue
+            y = 140 + i * 130 + 12 * (1 - qq)
+            d.text((40, y), r[0], font=fi(46, 800), fill=FG, anchor="lm")
+            d.text((CW - 40, y), r[1], font=fa(64), fill=GOLD, anchor="rm")
+            if len(r) > 2: d.text((40, y + 46), r[2], font=fi(28, 600), fill=MUTED, anchor="lm")
+        qf = q(P.get("foot_at", 99), 0.5)
+        if qf: d.text((CW / 2, CH - 50), P.get("foot", ""), font=fit(P.get("foot", ""), 38, CW - 60, 900), fill=RED, anchor="mm")
+    return im
+
+MATHS_TYPES.update({"stack", "stairs", "kelapa", "revenue", "hbars", "list"})
+_info_maths_prev9 = info_maths
+def info_maths(P, age):
+    return info_cukai(P, age) if P["type"] in {"stack", "stairs", "kelapa", "revenue", "hbars", "list"} else _info_maths_prev9(P, age)

@@ -100,10 +100,20 @@ def align(ep, voice):
         print("forced alignment unavailable, using DP:", e)
     return align_dp(ep, voice)
 
+def anchors_for(ep, voice, U):
+    """Optional episode.json "anchors": {"voice_fx.wav": [["sentence prefix", start_s], ...]} (times from a whisper check).
+    Returns {unit index: start time} for the voice file being aligned."""
+    out = {}
+    for pre, t in (ep.get("anchors") or {}).get(os.path.basename(voice), []):
+        for k, u in enumerate(U):
+            if u[1].startswith(pre) and k not in out: out[k] = t; break
+        else: print("anchor not found:", pre)
+    return out
+
 def align_dp(ep, voice):
     """Dynamic programming: split the speech segments into len(units) consecutive groups whose lengths best match
     each sentence's character count, preferring to cut at long pauses."""
-    U = units(ep); segs, dur = speech_segments(voice); n, m = len(U), len(segs)
+    U = units(ep); segs, dur = speech_segments(voice); n, m = len(U), len(segs); anc = anchors_for(ep, voice, U)
     weight = np.array([syllables(u[1]) + 1.0 * u[1].count("...") for u in U], float)
     total = segs[-1][1] - segs[0][0]; exp = total * weight / weight.sum()
     gap_before = [0.0] + [segs[j][0] - segs[j - 1][1] for j in range(1, m)]
@@ -114,6 +124,7 @@ def align_dp(ep, voice):
                 if dp[k - 1][i] >= INF: continue
                 span = segs[j - 1][1] - segs[i][0]
                 c = 2.0 * np.log(max(span, 0.2) / max(exp[k - 1], 0.4)) ** 2 - (0.8 * gap_before[i] if i > 0 else 0)
+                if k - 1 in anc: c += 40.0 * (segs[i][0] - anc[k - 1]) ** 2
                 if dp[k - 1][i] + c < dp[k][j]: dp[k][j] = dp[k - 1][i] + c; back[k][j] = i
     cuts, j = [], m
     for k in range(n, 0, -1): i = back[k][j]; cuts.append((i, j)); j = i
