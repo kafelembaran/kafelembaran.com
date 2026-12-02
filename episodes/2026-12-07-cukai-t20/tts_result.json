@@ -1,6 +1,6 @@
 {
  "episode": "episodes/2026-12-07-cukai-t20",
- "words": 437,
+ "words": 420,
  "voice_lookup": {
   "sample": [
    {
@@ -163,12 +163,12 @@
  ],
  "voice_wanted": "enzo",
  "post": {
-  "raw_s": 191.6,
-  "final_s": 179.9,
+  "raw_s": 201.5,
+  "final_s": 187.4,
   "tempo": 1.06
  },
  "status": "ok",
  "model": "gemini-3.8-flash-tts",
  "voice": "en-us-enzo",
- "bytes": 9206000
+ "bytes": 9681200
 }
