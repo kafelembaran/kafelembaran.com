@@ -1,0 +1,62 @@
+{
+ "episode": "episodes/2026-12-07-cukai-t20",
+ "words": 345,
+ "voice_lookup": {
+  "sample": [
+   {
+    "id": "achernar",
+    "type": "prebuilt",
+    "display_name": "Achernar",
+    "language_code": "en-US",
+    "region_code": "US",
+    "accent": "General American",
+    "persona": "Storyteller & Narrator",
+    "context": "Content & Media",
+    "gender": "female",
+    "pitch": "high",
+    "description": "Soft, calm, and soothing voice with a higher pitch. Recommended for quiet or personal storytelling."
+   },
+   {
+    "id": "achird",
+    "type": "prebuilt",
+    "display_name": "Achird",
+    "language_code": "en-US",
+    "region_code": "US",
+    "accent": "General American",
+    "persona": "Companion & Peer",
+    "context": "Conversational / Edu",
+    "gender": "male",
+    "pitch": "low",
+    "description": "Friendly, approachable, and warm voice with a lower-middle pitch. Recommended for casual walkthroughs or vlogs."
+   }
+  ],
+  "matches": [
+   {
+    "id": "en-us-enzo",
+    "type": "prebuilt",
+    "display_name": "Enzo",
+    "language_code": "en-US",
+    "region_code": "US",
+    "accent": "West Coast",
+    "persona": "Storyteller & Narrator",
+    "context": "Content & Media",
+    "gender": "male",
+    "pitch": "low",
+    "description": "62-year-old Storyteller from the West Coast. Speaks with a West Coast accent. Voice is crisp and eager."
+   }
+  ],
+  "voices_seen": 2150
+ },
+ "attempts": [
+  {
+   "model": "gemini-3.8-flash-tts",
+   "voice": "en-us-enzo",
+   "ok": true,
+   "error": null
+  }
+ ],
+ "status": "ok",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "en-us-enzo",
+ "bytes": 7842800
+}
