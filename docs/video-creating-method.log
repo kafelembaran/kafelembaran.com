@@ -425,3 +425,13 @@ CHANGE LOG
 - 2026-11-26: PREP_ONLY unit times ARE panel-age times (unit START). The render JSON "scenes" list is ~2.55 s earlier than the audio in the MP4, so for a word heard at video time T in scene i, panel age = T - scenes[i] - 2.55. Trigger panels on the key WORD, not the unit start.
 - 2026-11-27: viewer feedback: Minggu Lepas pantun too long. New format: 5 stories (not 7), no opening pantun, no "di Kafe Lembaran minggu ini" promo, each pantun followed by ONE short line (max ~8 words) or none. Target ~75 s. Long draft kept as tts_script_long.txt.
 - 2026-11-27: Minggu Lepas trial WITHOUT pantun: "Lima cerita, satu minit", numbered 1-5, 1-2 sentences each, quiz hook (penjodoh bilangan untuk payung? answer at the end). Compare retention with pantun weeks before deciding the format.
+
+## Wednesday series: "Pekan Kecil, Cerita Besar" (decided 1 Dec 2026)
+- Every Wednesday. Mon = topic episode, Wed = Pekan Kecil, Fri = Minggu Lepas Hari Ini (~13 posts/month, inside Metricool free 20).
+- Fixed format: (1) opening "Pekan Kecil, Cerita Besar. Hari ini... <town>, <district>, <state>." + map panel with a dot on the town (to build: panel type "peta");
+  (2) what the town is known for today; (3) one hidden history story; (4) "kajian / Arkib Negara / muzium" segment naming the institutions;
+  (5) close with "Pekan kecil mana patut saya cerita minggu depan? Tulis di komen." (viewer suggestions feed the topic list).
+- Length ~2:00-2:45. At least two reputable sources per episode (journals, Arkib Negara, gov/museum). No blog-only facts.
+- Spread across states and communities (Malay, Chinese, Indian, Orang Asli history).
+- Episode 1: Gunung Semanggol "Pekan Rebel Malaysia" (anti-colonial framing).
+- Candidate towns (verify first): Lenggong, Papan, Tanjung Malim, Kampar, Sitiawan, Jugra, Kuala Kubu Bharu, Lukut, Kuala Kangsar.
