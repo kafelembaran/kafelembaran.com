@@ -1,6 +1,6 @@
 {
  "episode": "episodes/2026-12-02-pekan-rebel",
- "words": 383,
+ "words": 395,
  "voice_lookup": {
   "sample": [
    {
@@ -58,5 +58,5 @@
  "status": "ok",
  "model": "gemini-3.8-flash-tts",
  "voice": "en-us-enzo",
- "bytes": 8552188
+ "bytes": 8639068
 }
