@@ -163,12 +163,12 @@
  ],
  "voice_wanted": "enzo",
  "post": {
-  "raw_s": 201.5,
-  "final_s": 187.4,
-  "tempo": 1.06
+  "raw_s": 171.2,
+  "final_s": 171.1,
+  "tempo": 1.0
  },
  "status": "ok",
  "model": "gemini-3.8-flash-tts",
  "voice": "en-us-enzo",
- "bytes": 9681200
+ "bytes": 8222960
 }
