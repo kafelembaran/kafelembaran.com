@@ -156,19 +156,19 @@
  "attempts": [
   {
    "model": "gemini-3.8-flash-tts",
-   "voice": "ms-my-concierge-1",
+   "voice": "en-us-enzo",
    "ok": true,
    "error": null
   }
  ],
- "voice_wanted": "auto-ms",
+ "voice_wanted": "enzo",
  "post": {
-  "raw_s": 175.1,
-  "final_s": 174.8,
-  "tempo": 1.0
+  "raw_s": 191.6,
+  "final_s": 179.9,
+  "tempo": 1.06
  },
  "status": "ok",
  "model": "gemini-3.8-flash-tts",
- "voice": "ms-my-concierge-1",
- "bytes": 8413040
+ "voice": "en-us-enzo",
+ "bytes": 9206000
 }
