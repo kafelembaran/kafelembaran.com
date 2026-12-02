@@ -1,5 +1,5 @@
 AI STUDIO: Gemini Flash TTS (Audio tab), Speaker 1 - Enzo, Friendly. Download -> voice.wav
-VOICE: auto-ms
+VOICE: enzo
 STYLE: Read in Malaysian Malay, calm and relaxed, like a friend explaining the news over coffee at a kopitiam. Clear, steady pace of about 145 words per minute. Keep exactly the same speed from the first line to the last; do not slow down towards the end or before numbers. Short pause at each "...". Neutral tone, not dramatic. Pronounce every "r" the Malay way: a short tapped r with the tip of the tongue, as in "ringgit", "rendah", "progresif". Do not use an English r or a French throat r. Say "T20" as "ti dua puluh". Say "M40" as "em empat puluh". Say "B40" as "bi empat puluh". Say "SST" as "es es ti". Say "Budi" as the ordinary Malay word "budi" (bu-di), never spelled out letter by letter. Say "Ron" as one word "ron".
 
 --- paste below ---
