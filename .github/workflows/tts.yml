@@ -44,6 +44,6 @@ jobs:
         run: |
           git config user.name "kafelembaran-tts"
           git config user.email "actions@users.noreply.github.com"
-          git add -f episodes/*/voice.wav episodes/*/tts_result.json 2>/dev/null || true
+          git add -f episodes/*/voice.wav episodes/*/tts_result.json docs/tts_voices_malay.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "TTS: voice for ${{ steps.eps.outputs.list }}"
           git pull --rebase -q && git push -q

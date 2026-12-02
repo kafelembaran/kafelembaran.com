@@ -36,6 +36,8 @@ def find_voice():
         seen += len(items)
         if not notes.get("sample") and items: notes["sample"] = items[:2]
         for it in items:
+            if isinstance(it, dict) and str(it.get("language_code", "")).lower().startswith(("ms", "id")):
+                notes.setdefault("malay_voices", []).append(it)
             if WANT_VOICE in json.dumps(it).lower():
                 notes.setdefault("matches", []).append(it)
         token = js.get("next_page_token") or js.get("nextPageToken")
@@ -49,11 +51,26 @@ def find_voice():
     return None, notes
 
 
+def pick_malay(notes):
+    """Male, low/medium pitch Standard Malay voice, storyteller/companion persona preferred."""
+    vs = [v for v in notes.get("malay_voices", []) if str(v.get("language_code", "")).lower().startswith("ms")]
+    def score(v):
+        sc = 0
+        if v.get("gender") == "male": sc += 4
+        if v.get("pitch") in ("low", "medium", "lower-middle"): sc += 2
+        p = (str(v.get("persona", "")) + " " + str(v.get("description", ""))).lower()
+        if any(k in p for k in ("storyteller", "narrator", "companion", "friendly", "warm", "calm")): sc += 2
+        return sc
+    vs.sort(key=score, reverse=True)
+    return vs[0]["id"] if vs else None
+
+
 def parse(path):
     style, lines, body = "", open(path, encoding="utf-8").read().splitlines(), []
     on = False
     for ln in lines:
         if ln.startswith("STYLE:"): style = ln[6:].strip()
+        elif ln.startswith("VOICE:"): globals()["SCRIPT_VOICE"] = ln[6:].strip()
         elif "--- paste below ---" in ln: on = True
         elif on: body.append(ln)
     return style, "\n".join(body).strip()
@@ -84,7 +101,12 @@ def main():
         style, text = parse(script)
         res = {"episode": ep, "words": len(text.split()), "voice_lookup": notes, "attempts": []}
         done = False
-        for voice in ([enzo] if enzo else []) + [FALLBACK_VOICE]:
+        sv = globals().pop("SCRIPT_VOICE", None)
+        first = pick_malay(notes) if sv == "auto-ms" else (sv or enzo)
+        res["voice_wanted"] = sv
+        os.makedirs("docs", exist_ok=True)
+        json.dump(notes.get("malay_voices", []), open("docs/tts_voices_malay.json", "w"), ensure_ascii=False, indent=1)
+        for voice in [v for v in (first, enzo, FALLBACK_VOICE) if v]:
             for model in MODELS:
                 wav, err = synth(text, style, voice, model)
                 res["attempts"].append({"model": model, "voice": voice, "ok": wav is not None, "error": err})
