@@ -435,3 +435,9 @@ CHANGE LOG
 - Spread across states and communities (Malay, Chinese, Indian, Orang Asli history).
 - Episode 1: Gunung Semanggol "Pekan Rebel Malaysia" (anti-colonial framing).
 - Candidate towns (verify first): Lenggong, Papan, Tanjung Malim, Kampar, Sitiawan, Jugra, Kuala Kubu Bharu, Lukut, Kuala Kangsar.
+
+## Automation (2 Dec 2026)
+- Audio: push episodes/<ep>/tts_script.txt -> GitHub Action "Generate episode voice" -> voice.wav + tts_result.json (Gemini 3.8 Flash TTS, voice en-us-enzo, free tier). Secret GEMINI_API_KEY.
+- Photos: push episodes/<ep>/photo_queries.txt -> GitHub Action "Find free-licence photos" -> photos/cNN.jpg + candidates.json
+  (Wikimedia Commons + Openverse; only CC0/PD/CC BY/CC BY-SA). Pick 2-3 photos max, places only, credit on screen + caption + docs/photo-credits.md.
+- Panel types: "peta" (series map with dot), "photo" (slow zoom, label, credit).

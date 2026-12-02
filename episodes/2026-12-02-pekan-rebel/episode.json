@@ -43,7 +43,23 @@
    },
    "say": [
     "Pekan Kecil, Cerita Besar.",
-    "Hari ini... Gunung Semanggol, Kerian, Perak.",
+    "Hari ini... Gunung Semanggol, Kerian, Perak."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Gunung Semanggol",
+    "sub": "Kerian, Perak"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/c04.jpg",
+    "label": "Gunung Semanggol hari ini",
+    "credit": "Foto: Wiki Farazi, CC0, Wikimedia Commons",
+    "dur": 12
+   },
+   "say": [
     "Ramai kenal Gunung Semanggol sebagai tempat berhenti rehat di lebuh raya.",
     "Tapi sepuluh tahun sebelum Merdeka, ketika Tanah Melayu masih dijajah British, semangat menentang penjajah sudah menyala di pekan kecil ini."
    ]
@@ -226,11 +242,11 @@
     "sub": "Arkib Negara"
    },
    "panel": {
-    "type": "text",
-    "lines": [
-     "Ulama, penulis tafsir",
-     "dan pemimpin"
-    ]
+    "type": "photo",
+    "file": "photos/c10.jpg",
+    "label": "Sawah padi, Semanggol",
+    "credit": "Foto: abdulaziz abdulrahman, CC BY 3.0, Wikimedia Commons",
+    "dur": 10
    },
    "say": [
     "Hari ini, Ma'ahad di Gunung Semanggol direkodkan oleh Arkib Negara sebagai salah satu mercu tanda sejarah.",
@@ -244,12 +260,11 @@
     "sub": "pekan kecil, semangat besar"
    },
    "panel": {
-    "type": "peta",
-    "town": "Pekan rebel Malaysia",
-    "sub": "Gunung Semanggol",
-    "lat": 5.0,
-    "lon": 100.64,
-    "dot_at": 0.3
+    "type": "photo",
+    "file": "photos/c09.jpg",
+    "label": "Semanggol, Perak",
+    "credit": "Foto: abdulaziz abdulrahman, CC BY 3.0, Wikimedia Commons",
+    "dur": 15
    },
    "say": [
     "Jadi, bila anda berhenti di R&R Gunung Semanggol... ingatlah.",
@@ -262,8 +277,8 @@
  "max_gap": 0.45,
  "voice_tempo": 1.0,
  "post": {
-  "caption": "Pekan Kecil, Cerita Besar #1: Gunung Semanggol, Kerian, Perak. Pekan rebel Malaysia ☕\n\nPada 1934, Ma'ahad Il-Ihya Assyarif dibuka di sebuah kedai empat pintu, dipimpin Ustaz Abu Bakar al-Baqir. Pada Mac 1947, pemimpin cawangan PKMM (kiri) dan ahli UMNO (kanan) bertemu di sekolah ini membincangkan ekonomi orang Melayu, lalu lahir PEPERMAS dan MATA. Pada Mac 1948 lahir Hizbul Muslimin, parti Islam pertama di Tanah Melayu.\n\nSelepas darurat diisytiharkan, al-Baqir ditahan British. Sembilan tahun kemudian, Tanah Melayu merdeka. Kajian terkini (USM, UMS, UM) menilai semula sejarah ini, termasuk penemuan bahawa Hizbul Muslimin tidak pernah diharamkan, sebaliknya dibubarkan oleh pemimpinnya sendiri.\n\nPekan kecil mana patut saya cerita minggu depan? Tulis di komen.\n\nBuku: Ilmu Alam Melayu. Link kat bio (link affiliate).\n\nSumber: Mohamad Muzammil Mohamad Noor (USM), Jurnal Perspektif UPSI; Kamarul Afendey Hamimi & Ahmad Zullaili Zamri, MANU (UMS) 2018; Abu Hanifah Haris (UM), Kemanusiaan 32(1) 2025; Arkib Negara Malaysia, Pustaka Ilmu: Mercu Tanda.\nSuara dijana AI.",
-  "caption_nobook": "Pekan Kecil, Cerita Besar #1: Gunung Semanggol, Kerian, Perak. Pekan rebel Malaysia ☕\n\nPada 1934, Ma'ahad Il-Ihya Assyarif dibuka di sebuah kedai empat pintu, dipimpin Ustaz Abu Bakar al-Baqir. Pada Mac 1947, pemimpin cawangan PKMM (kiri) dan ahli UMNO (kanan) bertemu di sekolah ini membincangkan ekonomi orang Melayu, lalu lahir PEPERMAS dan MATA. Pada Mac 1948 lahir Hizbul Muslimin, parti Islam pertama di Tanah Melayu.\n\nSelepas darurat diisytiharkan, al-Baqir ditahan British. Sembilan tahun kemudian, Tanah Melayu merdeka. Kajian terkini (USM, UMS, UM) menilai semula sejarah ini, termasuk penemuan bahawa Hizbul Muslimin tidak pernah diharamkan, sebaliknya dibubarkan oleh pemimpinnya sendiri.\n\nPekan kecil mana patut saya cerita minggu depan? Tulis di komen.\n\nSumber: Mohamad Muzammil Mohamad Noor (USM), Jurnal Perspektif UPSI; Kamarul Afendey Hamimi & Ahmad Zullaili Zamri, MANU (UMS) 2018; Abu Hanifah Haris (UM), Kemanusiaan 32(1) 2025; Arkib Negara Malaysia, Pustaka Ilmu: Mercu Tanda.\nSuara dijana AI.",
+  "caption": "Pekan Kecil, Cerita Besar #1: Gunung Semanggol, Kerian, Perak. Pekan rebel Malaysia ☕\n\nPada 1934, Ma'ahad Il-Ihya Assyarif dibuka di sebuah kedai empat pintu, dipimpin Ustaz Abu Bakar al-Baqir. Pada Mac 1947, pemimpin cawangan PKMM (kiri) dan ahli UMNO (kanan) bertemu di sekolah ini membincangkan ekonomi orang Melayu, lalu lahir PEPERMAS dan MATA. Pada Mac 1948 lahir Hizbul Muslimin, parti Islam pertama di Tanah Melayu.\n\nSelepas darurat diisytiharkan, al-Baqir ditahan British. Sembilan tahun kemudian, Tanah Melayu merdeka. Kajian terkini (USM, UMS, UM) menilai semula sejarah ini, termasuk penemuan bahawa Hizbul Muslimin tidak pernah diharamkan, sebaliknya dibubarkan oleh pemimpinnya sendiri.\n\nPekan kecil mana patut saya cerita minggu depan? Tulis di komen.\n\nBuku: Ilmu Alam Melayu. Link kat bio (link affiliate).\n\nSumber: Mohamad Muzammil Mohamad Noor (USM), Jurnal Perspektif UPSI; Kamarul Afendey Hamimi & Ahmad Zullaili Zamri, MANU (UMS) 2018; Abu Hanifah Haris (UM), Kemanusiaan 32(1) 2025; Arkib Negara Malaysia, Pustaka Ilmu: Mercu Tanda.\nFoto: Wiki Farazi (CC0), abdulaziz abdulrahman (CC BY 3.0), Wikimedia Commons.\nSuara dijana AI.",
+  "caption_nobook": "Pekan Kecil, Cerita Besar #1: Gunung Semanggol, Kerian, Perak. Pekan rebel Malaysia ☕\n\nPada 1934, Ma'ahad Il-Ihya Assyarif dibuka di sebuah kedai empat pintu, dipimpin Ustaz Abu Bakar al-Baqir. Pada Mac 1947, pemimpin cawangan PKMM (kiri) dan ahli UMNO (kanan) bertemu di sekolah ini membincangkan ekonomi orang Melayu, lalu lahir PEPERMAS dan MATA. Pada Mac 1948 lahir Hizbul Muslimin, parti Islam pertama di Tanah Melayu.\n\nSelepas darurat diisytiharkan, al-Baqir ditahan British. Sembilan tahun kemudian, Tanah Melayu merdeka. Kajian terkini (USM, UMS, UM) menilai semula sejarah ini, termasuk penemuan bahawa Hizbul Muslimin tidak pernah diharamkan, sebaliknya dibubarkan oleh pemimpinnya sendiri.\n\nPekan kecil mana patut saya cerita minggu depan? Tulis di komen.\n\nSumber: Mohamad Muzammil Mohamad Noor (USM), Jurnal Perspektif UPSI; Kamarul Afendey Hamimi & Ahmad Zullaili Zamri, MANU (UMS) 2018; Abu Hanifah Haris (UM), Kemanusiaan 32(1) 2025; Arkib Negara Malaysia, Pustaka Ilmu: Mercu Tanda.\nFoto: Wiki Farazi (CC0), abdulaziz abdulrahman (CC BY 3.0), Wikimedia Commons.\nSuara dijana AI.",
   "hashtags": [
    "duahirupankopi",
    "kafelembaran",

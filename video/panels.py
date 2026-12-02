@@ -163,6 +163,7 @@ def info(P, age):
 class Panel:
     def __init__(self, spec, root):
         self.P = spec; self.clip = Clip(os.path.join(root, spec["file"]), spec.get("start", 0)) if spec["type"] == "clip" else None
+        if spec.get("type") == "photo": self.P = dict(spec, _root=root)
         if self.clip and not os.path.exists(self.clip.path):     # footage missing: fall back to a text panel
             self.clip = None; self.P = {"type": "text", "lines": spec.get("fallback", ["", ""])}
     def render(self, age, dur, frame_fn=None):
@@ -830,3 +831,33 @@ MATHS_TYPES.update({"peta"})
 _info_maths_prev7 = info_maths
 def info_maths(P, age):
     return info_peta(P, age) if P["type"] == "peta" else _info_maths_prev7(P, age)
+
+
+# ---------------- added 2 Dec 2026: real photo panel (free-licence, credited) ----------------
+_PHOTO_CACHE = {}
+def info_photo(P, age):
+    """{"type":"photo","file":"photos/c04.jpg","label":"Gunung Semanggol hari ini","credit":"Foto: X, CC0 (Wikimedia Commons)","zoom":[1.0,1.08],"dur":10}"""
+    path = os.path.join(P.get("_root", "."), P["file"])
+    if path not in _PHOTO_CACHE:
+        src = Image.open(path).convert("RGB"); w, h = src.size; r = max(CW * 1.12 / w, CH * 1.12 / h)
+        _PHOTO_CACHE[path] = src.resize((int(w * r) + 1, int(h * r) + 1), Image.LANCZOS)
+    big = _PHOTO_CACHE[path]; z0, z1 = P.get("zoom", [1.0, 1.08]); t = min(1.0, max(0.0, age / P.get("dur", 10)))
+    z = z0 + (z1 - z0) * t; cw, ch = CW / z * (1 / 1.0), CH / z
+    cx, cy = big.width / 2, big.height / 2
+    box = (int(cx - cw / 2), int(cy - ch / 2), int(cx + cw / 2), int(cy + ch / 2))
+    im = big.crop(box).resize((CW, CH), Image.LANCZOS).convert("RGBA")
+    d = ImageDraw.Draw(im)
+    if P.get("label"):
+        f = F(FONTMAP.get("inter", "inter"), 38, 800); tw = text_w(f, P["label"])
+        d.rounded_rectangle([24, 24, 24 + tw + 36, 24 + 62], radius=14, fill=(0, 0, 0, 150))
+        d.text((42, 55), P["label"], font=f, fill=(255, 255, 255, 255), anchor="lm")
+    if P.get("credit"):
+        f = F(FONTMAP.get("inter", "inter"), 22, 600); tw = text_w(f, P["credit"])
+        d.rounded_rectangle([CW - tw - 40, CH - 44, CW - 14, CH - 12], radius=8, fill=(0, 0, 0, 140))
+        d.text((CW - 27, CH - 28), P["credit"], font=f, fill=(255, 255, 255, 230), anchor="rm")
+    return im
+
+MATHS_TYPES.update({"photo"})
+_info_maths_prev8 = info_maths
+def info_maths(P, age):
+    return info_photo(P, age) if P["type"] == "photo" else _info_maths_prev8(P, age)
