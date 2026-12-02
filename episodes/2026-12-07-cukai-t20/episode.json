@@ -125,8 +125,8 @@
    "say": [
     "Tapi sebelum kita kata B40 tak bayar cukai... ingat cerita kelapa.",
     {
-     "say": "Tahun lepas, Menteri Pertanian berkata sembilan puluh lapan peratus kelapa import kita dari Indonesia.",
-     "show": "Tahun lepas, Menteri Pertanian berkata *98%* kelapa import kita dari Indonesia."
+     "say": "Menteri Pertanian pernah berkata sembilan puluh lapan peratus kelapa import kita dari Indonesia.",
+     "show": "Menteri Pertanian pernah berkata *98%* kelapa import kita dari Indonesia."
     },
     "Lalu tular dakwaan, kononnya hampir semua kelapa kita dari Indonesia."
    ]
@@ -139,8 +139,8 @@
    },
    "panel": {
     "type": "kelapa",
-    "import_at": 2.2,
-    "zoom_at": 3.8
+    "import_at": 2.5,
+    "zoom_at": 4.0
    },
    "source": "The Star, Bernama 2025",
    "say": [
@@ -178,8 +178,8 @@
      ]
     ],
     "at": [
-     9.0,
-     13.6
+     5.8,
+     13.2
     ]
    },
    "source": "Kementerian Kewangan",
@@ -231,7 +231,7 @@
      },
      {
       "label": "SST, setiap RM100",
-      "at": 3.8,
+      "at": 3.5,
       "parts": [
        [
         "B40",
@@ -261,7 +261,7 @@
       1
      ],
      "text": "B40 + M40 = RM62",
-     "at": 12.0
+     "at": 12.5
     }
    },
    "source": "Anggaran: DOSM, Survei Perbelanjaan Isi Rumah 2022",
@@ -289,66 +289,23 @@
   },
   {
    "head": {
-    "kind": "type",
-    "text": "85% vs 50%",
-    "sub": "pendapatan yang dibelanjakan"
-   },
-   "panel": {
-    "type": "hbars",
-    "title": "Bahagian pendapatan yang dibelanjakan",
-    "rows": [
-     [
-      "B40",
-      85,
-      "accent",
-      "85%"
-     ],
-     [
-      "T20",
-      50,
-      "fg",
-      "50%"
-     ]
-    ],
-    "max": 100,
-    "at": [
-     0.6,
-     5.0
-    ]
-   },
-   "source": "DOSM, Survei Pendapatan & Perbelanjaan 2022",
-   "say": [
-    {
-     "say": "Lagi pun, B40 membelanjakan kira-kira lapan puluh lima peratus pendapatannya.",
-     "show": "Lagi pun, B40 membelanjakan kira-kira *85%* pendapatannya."
-    },
-    "T20, cuma separuh.",
-    "Jadi SST lebih berat bagi B40."
-   ]
-  },
-  {
-   "head": {
     "kind": "big",
     "text": "RM97 bil",
     "sub": "cukai syarikat, pembayar terbesar"
    },
    "panel": {
     "type": "revenue",
-    "t20_at": 11.0
+    "t20_at": 8.3
    },
    "source": "Kementerian Kewangan, hasil 2025",
    "say": [
     {
-     "say": "Pembayar cukai terbesar pula? Syarikat... sekitar sembilan puluh tujuh bilion ringgit tahun lepas, lebih dua kali ganda cukai individu.",
-     "show": "Pembayar cukai terbesar pula? Syarikat... sekitar *RM97 bilion* tahun lepas, lebih dua kali ganda cukai individu."
+     "say": "Pembayar cukai terbesar pula? Syarikat... sekitar sembilan puluh tujuh bilion ringgit.",
+     "show": "Pembayar cukai terbesar pula? Syarikat... sekitar *RM97 bilion*."
     },
     {
-     "say": "Seluruh hasil kerajaan persekutuan pula sekitar tiga ratus tiga puluh enam bilion.",
-     "show": "Seluruh hasil kerajaan persekutuan pula sekitar RM336 bilion."
-    },
-    {
-     "say": "Jadi sembilan puluh peratus oleh T20 itu, cuma kira-kira dua belas peratus daripada hasil negara.",
-     "show": "Jadi 90% oleh T20 itu, cuma kira-kira *12%* daripada hasil negara."
+     "say": "Daripada seluruh hasil negara, tiga ratus tiga puluh enam bilion, cukai pendapatan T20 cuma kira-kira dua belas peratus.",
+     "show": "Daripada seluruh hasil negara, RM336 bilion, cukai pendapatan T20 cuma kira-kira *12%*."
     }
    ]
   },
@@ -374,11 +331,9 @@
      ]
     ],
     "at": [
-     3.6,
-     9.5
-    ],
-    "foot": "Hanya untuk pembayar cukai pendapatan",
-    "foot_at": 12.2
+     3.5,
+     9.4
+    ]
    },
    "source": "LHDN",
    "say": [
@@ -391,60 +346,65 @@
     {
      "say": "Pengecas kereta elektrik, dua ribu lima ratus.",
      "show": "Pengecas kereta elektrik, RM2,500."
-    },
-    "Tapi ia cuma membantu pembayar cukai pendapatan."
+    }
    ]
   },
   {
    "head": {
     "kind": "big",
-    "text": "RM1,000",
-    "sub": "pelepasan yang sama, jimat berbeza"
+    "text": "RM2,500",
+    "sub": "pelepasan sama, jimat berbeza"
    },
    "panel": {
     "type": "hbars",
-    "title": "Cukai yang dijimatkan",
+    "title": "Cukai dijimatkan, tuntut penuh RM2,500",
     "rows": [
      [
-      "Kadar 25%",
-      250,
+      "T20, kadar 25%",
+      625,
       "accent",
-      "RM250"
+      "RM625"
      ],
      [
-      "Kadar 3%",
-      30,
+      "M40, kadar 6%",
+      150,
       "fg",
-      "RM30"
+      "RM150"
      ],
      [
-      "Tidak bercukai",
+      "B40, tidak bercukai",
       0,
       "muted",
       "RM0"
      ]
     ],
-    "max": 250,
+    "max": 625,
     "at": [
-     1.5,
-     5.3,
-     7.5
+     4.9,
+     9.4,
+     12.7
     ]
    },
-   "source": "Kiraan: kadar cukai LHDN YA2025",
+   "source": "Kiraan: kadar cukai LHDN YA2025 (contoh)",
    "say": [
+    "Siapa yang untung?",
     {
-     "say": "Pelepasan seribu ringgit menjimatkan dua ratus lima puluh ringgit pada kadar cukai dua puluh lima peratus.",
-     "show": "Pelepasan RM1,000 menjimatkan *RM250* pada kadar cukai 25%."
+     "say": "Contohnya, tuntut penuh pelepasan gaya hidup, dua ribu lima ratus ringgit.",
+     "show": "Contohnya, tuntut penuh pelepasan gaya hidup, *RM2,500*."
     },
     {
-     "say": "Tiga puluh ringgit pada kadar tiga peratus.",
-     "show": "*RM30* pada kadar 3%."
+     "say": "T20 pada kadar cukai dua puluh lima peratus, jimat enam ratus dua puluh lima ringgit.",
+     "show": "T20 pada kadar cukai 25%, jimat *RM625*."
     },
     {
-     "say": "Dan kosong bagi yang tidak bercukai.",
-     "show": "Dan *kosong* bagi yang tidak bercukai."
-    }
+     "say": "M40 pada kadar enam peratus, jimat seratus lima puluh.",
+     "show": "M40 pada kadar 6%, jimat *RM150*."
+    },
+    {
+     "say": "B40 yang tidak membayar cukai pendapatan... jimat kosong.",
+     "show": "B40 yang tidak membayar cukai pendapatan... jimat *kosong*."
+    },
+    "Pelepasan yang sama, untung paling besar bagi yang berpendapatan tinggi."
    ]
   },
   {
@@ -494,7 +454,7 @@
     ],
     "at": [
      0.5,
-     3.8
+     4.0
     ]
    },
    "source": "Belanjawan 2027",
@@ -552,171 +512,171 @@
   "voice_fx.wav": [
    [
     "Minggu ini",
-    3.1
+    3.04
    ],
    [
     "M40 sepuluh",
-    12.7
+    13.4
+   ],
+   [
+    "B40, kurang",
+    15.38
    ],
    [
     "Angka ini",
-    16.4
+    17.96
+   ],
+   [
+    "Macam tangga",
+    21.32
    ],
    [
     "Tapi sebelum",
-    23.9
+    25.32
    ],
    [
-    "Tahun lepas, Menteri",
-    28.6
+    "Menteri Pertanian",
+    29.3
    ],
    [
     "Lalu tular",
-    33.1
+    34.34
    ],
    [
     "Hakikatnya",
-    36.9
+    38.5
    ],
    [
     "Sembilan puluh lapan peratus itu",
-    40.3
+    42.22
    ],
    [
     "Hirup kopi",
-    44.1
+    46.8
    ],
    [
     "Cukai pendapatan cuma",
-    46.3
+    48.32
    ],
    [
     "Ada cukai",
-    48.1
+    50.22
    ],
    [
     "Tahun lepas, kutipannya",
-    52.4
+    54.88
    ],
    [
     "Saya buat",
-    59.9
+    61.8
    ],
    [
     "Daripada setiap",
-    63.4
+    65.04
    ],
    [
     "M40, empat puluh",
-    68.0
+    69.96
    ],
    [
     "T20, tiga puluh",
-    69.7
+    71.88
    ],
    [
     "Jadi B40",
-    71.6
+    74.06
    ],
    [
     "Terbalik",
-    76.9
+    79.66
    ],
    [
     "Anggaran kasar",
-    78.7
-   ],
-   [
-    "Lagi pun",
-    81.8
-   ],
-   [
-    "T20, cuma",
-    86.4
-   ],
-   [
-    "Jadi SST",
-    88.0
+    81.3
    ],
    [
     "Pembayar",
-    90.4
+    84.18
    ],
    [
-    "Seluruh",
-    97.1
-   ],
-   [
-    "Jadi sembilan puluh peratus oleh",
-    100.8
+    "Daripada seluruh",
+    88.48
    ],
    [
     "Cukai juga",
-    105.7
+    95.54
    ],
    [
     "Pertama",
-    107.4
+    97.32
    ],
    [
     "Pelepasan gaya",
-    108.9
+    98.78
    ],
    [
     "Pengecas",
-    114.9
+    104.62
    ],
    [
-    "Tapi ia",
-    117.4
+    "Siapa yang untung",
+    107.12
    ],
    [
-    "Pelepasan seribu",
-    120.1
+    "Contohnya",
+    108.1
    ],
    [
-    "Tiga puluh ringgit",
-    125.3
+    "T20 pada kadar",
+    111.72
    ],
    [
-    "Dan kosong",
-    127.5
+    "M40 pada kadar",
+    116.18
+   ],
+   [
+    "B40 yang tidak",
+    119.56
+   ],
+   [
+    "Pelepasan yang sama",
+    123.94
    ],
    [
     "Kedua",
-    129.8
+    127.64
    ],
    [
     "Budi",
-    132.3
+    130.02
    ],
    [
     "Tahun depan",
-    138.7
+    136.08
    ],
    [
     "Kesimpulannya",
-    145.1
+    142.3
    ],
    [
     "Tapi semua",
-    149.7
+    146.7
    ],
    [
     "Bila jumpa",
-    152.5
+    149.64
    ],
    [
     "Soalan untuk",
-    157.7
+    154.42
    ],
    [
     "Adakah",
-    158.9
+    155.6
    ],
    [
     "Nak urus",
-    161.5
+    158.46
    ]
   ]
  }
