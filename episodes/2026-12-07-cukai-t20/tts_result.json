@@ -162,8 +162,11 @@
   }
  ],
  "voice_wanted": "auto-ms",
+ "post": {
+  "skipped": "no ffmpeg"
+ },
  "status": "ok",
  "model": "gemini-3.8-flash-tts",
  "voice": "ms-my-concierge-1",
- "bytes": 8745200
+ "bytes": 8413040
 }
