@@ -163,7 +163,9 @@
  ],
  "voice_wanted": "auto-ms",
  "post": {
-  "skipped": "no ffmpeg"
+  "raw_s": 175.1,
+  "final_s": 174.8,
+  "tempo": 1.0
  },
  "status": "ok",
  "model": "gemini-3.8-flash-tts",
