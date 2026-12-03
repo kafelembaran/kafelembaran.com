@@ -13,3 +13,9 @@ No NC, no ND. No photos of identifiable people. Credit on screen and in the capt
 - photos/c02.jpg: "Kuala Lumpur Malaysia Bangunan Parlimen Malaysia-01", CEphoto, Uwe Aranas, CC BY-SA 3.0, Wikimedia Commons
 - photos/c14.jpg: "Coconut Plantation (6066282491)", Marufish from Alor Setar, CC BY-SA 2.0, Wikimedia Commons
 - photos/c23.jpg: "Batu Pahat Town - BHPetrol Petrol Station", Wiki Farazi, CC0, Wikimedia Commons
+
+## 2026-12-05 Malaysia Terpaling #1: Menara
+- photos/c12.jpg: "Dipterocarp Forest at Danum Valley (13997709808)", Mike Prince, CC BY 2.0, Wikimedia Commons
+- photos/c05.jpg: "Danum Valley lowland rainforest", Iacobndg, CC0, Wikimedia Commons
+- photos/c26.jpg: "Dipterocarp Winged Seed (Shorea sp.)", Bernard Dupont, CC BY-SA 2.0, Wikimedia Commons
+- Map: Natural Earth 1:50m (public domain), video/assets/malaysia_borneo_50m.json

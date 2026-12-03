@@ -1,0 +1,287 @@
+{
+ "slug": "kafelembaran-malaysia-terpaling-menara",
+ "date": "2026-12-05",
+ "style": "kopitiam",
+ "series": "Malaysia Terpaling",
+ "title": [
+  "Malaysia Terpaling",
+  "Pokok tropika paling tinggi di dunia"
+ ],
+ "say_as": {},
+ "intro_say": "Malaysia Terpaling. Biar saya perkenalkan sebatang pokok... di antara dua hirupan kopi.",
+ "outro_say": "Ikut Kafe Lembaran untuk Malaysia Terpaling yang seterusnya.",
+ "scenes": [
+  {
+   "head": {
+    "kind": "big",
+    "text": "100.8 m",
+    "sub": "pokok tropika paling tinggi di dunia"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/c12.jpg",
+    "label": "Hutan dipterokarp, Lembah Danum",
+    "credit": "Foto: Mike Prince, CC BY 2.0, Wikimedia Commons",
+    "dur": 14
+   },
+   "source": "Universiti Oxford & Nottingham, 2019",
+   "say": [
+    "Di Lembah Danum, Sabah, berdiri sebatang meranti kuning yang diberi nama Menara.",
+    {
+     "say": "Tingginya seratus perpuluhan lapan meter.",
+     "show": "Tingginya *100.8 meter*."
+    },
+    "Itulah pokok tropika paling tinggi di dunia, dan mungkin tumbuhan berbunga paling tinggi di Bumi."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Menara",
+    "sub": "meranti kuning, Shorea faguetiana"
+   },
+   "panel": {
+    "type": "tree",
+    "label": "100.8 m",
+    "sub": "Menara, Lembah Danum",
+    "grow_at": 0.1,
+    "label_at": 1.6
+   },
+   "source": "Frontiers in Forests and Global Change, 2019",
+   "say": [
+    "Kalau dibaringkan di padang bola, ia melepasi kedua-dua tiang gol."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "81 tan",
+    "sub": "tidak termasuk akar"
+   },
+   "panel": {
+    "type": "hbars",
+    "title": "Berat",
+    "rows": [
+     [
+      "Menara (tanpa akar)",
+      81.5,
+      "accent",
+      "81.5 t"
+     ],
+     [
+      "Boeing 737-800, penuh muatan",
+      79,
+      "fg",
+      "79 t"
+     ]
+    ],
+    "at": [
+     0.5,
+     5.0
+    ]
+   },
+   "source": "National Geographic, 2019",
+   "say": [
+    {
+     "say": "Beratnya kira-kira lapan puluh satu tan, tidak termasuk akar...",
+     "show": "Beratnya kira-kira *81 tan*, tidak termasuk akar..."
+    },
+    {
+     "say": "lebih berat daripada sebuah kapal terbang Boeing tujuh tiga tujuh yang penuh muatan.",
+     "show": "lebih berat daripada sebuah kapal terbang Boeing 737 yang penuh muatan."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Diukur dengan pita",
+    "sub": "Unding Jami, Januari 2019"
+   },
+   "panel": {
+    "type": "tree",
+    "label": "100.8 m",
+    "grow_at": -5,
+    "label_at": 99,
+    "lidar_at": 0.3,
+    "climb_at": 11,
+    "climb_dur": 8
+   },
+   "source": "Universiti Nottingham; Mongabay, 2019",
+   "say": [
+    {
+     "say": "Menara mula dikesan dari udara pada tahun dua ribu empat belas, dengan imbasan laser yang dipanggil LiDAR.",
+     "show": "Menara mula dikesan dari udara pada tahun *2014*, dengan imbasan laser yang dipanggil *LiDAR*."
+    },
+    "Tapi untuk mengesahkan tingginya, caranya sangat ringkas.",
+    {
+     "say": "Pada Januari dua ribu sembilan belas, Unding Jami, pemanjat pokok dari Sabah, memanjat Menara dan menurunkan pita pengukur dari puncaknya.",
+     "show": "Pada Januari 2019, *Unding Jami*, pemanjat pokok dari Sabah, memanjat Menara dan menurunkan pita pengukur dari puncaknya."
+    },
+    "Katanya, panjatan itu menakutkan.",
+    "Anginnya sangat kuat, kerana pokok lain yang terdekat pun jauh."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kenapa Sabah?",
+    "sub": "Negeri di Bawah Bayu"
+   },
+   "panel": {
+    "type": "peta",
+    "view": "malaysia",
+    "town": "Lembah Danum",
+    "sub": "Negeri di Bawah Bayu",
+    "lat": 4.96,
+    "lon": 117.8,
+    "dot_at": 0.5,
+    "typhoon": 9.5,
+    "label_xy": [
+     120,
+     430
+    ]
+   },
+   "source": "Mongabay, 2019; peta: Natural Earth",
+   "say": [
+    {
+     "say": "Hirup kopi dulu...",
+     "sfx_after": "ahh_A"
+    },
+    "Kenapa pokok paling tinggi tumbuh di Sabah?",
+    "Jawapannya ada pada gelaran Sabah sendiri... Negeri di Bawah Bayu.",
+    "Sabah terletak di luar laluan taufan."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Terlindung",
+    "sub": "di lembah, di balik rabung bukit"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/c05.jpg",
+    "label": "Lembah Danum, Sabah",
+    "credit": "Foto: Iacobndg, CC0, Wikimedia Commons",
+    "dur": 6
+   },
+   "say": [
+    "Menara pula tumbuh di lembah, terlindung oleh rabung bukit yang menapis angin kencang."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Benih bersayap",
+    "sub": "dibawa angin"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/c26.jpg",
+    "label": "Benih bersayap meranti (Shorea)",
+    "credit": "Foto: Bernard Dupont, CC BY-SA 2.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "source": "Mongabay, 2019",
+   "say": [
+    "Meranti tumbuh tinggi untuk menangkap angin, supaya benihnya yang bersayap terbang jauh.",
+    "Tapi kalau terlalu tinggi, angin boleh mematahkannya."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "~104 m",
+    "sub": "had anggaran pokok berbunga"
+   },
+   "panel": {
+    "type": "tree",
+    "label": "100.8 m",
+    "label_dy": 80,
+    "grow_at": -5,
+    "label_at": 0.3,
+    "lines": [
+     [
+      104,
+      "had anggaran ~104 m (±6)",
+      "band",
+      6,
+      5.5
+     ]
+    ]
+   },
+   "source": "Frontiers in Forests and Global Change, 2019",
+   "say": [
+    {
+     "say": "Saintis menganggarkan, di tempat yang anginnya lemah seperti Sabah, pokok berbunga boleh tumbuh setinggi kira-kira seratus empat meter, campur tolak enam meter.",
+     "show": "Saintis menganggarkan, di tempat yang anginnya lemah seperti Sabah, pokok berbunga boleh tumbuh setinggi kira-kira *104 meter*, campur tolak 6 meter."
+    },
+    "Maknanya, Menara sudah hampir dengan had maksimum."
+   ]
+  },
+  {
+   "head": {
+    "kind": "stamp",
+    "text": "KEJUTAN",
+    "sub": "rekod Asia"
+   },
+   "panel": {
+    "type": "hbars",
+    "title": "Pokok paling tinggi di Asia",
+    "rows": [
+     [
+      "Cypress, Tibet (2023)",
+      102.3,
+      "accent",
+      "102.3 m"
+     ],
+     [
+      "Menara, Sabah (2019)",
+      100.8,
+      "fg",
+      "100.8 m"
+     ]
+    ],
+    "max": 110,
+    "at": [
+     7.8,
+     1.5
+    ]
+   },
+   "source": "Universiti Peking, 2023",
+   "say": [
+    "Ada satu kejutan.",
+    "Menara dulu juga pokok paling tinggi di Asia.",
+    {
+     "say": "Pada tahun dua ribu dua puluh tiga, sebatang pokok cypress di Tibet diukur seratus dua perpuluhan tiga meter.",
+     "show": "Pada tahun 2023, sebatang pokok cypress di Tibet diukur *102.3 meter*."
+    },
+    {
+     "say": "Jadi gelaran Asia sudah hilang... tapi pokok tropika paling tinggi di dunia, masih milik Malaysia.",
+     "show": "Jadi gelaran Asia sudah hilang... tapi pokok tropika paling tinggi di dunia, *masih milik Malaysia*."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan untuk anda",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Pokok paling tinggi",
+     "yang pernah anda lihat?"
+    ]
+   },
+   "say": [
+    "Soalan untuk anda.",
+    "Pokok paling tinggi yang pernah anda lihat, di mana? Tulis di komen."
+   ]
+  }
+ ],
+ "max_gap": 0.45,
+ "voice_tempo": 1.0
+}

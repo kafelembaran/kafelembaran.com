@@ -985,3 +985,118 @@ MATHS_TYPES.update({"stack", "stairs", "kelapa", "revenue", "hbars", "list"})
 _info_maths_prev9 = info_maths
 def info_maths(P, age):
     return info_cukai(P, age) if P["type"] in {"stack", "stairs", "kelapa", "revenue", "hbars", "list"} else _info_maths_prev9(P, age)
+
+
+# ---------------- added 3 Dec 2026: Malaysia Terpaling (tree ruler panel; peta with Borneo view) ----------------
+def info_tree(P, age):
+    """{"type":"tree","h":100.8,"label":"100.8 m","lidar_at":x,"climb_at":x,"climb_dur":6,"lines":[[104,"had ~104 m","band",6,at]]}"""
+    im = Image.new("RGBA", (CW, CH), PANEL_BG); d = ImageDraw.Draw(im)
+    fi = lambda s, w=700: F(FONTMAP.get("inter", "inter"), s, w)
+    fa = lambda s: F(FONTMAP.get("anton", "anton"), s)
+    q = lambda at, dur=0.7: (ease_out((age - at) / dur) if age > at else 0)
+    top_m = P.get("top", 112); G, T = 505, 30; ppm = (G - T) / top_m
+    Ym = lambda m: G - m * ppm
+    # ruler
+    RX = 110
+    d.line([(RX, G), (RX, T)], fill=DIM, width=3)
+    for m in range(0, int(top_m) + 1, 20):
+        d.line([(RX - 12, Ym(m)), (RX, Ym(m))], fill=DIM, width=3)
+        d.text((RX - 20, Ym(m)), f"{m} m", font=fi(24, 600), fill=MUTED, anchor="rm")
+    d.line([(RX, G), (CW - 30, G)], fill=DIM, width=3)
+    # tree grows in
+    h = P.get("h", 100.8) * q(P.get("grow_at", 0.1), 1.6); TX = 330
+    if h > 0:
+        trunk_top = Ym(min(h, h * 0.76))
+        d.polygon([(TX - 16, G), (TX + 16, G), (TX + 7, trunk_top), (TX - 7, trunk_top)], fill=FG)
+        d.polygon([(TX - 16, G), (TX - 46, G), (TX - 16, G - 40)], fill=FG)           # buttress roots
+        d.polygon([(TX + 16, G), (TX + 46, G), (TX + 16, G - 40)], fill=FG)
+        if h > 60:
+            ct = Ym(h); cb = Ym(h * 0.72)
+            for dx, dy, rx, ry in ((0, 0, 92, 36), (-62, 18, 60, 26), (64, 14, 62, 28), (0, -20, 58, 26)):
+                cy = (ct + cb) / 2 + dy
+                d.ellipse([TX + dx - rx, cy - ry, TX + dx + rx, cy + ry], fill=GOLD)
+            d.line([(TX - 10, cb + 6), (TX - 50, cb - 4)], fill=FG, width=6); d.line([(TX + 10, cb + 6), (TX + 55, cb - 6)], fill=FG, width=6)
+    # person for scale (1.7 m)
+    px = 470; ph = max(7, 1.7 * ppm)
+    d.ellipse([px - 4, G - ph - 8, px + 4, G - ph], fill=MUTED); d.line([(px, G - ph), (px, G)], fill=MUTED, width=4)
+    if q(P.get("grow_at", 0.1) + 1.4): d.text((px + 14, G - 12), "manusia 1.7 m", font=fi(22, 600), fill=MUTED, anchor="lm")
+    # height label
+    qa = q(P.get("label_at", 1.6), 0.5)
+    if qa:
+        yy = Ym(P.get("h", 100.8)); dy = P.get("label_dy", 0)
+        d.line([(TX + 100, yy), (560, yy + dy)], fill=RED, width=4)
+        d.text((575, yy + dy), P.get("label", "100.8 m"), font=fa(int(70 * (0.6 + 0.4 * qa))), fill=RED, anchor="lm")
+        if P.get("sub"): d.text((578, yy + dy + 58), P["sub"], font=fi(30, 700), fill=FG, anchor="lm")
+    # reference lines / band
+    for ln in P.get("lines", []):
+        m, txt, kind = ln[0], ln[1], ln[2]; at = ln[4] if len(ln) > 4 else 0.5; ql = q(at, 0.6)
+        if not ql: continue
+        if kind == "band":
+            w = ln[3]; a = int(70 * ql)
+            band = Image.new("RGBA", (CW, CH), (0, 0, 0, 0)); bd = ImageDraw.Draw(band)
+            bd.rectangle([RX + 4, Ym(m + w), CW - 30, Ym(m - w)], fill=(RED[0], RED[1], RED[2], a)); im.alpha_composite(band); d = ImageDraw.Draw(im)
+        for x in range(RX + 4, CW - 30, 26): d.line([(x, Ym(m)), (x + 14, Ym(m))], fill=RED, width=3)
+        d.text((CW - 34, Ym(m) - 22), txt, font=fi(28, 800), fill=RED, anchor="rm")
+    # LiDAR plane sweep
+    la = P.get("lidar_at")
+    if la is not None and age > la:
+        u = min(1.0, (age - la) / 4.0); x = 160 + u * 700; y = T + 8
+        d.polygon([(x - 28, y), (x + 28, y), (x + 36, y - 6), (x - 20, y - 6)], fill=FG)
+        d.polygon([(x - 6, y - 4), (x + 8, y - 4), (x - 2, y - 22)], fill=FG)
+        for k in range(-3, 4):
+            d.line([(x, y + 6), (x + k * 22, y + 70)], fill=(RED[0], RED[1], RED[2], 160), width=2)
+        if u > 0.15: d.text((CW - 40, T + 130), "LiDAR, 2014", font=fi(30, 800), fill=RED, anchor="rm")
+    # climber with measuring tape
+    ca = P.get("climb_at")
+    if ca is not None and age > ca:
+        u = min(1.0, (age - ca) / P.get("climb_dur", 6.0)); hh = P.get("h", 100.8) * ease_out(u)
+        cy = Ym(hh); cx = TX + 20
+        d.line([(cx + 6, cy), (cx + 6, G)], fill=FG, width=3)          # tape
+        d.ellipse([cx - 12, cy - 12, cx + 12, cy + 12], fill=FG, outline=INK_ON, width=3)
+        d.text((cx + 120, cy), f"{hh:5.1f} m", font=fi(34, 900), fill=RED, anchor="lm")
+    return im
+
+
+_PETA_BN = None
+def info_peta2(P, age):
+    """peta with "view":"malaysia" (Peninsula + Borneo, Natural Earth 50m); optional "typhoon":at"""
+    global _PETA_BN
+    if _PETA_BN is None:
+        import json as _j
+        _PETA_BN = _j.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "assets", "malaysia_borneo_50m.json")))
+    im = Image.new("RGBA", (CW, CH), PANEL_BG); d = ImageDraw.Draw(im)
+    fi = lambda s, w=700: F(FONTMAP.get("inter", "inter"), s, w)
+    fa = lambda s: F(FONTMAP.get("anton", "anton"), s)
+    lon0, lat1, k, x0, y0 = 99.0, 8.6, 45.0, 10, 40
+    X = lambda lon: x0 + (lon - lon0) * k
+    Y = lambda lat: y0 + (lat1 - lat) * k
+    for name, polys in _PETA_BN.items():
+        for poly in polys:
+            pts = [(X(a), Y(b)) for a, b in poly]
+            if name == "Malaysia": d.polygon(pts, fill=MUTED, outline=FG, width=3)
+            else: d.polygon(pts, fill=None, outline=DIM, width=2)
+    ta = P.get("typhoon")
+    if ta is not None and age > ta:
+        qq = ease_out((age - ta) / 0.8)
+        band = Image.new("RGBA", (CW, CH), (0, 0, 0, 0)); bd = ImageDraw.Draw(band)
+        bd.rectangle([0, 0, CW, 36], fill=(RED[0], RED[1], RED[2], int(150 * qq))); im.alpha_composite(band); d = ImageDraw.Draw(im)
+        if qq > 0.6: d.text((CW / 2, 18), "laluan taufan: di utara Sabah", font=fi(26, 800), fill=INK_ON, anchor="mm")
+    da = P.get("dot_at", 0.4)
+    if age > da:
+        q = ease_out((age - da) / 0.6); cx, cy = X(P["lon"]), Y(P["lat"])
+        pr = 12 + 22 * ((age - da) % 1.4) / 1.4; a = int(200 * (1 - ((age - da) % 1.4) / 1.4))
+        d.ellipse([cx - pr, cy - pr, cx + pr, cy + pr], outline=(RED[0], RED[1], RED[2], a), width=5)
+        r = 11 * q; d.ellipse([cx - r, cy - r, cx + r, cy + r], fill=RED)
+        if q > 0.6:
+            lx, ly = P.get("label_xy", (300, 420))
+            d.line([(cx - 14, cy + 6), (lx + text_w(fa(64), P.get("town", "")) + 10, ly)], fill=RED, width=4)
+            d.text((lx, ly), P.get("town", ""), font=fa(64), fill=FG, anchor="lm")
+            d.text((lx, ly + 62), P.get("sub", ""), font=fi(40, 700), fill=MUTED, anchor="lm")
+    return im
+
+MATHS_TYPES.update({"tree"})
+_info_maths_prev10 = info_maths
+def info_maths(P, age):
+    if P["type"] == "tree": return info_tree(P, age)
+    if P["type"] == "peta" and P.get("view") == "malaysia": return info_peta2(P, age)
+    return _info_maths_prev10(P, age)
