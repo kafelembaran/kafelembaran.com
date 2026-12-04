@@ -1,0 +1,156 @@
+{
+ "slug": "kafelembaran-minggu-lepas-hari-ini-3",
+ "date": "2026-12-04",
+ "style": "kopitiam",
+ "title": [
+  "Minggu Lepas",
+  "Hari Ini"
+ ],
+ "intro_say": "Minggu lepas... hari ini.",
+ "outro_say": "Minggu lepas... hari ini.",
+ "intro_quote": [
+  "“Minggu lepas…",
+  "hari ini.”"
+ ],
+ "music": {
+  "file": "kopi-beat-90bpm.wav",
+  "level": 0.12
+ },
+ "scenes": [
+  {
+   "head": {
+    "kind": "big",
+    "text": "1",
+    "sub": "Wayang Kulit Kelantan"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "UNESCO, 2 Disember",
+     "Warisan ke-10 Malaysia"
+    ]
+   },
+   "source": "Bernama; MOTAC",
+   "say": [
+    "Pokok beringin di tepi kali, Tempat berteduh si anak dara;",
+    "Wayang Kulit Kelantan diiktiraf kini, Warisan dunia, bangga negara.",
+    {
+     "say": "UNESCO, dua Disember. Warisan kesepuluh Malaysia.",
+     "show": "UNESCO, 2 Disember. Warisan *ke-10* Malaysia."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "2",
+    "sub": "Kertas SPM bocor"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "8 kertas, 6 subjek",
+     "Ulangan: 11-21 Jan 2027"
+    ]
+   },
+   "source": "Lembaga Peperiksaan, KPM",
+   "say": [
+    "Burung merbuk terbang ke hulu, Hinggap sebentar di dahan jati;",
+    "Kertas SPM bocor, calon pilu, Lapan kertas diulang nanti.",
+    {
+     "say": "Ulangan, sebelas hingga dua puluh satu Januari.",
+     "show": "Ulangan, *11 hingga 21 Januari*."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "3",
+    "sub": "Banjir kilat, Lembah Klang"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Klang: air ~1 m (1 Dis)",
+     "MySiren untuk PBT"
+    ]
+   },
+   "source": "The Star; Fahmi Fadzil",
+   "say": [
+    "Hujan turun di waktu petang, Air bertakung di tepi jalan;",
+    "Banjir kilat datang menyerang, MySiren pula akan diperluaskan.",
+    "Pihak berkuasa tempatan bakal boleh bunyikan amaran."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "4",
+    "sub": "Kereta terbiar"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/c13.jpg",
+    "label": "Mula 1 Jan 2027: 3 saluran tindakan",
+    "credit": "Foto: Encik Tekateki, CC BY 4.0, Wikimedia Commons",
+    "dur": 14
+   },
+   "source": "KPKT",
+   "say": [
+    "Pagi-pagi ke pasar tani, Membeli sayur, membeli ikan;",
+    "Kereta terbiar bertahun di sini, Lebih cepat akan dilupuskan.",
+    {
+     "say": "Mula Januari depan, dengan tiga saluran tindakan.",
+     "show": "Mula Januari depan, dengan *3 saluran* tindakan."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "5",
+    "sub": "Akta Pengangkatan"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Had umur anak angkat",
+     "21 kepada 18 tahun"
+    ]
+   },
+   "source": "Dewan Rakyat, 1 Dis",
+   "say": [
+    "Anak itik di tepi kali, Ibunya menunggu di bawah titi;",
+    {
+     "say": "Akta Pengangkatan dipinda lagi, Had umur lapan belas, berkuat kuasa nanti.",
+     "show": "Akta Pengangkatan dipinda lagi, Had umur *18*, berkuat kuasa nanti."
+    },
+    {
+     "say": "Lulus Dewan Rakyat. Had umur turun, dua puluh satu ke lapan belas.",
+     "show": "Lulus Dewan Rakyat. Had umur turun, *21 ke 18*."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pilihan anda?",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Jumpa",
+     "Jumaat depan"
+    ]
+   },
+   "say": [
+    "Sampan kecil di tepi muara, Didayung perlahan ke tengah lautan;",
+    "Antara lima, mana pilihan saudara? Tulis di komen, jumpa Jumaat depan."
+   ]
+  }
+ ],
+ "max_gap": 0.45,
+ "voice_tempo": 1.0
+}

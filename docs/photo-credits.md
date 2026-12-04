@@ -19,3 +19,6 @@ No NC, no ND. No photos of identifiable people. Credit on screen and in the capt
 - photos/c05.jpg: "Danum Valley lowland rainforest", Iacobndg, CC0, Wikimedia Commons
 - photos/c26.jpg: "Dipterocarp Winged Seed (Shorea sp.)", Bernard Dupont, CC BY-SA 2.0, Wikimedia Commons
 - Map: Natural Earth 1:50m (public domain), video/assets/malaysia_borneo_50m.json
+
+## 2026-12-04 Minggu Lepas Hari Ini #3
+- photos/c13.jpg: "Abandoned Datsun Station Wagon in Johor Bahru", Encik Tekateki, CC BY 4.0, Wikimedia Commons
