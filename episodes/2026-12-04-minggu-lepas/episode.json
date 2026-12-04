@@ -20,11 +20,11 @@
     "sub": "Wayang Kulit Kelantan"
    },
    "panel": {
-    "type": "text",
-    "lines": [
-     "UNESCO, 2 Disember",
-     "Warisan ke-10 Malaysia"
-    ]
+    "type": "photo",
+    "file": "photos/keep_wayang.jpg",
+    "label": "Muzium Negeri Terengganu (gambar hiasan)",
+    "credit": "Foto: Wiki Farazi, CC0, Wikimedia Commons",
+    "dur": 15
    },
    "source": "Bernama; MOTAC",
    "say": [
@@ -43,11 +43,11 @@
     "sub": "Kertas SPM bocor"
    },
    "panel": {
-    "type": "text",
-    "lines": [
-     "8 kertas, 6 subjek",
-     "Ulangan: 11-21 Jan 2027"
-    ]
+    "type": "photo",
+    "file": "photos/keep_dewan.jpg",
+    "label": "Ulangan 11-21 Jan 2027 (gambar hiasan)",
+    "credit": "Foto: rawpixel, CC0",
+    "dur": 15
    },
    "source": "Lembaga Peperiksaan, KPM",
    "say": [
@@ -66,11 +66,11 @@
     "sub": "Banjir kilat, Lembah Klang"
    },
    "panel": {
-    "type": "text",
-    "lines": [
-     "Klang: air ~1 m (1 Dis)",
-     "MySiren untuk PBT"
-    ]
+    "type": "photo",
+    "file": "photos/keep_banjir.jpg",
+    "label": "Banjir di Klang (gambar arkib, Disember 2021)",
+    "credit": "Foto: AiMediaMY, CC BY 3.0, Wikimedia Commons",
+    "dur": 15
    },
    "source": "The Star; Fahmi Fadzil",
    "say": [
@@ -88,9 +88,9 @@
    "panel": {
     "type": "photo",
     "file": "photos/keep_kereta.jpg",
-    "label": "Mula 1 Jan 2027: 3 saluran tindakan",
+    "label": "Mula 1 Jan 2027: 3 saluran tindakan PBT",
     "credit": "Foto: Encik Tekateki, CC BY 4.0, Wikimedia Commons",
-    "dur": 14
+    "dur": 15
    },
    "source": "KPKT",
    "say": [
@@ -109,11 +109,11 @@
     "sub": "Akta Pengangkatan"
    },
    "panel": {
-    "type": "text",
-    "lines": [
-     "Had umur anak angkat",
-     "21 kepada 18 tahun"
-    ]
+    "type": "photo",
+    "file": "photos/keep_parlimen.jpg",
+    "label": "Had umur anak angkat: 21 kepada 18 tahun",
+    "credit": "Foto: CEphoto, Uwe Aranas, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 15
    },
    "source": "Dewan Rakyat, 1 Dis",
    "say": [
@@ -125,6 +125,52 @@
     {
      "say": "Lulus Dewan Rakyat. Had umur turun, dua puluh satu ke lapan belas.",
      "show": "Lulus Dewan Rakyat. Had umur turun, *21 ke 18*."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "6",
+    "sub": "Piala Thomas & Uber"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_bulutangkis.jpg",
+    "label": "Cadangan BWF: 24 pasukan, 3 perlawanan",
+    "credit": "Foto: Syed Ahmad Fathi, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 15
+   },
+   "source": "Reuters; Bernama",
+   "say": [
+    "Pukul bulu di tengah gelanggang, Raket dihayun sepenuh tenaga;",
+    "Piala Thomas formatnya hendak dikurang, Malaysia, Indonesia, membantah juga.",
+    {
+     "say": "Dua puluh empat pasukan, tiga perlawanan sahaja.",
+     "show": "*24 pasukan*, *3 perlawanan* sahaja."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "7",
+    "sub": "Pusat data"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_pusatdata.jpg",
+    "label": "Caj: RM8.50 ke RM89.64/kW (gambar hiasan)",
+    "credit": "Foto: Javier Salinas, CC0",
+    "dur": 15
+   },
+   "source": "Kementerian Digital, 3 Dis",
+   "say": [
+    "Pergi ke kebun memetik terung, Dimasak lemak bersama cili;",
+    "Pusat data makin melambung, Caj sambungan naik lebih sepuluh kali.",
+    {
+     "say": "Projek baharu, lapan puluh sembilan ringgit sekilowatt.",
+     "show": "Projek baharu, *RM89.64* sekilowatt."
     }
    ]
   },
@@ -143,7 +189,7 @@
    },
    "say": [
     "Sampan kecil di tepi muara, Didayung perlahan ke tengah lautan;",
-    "Antara lima, mana pilihan saudara? Tulis di komen, jumpa Jumaat depan."
+    "Antara tujuh, mana pilihan saudara? Tulis di komen, jumpa Jumaat depan."
    ]
   }
  ],

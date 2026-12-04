@@ -22,3 +22,9 @@ No NC, no ND. No photos of identifiable people. Credit on screen and in the capt
 
 ## 2026-12-04 Minggu Lepas Hari Ini #3
 - photos/c13.jpg: "Abandoned Datsun Station Wagon in Johor Bahru", Encik Tekateki, CC BY 4.0, Wikimedia Commons
+- photos/keep_wayang.jpg: "Wayang kulit musical instruments display at Muzium Negeri Terengganu", Wiki Farazi, CC0, Wikimedia Commons
+- photos/keep_dewan.jpg: "Exam hall tables chairs", rawpixel, CC0
+- photos/keep_banjir.jpg: "December 2021 Malaysian floods in Klang", AiMediaMY, CC BY 3.0, Wikimedia Commons (archive photo, labelled)
+- photos/keep_parlimen.jpg: Bangunan Parlimen Malaysia, CEphoto, Uwe Aranas, CC BY-SA 3.0, Wikimedia Commons
+- photos/keep_bulutangkis.jpg: "Shuttlecock on a badminton court", Syed Ahmad Fathi, CC BY-SA 4.0, Wikimedia Commons
+- photos/keep_pusatdata.jpg: data processing centre with rack cabinets, Javier Salinas, CC0 (WordPress Photo Directory)
