@@ -1,6 +1,6 @@
 {
  "episode": "episodes/2026-12-04-minggu-lepas",
- "words": 162,
+ "words": 213,
  "voice_lookup": {
   "sample": [
    {
@@ -163,12 +163,12 @@
  ],
  "voice_wanted": "enzo",
  "post": {
-  "raw_s": 91.2,
-  "final_s": 87.9,
+  "raw_s": 103.5,
+  "final_s": 103.3,
   "tempo": 1.0
  },
  "status": "ok",
  "model": "gemini-3.8-flash-tts",
  "voice": "en-us-enzo",
- "bytes": 4387760
+ "bytes": 4974320
 }
