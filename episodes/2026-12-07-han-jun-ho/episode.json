@@ -761,5 +761,17 @@
     136.66
    ]
   ]
+ },
+ "post": {
+  "scheduled": "2026-12-07T15:00:00+08:00",
+  "metricool_ids": {
+   "instagram+youtube": 457072288,
+   "tiktok": 457072342
+  },
+  "political": true,
+  "book": false,
+  "tiktok": true,
+  "tiktok_caption": "news-framed, no slur quoted",
+  "category": "NEWS_POLITICS"
  }
 }
