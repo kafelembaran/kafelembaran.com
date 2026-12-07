@@ -1,0 +1,765 @@
+{
+ "slug": "kafelembaran-han-jun-ho-kenyataan-rasis",
+ "date": "2026-12-07",
+ "style": "kopitiam",
+ "title": [
+  "Kenyataan rasis",
+  "Calon menteri Korea tentang Singapura"
+ ],
+ "say_as": {
+  "Han Jun-ho": "han jun-ho",
+  "MBC": "em bi si",
+  "AFP": "ei ef pi"
+ },
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Ikut Kafe Lembaran, untuk lebih banyak cerita di antara dua hirupan kopi.",
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kenyataan rasis",
+    "sub": "tentang Singapura, 2011"
+   },
+   "panel": {
+    "type": "quote",
+    "lines": [
+     "Singapura, negara tempat",
+     "bangsa paling kotor di dunia",
+     "hidup bersama... tapi tetap bersih.",
+     "!(Cina, Melayu, India)"
+    ],
+    "at": [
+     0.3,
+     2.4,
+     4.3,
+     8.6
+    ],
+    "by": "Han Jun-ho, temu bual MBC, 2011 (terjemahan)"
+   },
+   "say": [
+    "Singapura, negara tempat bangsa paling kotor di dunia hidup bersama...",
+    "tapi tetap bersih.",
+    "Bangsa yang dimaksudkan? Cina, Melayu, dan India."
+   ],
+   "source": "AFP; Korea JoongAng Daily, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Han Jun-ho",
+    "sub": "calon menteri, Korea Selatan"
+   },
+   "panel": {
+    "type": "timeline",
+    "start": 2011,
+    "end": 2026,
+    "ticks": [],
+    "left": "Temu bual MBC",
+    "right": "Calon menteri",
+    "caption": "{n} tahun kemudian"
+   },
+   "say": [
+    "Kata-kata ini datang daripada Han Jun-ho,",
+    "calon Menteri Dalam Negeri dan Keselamatan Korea Selatan."
+   ],
+   "source": "Korea Herald, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Buku pelancongan",
+    "sub": "temu bual TV MBC, 2011"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_c04.jpg",
+    "label": "Marina Bay, Singapura",
+    "credit": "Foto: Bijay Chaurasia, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 10
+   },
+   "say": [
+    {
+     "say": "Ia diucapkan pada tahun dua ribu sebelas, ketika dia juruhebah stesen TV MBC,",
+     "show": "Ia diucapkan pada tahun *2011*, ketika dia juruhebah stesen TV *MBC*,"
+    },
+    "dalam temu bual tentang buku pelancongannya mengenai Singapura."
+   ],
+   "source": "Korea JoongAng Daily, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Dia tak berhenti",
+    "sub": "soal kecerdasan pula"
+   },
+   "panel": {
+    "type": "quote",
+    "lines": [
+     "Rakyat Singapura",
+     "sebenarnya tidaklah pandai.",
+     "Pelajar Korea di sana",
+     "!lebih pandai."
+    ],
+    "at": [
+     3.3,
+     4.8,
+     6.3,
+     7.9
+    ],
+    "by": "Han Jun-ho, 2011 (terjemahan)",
+    "by_at": 3.3
+   },
+   "say": [
+    "Dan dia tidak berhenti di situ.",
+    "Katanya lagi... rakyat Singapura sebenarnya tidaklah pandai.",
+    "Pelajar Korea yang belajar di sana, lebih pandai."
+   ],
+   "source": "AFP, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "2 ayat",
+    "sub": "3 bangsa dinilai"
+   },
+   "panel": {
+    "type": "label3",
+    "names": [
+     "Cina",
+     "Melayu",
+     "India"
+    ],
+    "names_at": 0.3,
+    "tags": [
+     [
+      "kebersihan",
+      3.5
+     ],
+     [
+      "kecerdasan",
+      5.1
+     ]
+    ]
+   },
+   "say": [
+    {
+     "say": "Dalam dua ayat, dia menilai tiga bangsa...",
+     "show": "Dalam *2 ayat*, dia menilai *3 bangsa*..."
+    },
+    "dari segi kebersihan, dan dari segi kecerdasan."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kenapa rasis?",
+    "sub": "ia melabel seluruh bangsa"
+   },
+   "panel": {
+    "type": "label3",
+    "names": [
+     "Cina",
+     "Melayu",
+     "India"
+    ],
+    "names_at": 0.2,
+    "tag": "Label ikut keturunan",
+    "tag_at": 7.7
+   },
+   "say": [
+    {
+     "say": "Hirup kopi dulu...",
+     "sfx_after": "ahh_A"
+    },
+    "Kenapa kenyataan ini rasis?",
+    "Kerana ia tidak menegur perangai seseorang.",
+    "Ia melabel seluruh bangsa, berdasarkan keturunan."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pujian berlapik hinaan",
+    "sub": "bersih, walaupun..."
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Bersih,",
+     "walaupun penduduknya \"kotor\""
+    ],
+    "size": 64
+   },
+   "say": [
+    "Malah pujiannya terhadap Singapura pun dibina atas penghinaan itu...",
+    "bersih, walaupun penduduknya kotor."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kritikan vs stereotaip",
+    "sub": "ini bezanya"
+   },
+   "panel": {
+    "type": "versus",
+    "left": {
+     "text": "Kritikan|menilai perbuatan",
+     "mark": "yes",
+     "note": "\"Jalan ini kotor\""
+    },
+    "right": {
+     "text": "Stereotaip|menghukum seluruh kaum",
+     "mark": "no",
+     "note": "\"Bangsa X kotor\""
+    }
+   },
+   "say": [
+    "Inilah beza antara kritikan dan stereotaip.",
+    "Kritikan menilai perbuatan.",
+    "Stereotaip menghukum seluruh kaum."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Lebih ironi",
+    "sub": "kementerian untuk semua penduduk"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_c48.jpg",
+    "label": "Kompleks Kerajaan Seoul (gambar hiasan)",
+    "credit": "Foto: Hoseoklee88, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 14
+   },
+   "say": [
+    "Lebih ironi, kementerian yang bakal diterajuinya menjaga keselamatan awam",
+    "dan dasar untuk penduduk asing di Korea.",
+    "Seorang ahli parlimen Korea berkata,",
+    "menghormati semua orang secara sama rata ialah syarat asas untuk jawatan itu."
+   ],
+   "source": "Korea JoongAng Daily, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Rakyat Singapura marah",
+    "sub": "negara berbilang kaum"
+   },
+   "panel": {
+    "type": "photos",
+    "items": [
+     {
+      "file": "photos/keep_c23.jpg",
+      "label": "Chinatown, Singapura",
+      "credit": "Foto: Matti Blume, CC BY-SA 4.0, Wikimedia Commons",
+      "at": 0
+     },
+     {
+      "file": "photos/keep_c25.jpg",
+      "label": "Masjid Sultan, Kampong Glam",
+      "credit": "Foto: Marcin Konsek, CC BY-SA 4.0, Wikimedia Commons",
+      "at": 2.0
+     },
+     {
+      "file": "photos/keep_c33.jpg",
+      "label": "Little India, Singapura",
+      "credit": "Foto: Marcin Konsek, CC BY-SA 4.0, Wikimedia Commons",
+      "at": 4.1
+     },
+     {
+      "file": "photos/keep_c53.jpg",
+      "label": "Incheon (gambar hiasan)",
+      "credit": "Foto: LERK, CC BY-SA 4.0, Wikimedia Commons",
+      "at": 6.2
+     }
+    ],
+    "last_dur": 4
+   },
+   "say": [
+    "Rakyat Singapura marah.",
+    "Ada yang berkata kenyataan ini bercanggah",
+    "dengan nilai berbilang kaum negara mereka,",
+    "dan ada yang membatalkan rancangan melancong ke Korea."
+   ],
+   "source": "Korea Times, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "6 Dis",
+    "sub": "Han memohon maaf"
+   },
+   "panel": {
+    "type": "quote",
+    "lines": [
+     "Saya memohon maaf kerana",
+     "menggunakan bahasa yang",
+     "tidak difikirkan dengan teliti",
+     "semasa temu bual itu."
+    ],
+    "at": [
+     2.2,
+     5.8,
+     6.4,
+     7.3
+    ],
+    "by": "Han Jun-ho kepada AFP, 6 Dis 2026 (terjemahan)"
+   },
+   "say": [
+    {
+     "say": "Pada enam Disember, Han memohon maaf kepada agensi berita AFP,",
+     "show": "Pada *6 Disember*, Han memohon maaf kepada agensi berita *AFP*,"
+    },
+    "kerana menggunakan bahasa yang tidak difikirkan dengan teliti."
+   ],
+   "source": "AFP, 6 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Perhatikan",
+    "sub": "apa yang dimaafkan?"
+   },
+   "panel": {
+    "type": "versus",
+    "left": {
+     "text": "Bahasa|yang digunakan",
+     "mark": "yes",
+     "note": "disebut dalam maaf"
+    },
+    "right": {
+     "text": "Pandangan|di sebalik bahasa",
+     "mark": "no",
+     "note": "tidak disebut"
+    }
+   },
+   "say": [
+    "Tapi perhatikan... maafnya menyebut bahasa,",
+    "bukan pandangan di sebalik bahasa itu.",
+    "Bagi sebahagian rakyat Singapura, maaf itu tidak meredakan kemarahan."
+   ],
+   "source": "Korea Times, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kredibiliti dipersoal",
+    "sub": "pembangkang desak tarik balik"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Rekod akademik",
+     "tidak lengkap"
+    ],
+    "size": 72
+   },
+   "say": [
+    "Kredibilitinya juga sedang dipersoal,",
+    "termasuk rekod akademik yang tidak lengkap dalam dokumen kepada parlimen.",
+    "Pembangkang mendesak pencalonannya ditarik balik."
+   ],
+   "source": "Korea JoongAng Daily; Korea Herald, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "10 Dis",
+    "sub": "sesi pengesahan di parlimen"
+   },
+   "panel": {
+    "type": "calendar",
+    "month": "DIS 2026",
+    "day": "10",
+    "who": "Sesi pengesahan",
+    "note": "Perhimpunan Kebangsaan",
+    "note2": "Korea Selatan"
+   },
+   "say": [
+    {
+     "say": "Sesi pengesahannya di parlimen, pada sepuluh Disember.",
+     "show": "Sesi pengesahannya di parlimen, pada *10 Disember*."
+    }
+   ],
+   "source": "Korea Herald, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pengajaran",
+    "sub": "perkauman tetap menyakitkan"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Hari ini, kita dihina.",
+     "Jaga juga kata-kata kita."
+    ],
+    "size": 64
+   },
+   "say": [
+    "Pengajarannya untuk kita?",
+    "Perkauman tetap menyakitkan, tak kira bangsa mana yang jadi sasaran.",
+    "Hari ini, kita yang dihina.",
+    "Jadi berhati-hatilah juga dengan kata-kata kita sendiri tentang kaum lain."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan untuk anda",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Cukupkah maaf?"
+    ],
+    "size": 96
+   },
+   "say": [
+    "Soalan untuk anda.",
+    "Cukupkah maaf untuk kenyataan seperti ini?",
+    "Tulis di komen."
+   ]
+  }
+ ],
+ "anchors": {
+  "voice.wav": [
+   [
+    "Biar saya",
+    0.0
+   ],
+   [
+    "Singapura, negara",
+    4.6
+   ],
+   [
+    "Bangsa yang",
+    12.0
+   ],
+   [
+    "Kata-kata ini",
+    17.8
+   ],
+   [
+    "Ia diucapkan",
+    24.4
+   ],
+   [
+    "Dan dia tidak",
+    34.0
+   ],
+   [
+    "Katanya lagi",
+    36.1
+   ],
+   [
+    "Pelajar Korea",
+    40.6
+   ],
+   [
+    "Dalam dua ayat",
+    44.0
+   ],
+   [
+    "Hirup kopi",
+    51.1
+   ],
+   [
+    "Kenapa kenyataan",
+    52.8
+   ],
+   [
+    "Kerana ia",
+    55.6
+   ],
+   [
+    "Ia melabel",
+    58.4
+   ],
+   [
+    "Malah pujiannya",
+    62.2
+   ],
+   [
+    "Inilah beza",
+    69.5
+   ],
+   [
+    "Kritikan menilai",
+    72.4
+   ],
+   [
+    "Stereotaip menghukum",
+    74.5
+   ],
+   [
+    "Lebih ironi",
+    78.0
+   ],
+   [
+    "Seorang ahli",
+    84.8
+   ],
+   [
+    "Rakyat Singapura marah",
+    92.2
+   ],
+   [
+    "Ada yang berkata",
+    93.9
+   ],
+   [
+    "dan ada yang",
+    98.5
+   ],
+   [
+    "Pada enam",
+    101.9
+   ],
+   [
+    "Tapi perhatikan",
+    110.2
+   ],
+   [
+    "Bagi sebahagian",
+    116.3
+   ],
+   [
+    "Kredibilitinya",
+    121.4
+   ],
+   [
+    "Pembangkang",
+    127.8
+   ],
+   [
+    "Sesi pengesahannya",
+    130.9
+   ],
+   [
+    "Pengajarannya",
+    134.9
+   ],
+   [
+    "Hari ini, kita",
+    141.2
+   ],
+   [
+    "Jadi berhati",
+    143.4
+   ],
+   [
+    "Soalan untuk",
+    148.3
+   ],
+   [
+    "Cukupkah",
+    149.7
+   ],
+   [
+    "Tulis di",
+    153.0
+   ],
+   [
+    "Ikut Kafe",
+    154.7
+   ]
+  ],
+  "voice_fx.wav": [
+   [
+    "Biar saya",
+    0.0
+   ],
+   [
+    "Singapura, negara",
+    4.2
+   ],
+   [
+    "tapi tetap",
+    9.48
+   ],
+   [
+    "Bangsa yang",
+    10.6
+   ],
+   [
+    "Kata-kata ini",
+    15.46
+   ],
+   [
+    "calon Menteri",
+    18.44
+   ],
+   [
+    "Ia diucapkan",
+    21.44
+   ],
+   [
+    "dalam temu",
+    26.5
+   ],
+   [
+    "Dan dia",
+    30.0
+   ],
+   [
+    "Katanya lagi...",
+    32.04
+   ],
+   [
+    "Pelajar Korea",
+    36.04
+   ],
+   [
+    "Dalam dua",
+    38.84
+   ],
+   [
+    "dari segi",
+    41.52
+   ],
+   [
+    "Hirup kopi",
+    45.08
+   ],
+   [
+    "Kenapa kenyataan",
+    47.12
+   ],
+   [
+    "Kerana ia",
+    49.66
+   ],
+   [
+    "Ia melabel",
+    52.16
+   ],
+   [
+    "Malah pujiannya",
+    55.12
+   ],
+   [
+    "bersih, walaupun",
+    59.3
+   ],
+   [
+    "Inilah beza",
+    61.94
+   ],
+   [
+    "Kritikan menilai",
+    64.68
+   ],
+   [
+    "Stereotaip menghukum",
+    66.58
+   ],
+   [
+    "Lebih ironi,",
+    69.08
+   ],
+   [
+    "dan dasar",
+    73.16
+   ],
+   [
+    "Seorang ahli",
+    75.5
+   ],
+   [
+    "menghormati semua",
+    77.66
+   ],
+   [
+    "Rakyat Singapura",
+    81.98
+   ],
+   [
+    "Ada yang",
+    83.64
+   ],
+   [
+    "dengan nilai",
+    85.8
+   ],
+   [
+    "dan ada",
+    87.84
+   ],
+   [
+    "Pada enam",
+    90.94
+   ],
+   [
+    "kerana menggunakan",
+    95.5
+   ],
+   [
+    "Tapi perhatikan...",
+    98.74
+   ],
+   [
+    "bukan pandangan",
+    102.08
+   ],
+   [
+    "Bagi sebahagian",
+    104.34
+   ],
+   [
+    "Kredibilitinya juga",
+    108.26
+   ],
+   [
+    "termasuk rekod",
+    109.96
+   ],
+   [
+    "Pembangkang mendesak",
+    113.96
+   ],
+   [
+    "Sesi pengesahannya",
+    116.66
+   ],
+   [
+    "Pengajarannya untuk",
+    119.8
+   ],
+   [
+    "Perkauman tetap",
+    121.22
+   ],
+   [
+    "Hari ini,",
+    125.64
+   ],
+   [
+    "Jadi berhati-hatilah",
+    127.64
+   ],
+   [
+    "Soalan untuk",
+    132.0
+   ],
+   [
+    "Cukupkah maaf",
+    133.18
+   ],
+   [
+    "Tulis di",
+    136.02
+   ],
+   [
+    "Ikut Kafe",
+    136.66
+   ]
+  ]
+ }
+}

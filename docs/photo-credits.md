@@ -28,3 +28,11 @@ No NC, no ND. No photos of identifiable people. Credit on screen and in the capt
 - photos/keep_parlimen.jpg: Bangunan Parlimen Malaysia, CEphoto, Uwe Aranas, CC BY-SA 3.0, Wikimedia Commons
 - photos/keep_bulutangkis.jpg: "Shuttlecock on a badminton court", Syed Ahmad Fathi, CC BY-SA 4.0, Wikimedia Commons
 - photos/keep_pusatdata.jpg: data processing centre with rack cabinets, Javier Salinas, CC0 (WordPress Photo Directory)
+
+## 2026-12-07 Han Jun-ho, kenyataan rasis
+- Marina Bay, Singapura: Bijay Chaurasia, CC BY-SA 4.0, Wikimedia Commons (File:Marina Bay Singapore-3499.jpg)
+- Chinatown, Singapura: Matti Blume, CC BY-SA 4.0, Wikimedia Commons (File:Chinatown, Singapore (P1100986).jpg)
+- Masjid Sultan, Kampong Glam: Marcin Konsek, CC BY-SA 4.0, Wikimedia Commons
+- Masjid Abdul Gaffoor, Little India: Marcin Konsek, CC BY-SA 4.0, Wikimedia Commons
+- Kompleks Kerajaan Seoul (gambar hiasan): Hoseoklee88, CC BY-SA 3.0, Wikimedia Commons
+- Stesen Lapangan Terbang Incheon T2 (gambar hiasan): LERK, CC BY-SA 4.0, Wikimedia Commons

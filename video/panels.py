@@ -163,7 +163,7 @@ def info(P, age):
 class Panel:
     def __init__(self, spec, root):
         self.P = spec; self.clip = Clip(os.path.join(root, spec["file"]), spec.get("start", 0)) if spec["type"] == "clip" else None
-        if spec.get("type") == "photo": self.P = dict(spec, _root=root)
+        if spec.get("type") in ("photo", "photos"): self.P = dict(spec, _root=root)
         if self.clip and not os.path.exists(self.clip.path):     # footage missing: fall back to a text panel
             self.clip = None; self.P = {"type": "text", "lines": spec.get("fallback", ["", ""])}
     def render(self, age, dur, frame_fn=None):
@@ -1100,3 +1100,62 @@ def info_maths(P, age):
     if P["type"] == "tree": return info_tree(P, age)
     if P["type"] == "peta" and P.get("view") == "malaysia": return info_peta2(P, age)
     return _info_maths_prev10(P, age)
+
+
+# ---------------- added 7 Dec 2026: Han Jun-ho episode (quote, label3, photos) ----------------
+def info_hanjunho(P, age):
+    t = P["type"]; im = Image.new("RGBA", (CW, CH), PANEL_BG); d = ImageDraw.Draw(im)
+    fi = lambda sz, w=700: F(FONTMAP.get("inter", "inter"), sz, w)
+    if t == "quote":
+        # {"type":"quote","lines":["...","!gold line"],"at":[0.2,1.0,...],"by":"Han Jun-ho, MBC 2011","by_at":0.3}
+        L = P["lines"]; at = P.get("at", [0.2 + 0.5 * j for j in range(len(L))])
+        d.text((44, 10), "“", font=F(FONTMAP.get("lora", "lora"), 210, 700), fill=fade(GOLD, 0.55))
+        sz = P.get("size", 50); fl = lambda s: F(FONTMAP.get("lora", "lora"), s, 700)
+        while sz > 30 and max(text_w(fl(sz), s.lstrip("!")) for s in L) > 840: sz -= 2
+        gap = sz * 1.32; y0 = 250 - (len(L) - 1) * gap / 2
+        for j, s in enumerate(L):
+            k = ease_out((age - at[j]) / 0.45)
+            if k <= 0: continue
+            gold = s.startswith("!"); s = s.lstrip("!")
+            d.text((480, y0 + j * gap + 14 * (1 - k)), s, font=fl(sz), fill=fade(GOLD if gold else FG, k), anchor="mm")
+        if P.get("by"):
+            k = ease_out((age - P.get("by_at", at[0])) / 0.5)
+            if k > 0: d.text((480, CH - 52), P["by"], font=fi(28, 600), fill=fade(MUTED, k), anchor="mm")
+    elif t == "label3":
+        # {"type":"label3","names":["Cina","Melayu","India"],"names_at":0.3,"tags":[["kebersihan",3.4],...],"tag":"Label ikut keturunan","tag_at":7.5}
+        xs = (180, 480, 780)
+        for j, x in enumerate(xs):
+            k = ease_out((age - 0.1 - 0.15 * j) / 0.5)
+            if k <= 0: continue
+            for m, dx in enumerate((-62, 0, 62)):
+                person(d, x + dx, 250 - (14 if m == 1 else 0), 0.62 * (1.08 if m == 1 else 1), fade(FG if m == 1 else MUTED, k))
+            if age > P.get("names_at", 0.3) + 0.15 * j:
+                d.text((x, 345), P["names"][j], font=fi(38), fill=FG, anchor="mm")
+        tags = P.get("tags", [])
+        for j, (txt, ta) in enumerate(tags):
+            k = back_out(min(1, max(0, (age - ta) / 0.35)))
+            if k <= 0: continue
+            y = 420 + j * 0 ; x = 480 + (j - (len(tags) - 1) / 2) * 330
+            f = fi(int(34 * k) + 1); tw = text_w(f, txt)
+            d.rounded_rectangle([x - tw / 2 - 26, y - 30 * k, x + tw / 2 + 26, y + 30 * k], radius=14, fill=RED)
+            d.text((x, y), txt, font=f, fill=FG, anchor="mm")
+        if P.get("tag") and age > P.get("tag_at", 99):
+            k = back_out(min(1, (age - P["tag_at"]) / 0.35)); f = fi(int(46 * k) + 1); tw = text_w(f, P["tag"])
+            T = Image.new("RGBA", (int(tw + 90), 110), (0, 0, 0, 0)); td = ImageDraw.Draw(T)
+            td.rounded_rectangle([4, 4, T.width - 5, T.height - 5], radius=18, fill=RED, outline=FG, width=5)
+            td.text((T.width / 2, T.height / 2), P["tag"], font=f, fill=FG, anchor="mm")
+            T = T.rotate(-4, expand=True, resample=Image.BICUBIC); im.alpha_composite(T, (int(480 - T.width / 2), int(200 - T.height / 2)))
+    elif t == "photos":
+        # {"type":"photos","items":[{"file":..,"label":..,"credit":..,"at":0},...]}  cuts between photos at each "at"
+        items = P["items"]; cur = items[0]
+        for it in items:
+            if age >= it.get("at", 0): cur = it
+        nxt = [it.get("at", 0) for it in items if it.get("at", 0) > cur.get("at", 0)]
+        dur = (min(nxt) if nxt else cur.get("at", 0) + P.get("last_dur", 6)) - cur.get("at", 0)
+        return info_photo(dict(cur, type="photo", _root=P.get("_root", "."), dur=max(1, dur)), age - cur.get("at", 0))
+    return im
+
+MATHS_TYPES.update({"quote", "label3", "photos"})
+_info_maths_prev11 = info_maths
+def info_maths(P, age):
+    return info_hanjunho(P, age) if P["type"] in {"quote", "label3", "photos"} else _info_maths_prev11(P, age)
