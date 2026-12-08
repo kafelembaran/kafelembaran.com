@@ -9,12 +9,11 @@ Oktober tahun lalu, harga Bitcoin mencecah rekod, sekitar seratus dua puluh enam
 Pencetusnya? Sehari sebelum itu, agensi keselamatan Amerika, termasuk NSA, memberi amaran. Syarikat AI telah menemui sesuatu yang menjejaskan keselamatan sebahagian penyulitan yang digunakan hari ini.
 Tiada siapa menyebut Bitcoin. Tapi pasaran tetap panik.
 Di media sosial, ada tiga suspek. Hipotesis Riemann. Kecerdasan buatan. Dan komputer kuantum.
-Suspek pertama, hipotesis Riemann. Teka-teki matematik sejak tahun lapan belas lima puluh sembilan, tentang nombor perdana. Bulan lalu, seorang ahli matematik mengumumkan cadangan bukti dengan bantuan AI, yang masih disemak.
-Tapi ia menerangkan taburan nombor perdana... bukan cara membuka kunci anda. Lagipun, Bitcoin tidak menggunakan penyulitan RSA yang bergantung pada nombor perdana. Suspek pertama, tidak bersalah.
+Suspek pertama, hipotesis Riemann. Kalau anda sudah tonton video Hipotesis Riemann kami, anda tahu jawapannya. Bukti yang diumumkan bulan lalu itu tentang taburan nombor perdana... bukan cara membuka kunci anda. Lagipun, Bitcoin tidak menggunakan penyulitan RSA yang bergantung pada nombor perdana. Suspek pertama, tidak bersalah.
 Hirup kopi dulu...
 Suspek kedua, AI. Pada tiga puluh November, syarikat AI Anthropic menerbitkan kajian. Model AI mereka menemui kaedah kuantum yang lebih pantas, untuk menyerang penyulitan generasi baharu yang direka tahan kuantum. Tapi hanya untuk kunci yang jauh lebih besar daripada yang digunakan sebenar.
 Dan ini bukan penyulitan Bitcoin. Suspek kedua, pencetus panik... tapi bukan pemecah Bitcoin.
-Suspek ketiga, komputer kuantum. Inilah ancaman sebenar. Tandatangan transaksi Bitcoin menggunakan lengkung eliptik. Komputer kuantum yang cukup besar, secara teori, boleh mengira kunci rahsia daripada kunci awam.
+Suspek ketiga, komputer kuantum. Dalam video komputer kuantum kami, kita lihat bagaimana mesin ini boleh memecahkan kunci RSA. Bitcoin menggunakan kunci lengkung eliptik... tapi ia juga terdedah. Komputer kuantum yang cukup besar, secara teori, boleh mengira kunci rahsia Bitcoin daripada kunci awamnya. Inilah ancaman sebenar.
 Masalahnya, mesin sebesar itu belum wujud. Dan Bitcoin boleh dinaik taraf.
 Satu lagi, Bitcoin sudah jatuh lapan minggu berturut-turut, sebelum amaran ini lagi.
 Bandingkan dengan emas. Ia boleh dipegang, dijadikan barang kemas dan komponen elektronik, dan sudah ribuan tahun disimpan sebagai harta. Nilai Bitcoin pula bergantung pada kepercayaan terhadap kodnya. Sebab itu, berita tentang penyulitan boleh menggoncangnya.

@@ -1,0 +1,25 @@
+TOPIC EPISODE: Bitcoin jatuh, tiga suspek (Riemann, AI, komputer kuantum) (finance: TikTok no-book cut, news-style caption, no money words)
+VOICE: enzo
+STYLE: Read in Malaysian Malay, calm and curious, like a friend explaining the news over coffee at a kopitiam, with a light detective feel when naming each suspect. Relaxed pace of about 135 words per minute; keep the same pace from start to end. Short pause at each "...". Say "Bitcoin" as "bit-koin". Say "NSA" as "en es ei". Say "AI" as "ei ai". Say "Riemann" as "ri-man". Say "Anthropic" as "an-thro-pik". Say "RSA" as "ar es ei". Say "Ethereum" as "i-thi-ri-am".
+
+--- paste below ---
+Biar saya terangkan isu ini... di antara dua hirupan kopi.
+
+Oktober tahun lalu, harga Bitcoin mencecah rekod, sekitar seratus dua puluh enam ribu dolar. Pada tiga Disember, ia jatuh hampir empat belas peratus dalam sehari, ke bawah lima puluh satu ribu dolar. Itu kira-kira enam puluh peratus lebih rendah daripada rekodnya.
+Pencetusnya? Sehari sebelum itu, agensi keselamatan Amerika, termasuk NSA, memberi amaran. Syarikat AI telah menemui sesuatu yang menjejaskan keselamatan sebahagian penyulitan yang digunakan hari ini.
+Tiada siapa menyebut Bitcoin. Tapi pasaran tetap panik.
+Di media sosial, ada tiga suspek. Hipotesis Riemann. Kecerdasan buatan. Dan komputer kuantum.
+Suspek pertama, hipotesis Riemann. Teka-teki matematik sejak tahun lapan belas lima puluh sembilan, tentang nombor perdana. Bulan lalu, seorang ahli matematik mengumumkan cadangan bukti dengan bantuan AI, yang masih disemak.
+Tapi ia menerangkan taburan nombor perdana... bukan cara membuka kunci anda. Lagipun, Bitcoin tidak menggunakan penyulitan RSA yang bergantung pada nombor perdana. Suspek pertama, tidak bersalah.
+Hirup kopi dulu...
+Suspek kedua, AI. Pada tiga puluh November, syarikat AI Anthropic menerbitkan kajian. Model AI mereka menemui kaedah kuantum yang lebih pantas, untuk menyerang penyulitan generasi baharu yang direka tahan kuantum. Tapi hanya untuk kunci yang jauh lebih besar daripada yang digunakan sebenar.
+Dan ini bukan penyulitan Bitcoin. Suspek kedua, pencetus panik... tapi bukan pemecah Bitcoin.
+Suspek ketiga, komputer kuantum. Inilah ancaman sebenar. Tandatangan transaksi Bitcoin menggunakan lengkung eliptik. Komputer kuantum yang cukup besar, secara teori, boleh mengira kunci rahsia daripada kunci awam.
+Masalahnya, mesin sebesar itu belum wujud. Dan Bitcoin boleh dinaik taraf.
+Satu lagi, Bitcoin sudah jatuh lapan minggu berturut-turut, sebelum amaran ini lagi.
+Bandingkan dengan emas. Ia boleh dipegang, dijadikan barang kemas dan komponen elektronik, dan sudah ribuan tahun disimpan sebagai harta. Nilai Bitcoin pula bergantung pada kepercayaan terhadap kodnya. Sebab itu, berita tentang penyulitan boleh menggoncangnya.
+Tapi emas juga ada risiko. Tahun ini, emas turun kira-kira enam belas peratus. Bitcoin pula turun lebih tiga puluh dua peratus.
+Pengajarannya? Ketakutan bergerak lebih laju daripada fakta. Sebelum melabur, faham dulu... apa yang menyokong nilai aset anda.
+Soalan untuk anda. Antara emas dan Bitcoin, mana yang anda percaya untuk simpanan jangka panjang? Tulis di komen.
+
+Ikut Kafe Lembaran, untuk lebih banyak cerita di antara dua hirupan kopi.
