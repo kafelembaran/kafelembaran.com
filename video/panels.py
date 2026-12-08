@@ -163,7 +163,7 @@ def info(P, age):
 class Panel:
     def __init__(self, spec, root):
         self.P = spec; self.clip = Clip(os.path.join(root, spec["file"]), spec.get("start", 0)) if spec["type"] == "clip" else None
-        if spec.get("type") in ("photo", "photos"): self.P = dict(spec, _root=root)
+        if spec.get("type") in ("photo", "photos", "tonton"): self.P = dict(spec, _root=root)
         if self.clip and not os.path.exists(self.clip.path):     # footage missing: fall back to a text panel
             self.clip = None; self.P = {"type": "text", "lines": spec.get("fallback", ["", ""])}
     def render(self, age, dur, frame_fn=None):
@@ -1159,3 +1159,130 @@ MATHS_TYPES.update({"quote", "label3", "photos"})
 _info_maths_prev11 = info_maths
 def info_maths(P, age):
     return info_hanjunho(P, age) if P["type"] in {"quote", "label3", "photos"} else _info_maths_prev11(P, age)
+
+
+# ---------------- added 8 Dec 2026: Bitcoin kuantum episode ----------------
+_THUMB = {}
+def info_btc(P, age):
+    t = P["type"]; im = Image.new("RGBA", (CW, CH), PANEL_BG); d = ImageDraw.Draw(im)
+    fi = lambda s, w=700: F(FONTMAP.get("inter", "inter"), s, w)
+    fa = lambda s: F(FONTMAP.get("anton", "anton"), s)
+    q = lambda at, dur=0.7: (ease_out((age - at) / dur) if age > at else 0)
+    if t == "btcdrop":
+        # {"type":"btcdrop","pts":[["Okt 25",126.2],...],"draw":[a,b],"drop_at":c,"note":"..."}  price in USD thousand
+        pts = P["pts"]; L, R, T, B = 90, CW - 60, 70, CH - 90; lo, hi = 40, 135
+        X = lambda i: L + (R - L) * i / (len(pts) - 1); Y = lambda v: B - (B - T) * (v - lo) / (hi - lo)
+        for v in (50, 75, 100, 125):
+            d.line([L, Y(v), R, Y(v)], fill=fade(MUTED, 0.25), width=2)
+            d.text((L - 12, Y(v)), f"${v}k", font=fi(22, 600), fill=MUTED, anchor="rm")
+        a0, a1 = P.get("draw", [0.2, 2.4]); k = min(1, max(0, (age - a0) / (a1 - a0))) * (len(pts) - 1)
+        n = int(k)
+        xy = [(X(i), Y(pts[i][1])) for i in range(n + 1)]
+        if n < len(pts) - 1 and k > n:
+            f = k - n; x0, y0 = xy[-1]; x1, y1 = X(n + 1), Y(pts[n + 1][1]); xy.append((x0 + (x1 - x0) * f, y0 + (y1 - y0) * f))
+        if len(xy) > 1: d.line(xy, fill=GOLD, width=7, joint="curve")
+        for i in range(min(n + 1, len(pts))):
+            x, y = X(i), Y(pts[i][1]); first, last = i == 0, i == len(pts) - 1
+            d.ellipse([x - 8, y - 8, x + 8, y + 8], fill=RED if last else GOLD)
+            d.text((x, B + 30), pts[i][0], font=fi(20, 600), fill=MUTED, anchor="mm")
+            if first or last:
+                d.text((x + (14 if first else -14), y - 30), f"${pts[i][1]:g}k", font=fi(34, 900), fill=RED if last else FG, anchor="lm" if first else "rm")
+        qd = q(P.get("drop_at", 99), 0.4)
+        if qd:
+            d.text((R - 10, T + 40), P.get("drop", "-60%"), font=fa(int(110 * (0.6 + 0.4 * back_out(qd)))), fill=RED, anchor="rm")
+        if P.get("note"): d.text((CW / 2, CH - 26), P["note"], font=fi(20, 500), fill=MUTED, anchor="mm")
+    elif t == "suspects":
+        # {"type":"suspects","names":[...],"marks":["ζ","AI","Q"],"at":[..3],"focus":i or -1,"verdicts":[[i,"text","green|gold|red",at],...]}
+        names = P["names"]; marks = P.get("marks", ["?"] * 3); at = P.get("at", [0.2, 0.5, 0.8]); fc = P.get("focus", -1)
+        cg = {"green": (90, 190, 120, 255), "gold": GOLD, "red": RED}
+        for i in range(3):
+            k = q(at[i], 0.5)
+            if not k: continue
+            cx = 170 + i * 310; dim = 1.0 if fc in (-1, i) else 0.35
+            d.rounded_rectangle([cx - 135, 70 + 20 * (1 - k), cx + 135, 400], radius=22, outline=fade(FG, k * dim), width=4, fill=fade(PANEL_BG, 1))
+            d.text((cx, 190), marks[i], font=fa(110) if len(marks[i]) > 1 else F(FONTMAP.get("lora", "lora"), 140, 700), fill=fade(GOLD, k * dim), anchor="mm")
+            d.text((cx, 330), names[i], font=fi(34, 800), fill=fade(FG, k * dim), anchor="mm")
+            d.text((cx, 40), f"Suspek {i + 1}", font=fi(24, 700), fill=fade(MUTED, k * dim), anchor="mm")
+        for i, txt, c, ta in P.get("verdicts", []):
+            k = q(ta, 0.35)
+            if not k: continue
+            cx = 170 + i * 310; f = fi(int(28 * (0.7 + 0.3 * back_out(k))), 900); tw = text_w(f, txt)
+            T = Image.new("RGBA", (int(tw + 40), 64), (0, 0, 0, 0)); td = ImageDraw.Draw(T)
+            td.rounded_rectangle([2, 2, T.width - 3, 61], radius=12, fill=cg[c], outline=FG, width=3)
+            td.text((T.width / 2, 32), txt, font=f, fill=FG if c != "gold" else (30, 30, 30, 255), anchor="mm")
+            T = T.rotate(-6, expand=True, resample=Image.BICUBIC); im.alpha_composite(T, (int(cx - T.width / 2), int(452 - T.height / 2)))
+    elif t == "tonton":
+        # {"type":"tonton","file":"media frame jpg","title":"Hipotesis Riemann","sub":"video sebelum ini","at":0.2}
+        k = q(P.get("at", 0.2), 0.5)
+        key = P["file"]
+        if key not in _THUMB:
+            th = Image.open(os.path.join(P.get("_root", "."), key)).convert("RGBA"); th.thumbnail((270, 470)); _THUMB[key] = th
+        th = _THUMB[key]
+        if k:
+            x0, y0 = 70, int((CH - th.height) / 2 + 30 * (1 - k))
+            d.rounded_rectangle([x0 - 6, y0 - 6, x0 + th.width + 6, y0 + th.height + 6], radius=16, fill=GOLD)
+            im.alpha_composite(th, (x0, y0))
+            tri = [(x0 + th.width / 2 - 30, y0 + th.height / 2 - 40), (x0 + th.width / 2 - 30, y0 + th.height / 2 + 40), (x0 + th.width / 2 + 42, y0 + th.height / 2)]
+            d.ellipse([x0 + th.width / 2 - 62, y0 + th.height / 2 - 62, x0 + th.width / 2 + 62, y0 + th.height / 2 + 62], fill=(0, 0, 0, 140))
+            d.polygon(tri, fill=FG)
+            tx = x0 + th.width + 50
+            d.text((tx, 170), P.get("kicker", "Tonton juga"), font=fi(34, 700), fill=fade(MUTED, k), anchor="lm")
+            ttl = P["title"].split("|")
+            for j, s in enumerate(ttl): d.text((tx, 240 + j * 70), s, font=fi(56, 900), fill=fade(GOLD, k), anchor="lm")
+            d.text((tx, 260 + len(ttl) * 70), P.get("sub", "video sebelum ini"), font=fi(30, 600), fill=fade(FG, k), anchor="lm")
+    elif t == "ecurve":
+        # {"type":"ecurve","fwd_at":a,"rev_at":b}  y^2 = x^3 + 7; private key -> public key easy, back is hard
+        ox, oy, sc = 290, 280, 80
+        import math as _m
+        up, dn = [], []
+        x = -1.913
+        while x <= 2.6:
+            yy = x ** 3 + 7
+            if yy >= 0: y = _m.sqrt(yy) / 2.0; up.append((ox + x * sc, oy - y * sc)); dn.append((ox + x * sc, oy + y * sc))
+            x += 0.01
+        curve = dn[::-1] + up; kc = q(0.1, 1.2); m = int(len(curve) * kc)
+        if m > 1: d.line(curve[:m], fill=GOLD, width=6)
+        d.line([ox - 260, oy, ox + 280, oy], fill=fade(MUTED, 0.4), width=2)
+        d.text((ox, 40), "y² = x³ + 7", font=F(FONTMAP.get("lora", "lora"), 40, 700), fill=FG, anchor="mm")
+        d.text((ox, CH - 30), "lengkung eliptik Bitcoin (secp256k1)", font=fi(22, 600), fill=MUTED, anchor="mm")
+        bx = 640
+        k1 = q(P.get("fwd_at", 1.0), 0.6); k2 = q(P.get("rev_at", 99), 0.6)
+        if k1:
+            d.rounded_rectangle([bx, 90, bx + 280, 170], radius=14, fill=fade(FG, k1)); d.text((bx + 140, 130), "Kunci rahsia", font=fi(32, 900), fill=PANEL_BG, anchor="mm")
+            d.line([bx + 140, 180, bx + 140, 300], fill=fade(GOLD, k1), width=8); d.polygon([(bx + 120, 290), (bx + 160, 290), (bx + 140, 320)], fill=fade(GOLD, k1))
+            d.text((bx + 160, 240), "mudah", font=fi(28, 800), fill=fade(GOLD, k1), anchor="lm")
+            d.rounded_rectangle([bx, 330, bx + 280, 410], radius=14, fill=fade(GOLD, k1)); d.text((bx + 140, 370), "Kunci awam", font=fi(32, 900), fill=PANEL_BG, anchor="mm")
+        if k2:
+            d.line([bx - 20, 320, bx - 20, 190], fill=fade(RED, k2), width=8); d.polygon([(bx - 40, 200), (bx, 200), (bx - 20, 170)], fill=fade(RED, k2))
+            d.text((bx + 140, 470), "Balik: mustahil hari ini", font=fi(28, 800), fill=fade(FG, k2), anchor="mm")
+            d.text((bx + 140, 506), "kuantum: secara teori boleh", font=fi(24, 700), fill=fade(RED, k2), anchor="mm")
+    elif t == "keysize":
+        # {"type":"keysize","at":[a,b]}  illustration, not to scale
+        L = 60; at = P.get("at", [0.3, 1.5])
+        rows = [("Saiz kunci yang digunakan", 160, FG, at[0]), ("Saiz di mana serangan AI lebih pantas", 830, RED, at[1])]
+        for j, (lab, w, c, ta) in enumerate(rows):
+            k = q(ta, 0.9)
+            if not k: continue
+            y = 120 + j * 190
+            d.text((L, y), lab, font=fi(34, 800), fill=FG, anchor="lm")
+            d.rectangle([L, y + 40, L + w * k, y + 120], fill=c)
+            if j == 1 and k > 0.95: d.text((L + w - 10, y + 80), "...", font=fi(60, 900), fill=FG, anchor="rm")
+        d.text((CW / 2, CH - 30), "ilustrasi, bukan skala sebenar", font=fi(22, 500), fill=MUTED, anchor="mm")
+    elif t == "streak":
+        # {"type":"streak","n":8,"at":a,"pace":p}  red weekly boxes counting up
+        n = P.get("n", 8); a = P.get("at", 0.3); pace = P.get("pace", 0.3)
+        shown = int(max(0, age - a) / pace) + 1 if age > a else 0
+        w = 92; gap = 18; x0 = (CW - (n * w + (n - 1) * gap)) / 2
+        for i in range(min(shown, n)):
+            x = x0 + i * (w + gap); y = 150 + i * 22
+            d.rounded_rectangle([x, y, x + w, y + 150], radius=12, fill=RED)
+            d.text((x + w / 2, y + 75), "▼", font=fi(48, 900), fill=FG, anchor="mm")
+            d.text((x + w / 2, y + 185), f"M{i + 1}", font=fi(24, 700), fill=MUTED, anchor="mm")
+        if shown >= n: d.text((CW / 2, 70), f"{n} minggu turun berturut-turut", font=fi(40, 900), fill=FG, anchor="mm")
+    return im
+
+BTC_TYPES = {"btcdrop", "suspects", "tonton", "ecurve", "keysize", "streak"}
+MATHS_TYPES.update(BTC_TYPES)
+_info_maths_prev12 = info_maths
+def info_maths(P, age):
+    return info_btc(P, age) if P["type"] in BTC_TYPES else _info_maths_prev12(P, age)

@@ -1,0 +1,830 @@
+{
+ "slug": "kafelembaran-bitcoin-tiga-suspek",
+ "date": "2026-12-14",
+ "style": "kopitiam",
+ "title": [
+  "Bitcoin jatuh 60%",
+  "Riemann, AI atau kuantum?"
+ ],
+ "say_as": {
+  "Bitcoin": "bit-koin",
+  "NSA": "en es ei",
+  "AI": "ei ai",
+  "Riemann": "ri-man",
+  "Anthropic": "an-thro-pik",
+  "RSA": "ar es ei"
+ },
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Ikut Kafe Lembaran, untuk lebih banyak cerita di antara dua hirupan kopi.",
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "Dari rekod ke bawah",
+    "sub": "harga Bitcoin, USD"
+   },
+   "panel": {
+    "type": "btcdrop",
+    "pts": [
+     [
+      "Okt 25",
+      126.2
+     ],
+     [
+      "Feb 26",
+      60
+     ],
+     [
+      "Jul 26",
+      58
+     ],
+     [
+      "Okt 26",
+      85.3
+     ],
+     [
+      "Nov 26",
+      77.1
+     ],
+     [
+      "2 Dis",
+      59.8
+     ],
+     [
+      "3 Dis",
+      51
+     ]
+    ],
+    "draw": [
+     0.3,
+     11.0
+    ],
+    "drop_at": 13.0,
+    "drop": "-60%",
+    "note": "titik harga terpilih"
+   },
+   "say": [
+    {
+     "say": "Oktober tahun lalu, harga Bitcoin mencecah rekod, sekitar seratus dua puluh enam ribu dolar.",
+     "show": "Oktober tahun lalu, harga Bitcoin mencecah rekod, sekitar *$126,000*."
+    },
+    {
+     "say": "Pada tiga Disember, ia jatuh hampir empat belas peratus dalam sehari,",
+     "show": "Pada *3 Disember*, ia jatuh hampir *14%* dalam sehari,"
+    },
+    {
+     "say": "ke bawah lima puluh satu ribu dolar.",
+     "show": "ke bawah *$51,000*."
+    },
+    {
+     "say": "Itu kira-kira enam puluh peratus lebih rendah daripada rekodnya.",
+     "show": "Itu kira-kira *60%* lebih rendah daripada rekodnya."
+    }
+   ],
+   "source": "Fortune; Forklog; Bitcoin Magazine, 2025-2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pencetusnya?",
+    "sub": "amaran keselamatan, 2 Dis"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_c07.jpg",
+    "label": "Papan tanda NSA, Maryland, AS",
+    "credit": "Foto: Famartin, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 7
+   },
+   "say": [
+    "Pencetusnya? Sehari sebelum itu, agensi keselamatan Amerika, termasuk NSA, memberi amaran."
+   ],
+   "source": "Al Jazeera/Reuters, 3 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Amaran",
+    "sub": "NSA, CISA dan Rumah Putih"
+   },
+   "panel": {
+    "type": "quote",
+    "lines": [
+     "...menjejaskan keselamatan",
+     "sebahagian kriptografi",
+     "yang digunakan hari ini.",
+     "!Tiada ancaman segera."
+    ],
+    "at": [
+     0.3,
+     0.8,
+     1.3,
+     4.0
+    ],
+    "by": "Kenyataan bersama, 2 Dis 2026 (terjemahan)"
+   },
+   "say": [
+    "Syarikat AI telah menemui sesuatu yang menjejaskan keselamatan",
+    "sebahagian penyulitan yang digunakan hari ini."
+   ],
+   "source": "Bitcoin Magazine, 3 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Tiada siapa sebut Bitcoin",
+    "sub": "tapi pasaran panik"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Bitcoin?",
+     "Tidak disebut."
+    ],
+    "size": 80
+   },
+   "say": [
+    "Tiada siapa menyebut Bitcoin.",
+    "Tapi pasaran tetap panik."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Tiga suspek",
+    "sub": "siapa yang bersalah?"
+   },
+   "panel": {
+    "type": "suspects",
+    "names": [
+     "Riemann",
+     "AI",
+     "Kuantum"
+    ],
+    "marks": [
+     "2,3,5",
+     "AI",
+     "Q"
+    ],
+    "at": [
+     2.6,
+     4.0,
+     5.4
+    ]
+   },
+   "say": [
+    "Di media sosial, ada tiga suspek.",
+    "Hipotesis Riemann.",
+    "Kecerdasan buatan.",
+    "Dan komputer kuantum."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Suspek 1: Riemann",
+    "sub": "tonton video kami"
+   },
+   "panel": {
+    "type": "tonton",
+    "file": "thumbs/hipotesis-riemann_0.8.jpg",
+    "title": "Hipotesis|Riemann",
+    "sub": "video sebelum ini",
+    "at": 2.8
+   },
+   "say": [
+    "Suspek pertama, hipotesis Riemann.",
+    "Kalau anda sudah tonton video Hipotesis Riemann kami,",
+    "anda tahu jawapannya."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Nombor perdana",
+    "sub": "bukan kunci anda"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Taburan nombor perdana",
+     "bukan cara buka kunci"
+    ],
+    "size": 60
+   },
+   "say": [
+    "Bukti yang diumumkan bulan lalu itu tentang taburan nombor perdana...",
+    "bukan cara membuka kunci anda.",
+    "Lagipun, Bitcoin tidak menggunakan penyulitan RSA",
+    "yang bergantung pada nombor perdana."
+   ],
+   "source": "The Block (K33), 27 Nov 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Keputusan",
+    "sub": "suspek pertama"
+   },
+   "panel": {
+    "type": "suspects",
+    "names": [
+     "Riemann",
+     "AI",
+     "Kuantum"
+    ],
+    "marks": [
+     "2,3,5",
+     "AI",
+     "Q"
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "focus": 0,
+    "verdicts": [
+     [
+      0,
+      "Tidak bersalah",
+      "green",
+      1.2
+     ]
+    ]
+   },
+   "say": [
+    "Suspek pertama, tidak bersalah."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Suspek 2: AI",
+    "sub": "kajian Anthropic, 30 Nov"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "4 kertas kajian",
+     "kriptografi kekisi"
+    ],
+    "size": 64
+   },
+   "say": [
+    {
+     "say": "Hirup kopi dulu...",
+     "sfx_after": "ahh_A"
+    },
+    "Suspek kedua, AI.",
+    {
+     "say": "Pada tiga puluh November, syarikat AI Anthropic menerbitkan kajian.",
+     "show": "Pada *30 November*, syarikat AI Anthropic menerbitkan kajian."
+    }
+   ],
+   "source": "Anthropic, 30 Nov 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Lebih pantas, tapi...",
+    "sub": "hanya untuk kunci gergasi"
+   },
+   "panel": {
+    "type": "keysize",
+    "at": [
+     0.3,
+     7.5
+    ]
+   },
+   "say": [
+    "Model AI mereka menemui kaedah kuantum yang lebih pantas,",
+    "untuk menyerang penyulitan generasi baharu yang direka tahan kuantum.",
+    "Tapi hanya untuk kunci yang jauh lebih besar daripada yang digunakan sebenar."
+   ],
+   "source": "Cryptography Incident Review Group, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Keputusan",
+    "sub": "suspek kedua"
+   },
+   "panel": {
+    "type": "suspects",
+    "names": [
+     "Riemann",
+     "AI",
+     "Kuantum"
+    ],
+    "marks": [
+     "2,3,5",
+     "AI",
+     "Q"
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "focus": 1,
+    "verdicts": [
+     [
+      0,
+      "Tidak bersalah",
+      "green",
+      0
+     ],
+     [
+      1,
+      "Pencetus panik",
+      "gold",
+      3.4
+     ]
+    ]
+   },
+   "say": [
+    "Dan ini bukan penyulitan Bitcoin.",
+    "Suspek kedua, pencetus panik... tapi bukan pemecah Bitcoin."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Suspek 3: kuantum",
+    "sub": "tonton video kami"
+   },
+   "panel": {
+    "type": "tonton",
+    "file": "thumbs/komputer-kuantum_0.8.jpg",
+    "title": "Komputer|kuantum",
+    "sub": "memecahkan kunci RSA",
+    "at": 2.8
+   },
+   "say": [
+    "Suspek ketiga, komputer kuantum.",
+    "Dalam video komputer kuantum kami,",
+    "kita lihat bagaimana mesin ini boleh memecahkan kunci RSA."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Lengkung eliptik",
+    "sub": "kunci Bitcoin"
+   },
+   "panel": {
+    "type": "ecurve",
+    "fwd_at": 0.8,
+    "rev_at": 7.6
+   },
+   "say": [
+    "Bitcoin menggunakan kunci lengkung eliptik... tapi ia juga terdedah.",
+    "Komputer kuantum yang cukup besar, secara teori,",
+    "boleh mengira kunci rahsia Bitcoin daripada kunci awamnya."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Keputusan",
+    "sub": "suspek ketiga"
+   },
+   "panel": {
+    "type": "suspects",
+    "names": [
+     "Riemann",
+     "AI",
+     "Kuantum"
+    ],
+    "marks": [
+     "2,3,5",
+     "AI",
+     "Q"
+    ],
+    "at": [
+     0,
+     0,
+     0
+    ],
+    "focus": 2,
+    "verdicts": [
+     [
+      0,
+      "Tidak bersalah",
+      "green",
+      0
+     ],
+     [
+      1,
+      "Pencetus panik",
+      "gold",
+      0
+     ],
+     [
+      2,
+      "Ancaman sebenar",
+      "red",
+      0.5
+     ]
+    ]
+   },
+   "say": [
+    "Inilah ancaman sebenar."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Belum wujud",
+    "sub": "dan Bitcoin boleh dinaik taraf"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_c16.jpg",
+    "label": "Komputer kuantum IBM (gambar hiasan)",
+    "credit": "Foto: OJB Quantum, CC BY 4.0, Wikimedia Commons",
+    "dur": 6
+   },
+   "say": [
+    "Masalahnya, mesin sebesar itu belum wujud.",
+    "Dan Bitcoin boleh dinaik taraf."
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "8 minggu",
+    "sub": "jatuh sebelum amaran"
+   },
+   "panel": {
+    "type": "streak",
+    "n": 8,
+    "at": 0.4,
+    "pace": 0.35
+   },
+   "say": [
+    {
+     "say": "Satu lagi, Bitcoin sudah jatuh lapan minggu berturut-turut, sebelum amaran ini lagi.",
+     "show": "Satu lagi, Bitcoin sudah jatuh *8 minggu* berturut-turut, sebelum amaran ini lagi."
+    }
+   ],
+   "source": "CoinStats, 2 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Bandingkan dengan emas",
+    "sub": "nilai yang boleh dipegang"
+   },
+   "panel": {
+    "type": "photos",
+    "items": [
+     {
+      "file": "photos/keep_c26.jpg",
+      "label": "Jongkong emas",
+      "credit": "Foto: istara, CC0, Wikimedia Commons",
+      "at": 0
+     },
+     {
+      "file": "photos/keep_c29.jpg",
+      "label": "Barang kemas emas",
+      "credit": "Foto: Tongkwim, CC0, Wikimedia Commons",
+      "at": 3.0
+     }
+    ],
+    "last_dur": 6
+   },
+   "say": [
+    "Bandingkan dengan emas.",
+    "Ia boleh dipegang, dijadikan barang kemas dan komponen elektronik,",
+    "dan sudah ribuan tahun disimpan sebagai harta."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Nilai Bitcoin",
+    "sub": "bergantung pada kepercayaan"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Emas: boleh dipegang",
+     "Bitcoin: percaya pada kod"
+    ],
+    "size": 58
+   },
+   "say": [
+    "Nilai Bitcoin pula bergantung pada kepercayaan terhadap kodnya.",
+    "Sebab itu, berita tentang penyulitan boleh menggoncangnya."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Emas pun ada risiko",
+    "sub": "prestasi 2026"
+   },
+   "panel": {
+    "type": "hbars",
+    "title": "Prestasi 2026, setakat 3 Dis",
+    "rows": [
+     [
+      "Emas",
+      16,
+      "accent",
+      "-16%"
+     ],
+     [
+      "Bitcoin",
+      32.6,
+      "red",
+      "-32.6%"
+     ]
+    ],
+    "at": [
+     4.4,
+     7.9
+    ]
+   },
+   "say": [
+    "Tapi emas juga ada risiko.",
+    {
+     "say": "Tahun ini, emas turun kira-kira enam belas peratus.",
+     "show": "Tahun ini, emas turun kira-kira *16%*."
+    },
+    {
+     "say": "Bitcoin pula turun lebih tiga puluh dua peratus.",
+     "show": "Bitcoin pula turun lebih *32%*."
+    }
+   ],
+   "source": "The Motley Fool, 3 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pengajaran",
+    "sub": "takut lebih laju daripada fakta"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Faham dulu:",
+     "apa yang menyokong nilainya?"
+    ],
+    "size": 60
+   },
+   "say": [
+    "Pengajarannya? Ketakutan bergerak lebih laju daripada fakta.",
+    "Sebelum melabur, faham dulu... apa yang menyokong nilai aset anda."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan untuk anda",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Emas atau Bitcoin?"
+    ],
+    "size": 84
+   },
+   "say": [
+    "Soalan untuk anda.",
+    "Antara emas dan Bitcoin,",
+    "mana yang anda percaya untuk simpanan jangka panjang?",
+    "Tulis di komen."
+   ]
+  }
+ ],
+ "anchors": {
+  "voice_fx.wav": [
+   [
+    "Biar saya terangkan",
+    0.0
+   ],
+   [
+    "Oktober tahun lalu,",
+    3.5
+   ],
+   [
+    "Pada tiga Disember,",
+    9.22
+   ],
+   [
+    "ke bawah lima",
+    13.34
+   ],
+   [
+    "Itu kira-kira enam",
+    15.62
+   ],
+   [
+    "Pencetusnya? Sehari sebelum",
+    18.98
+   ],
+   [
+    "Syarikat AI telah",
+    25.68
+   ],
+   [
+    "sebahagian penyulitan yang",
+    29.22
+   ],
+   [
+    "Tiada siapa menyebut",
+    31.78
+   ],
+   [
+    "Tapi pasaran tetap",
+    33.56
+   ],
+   [
+    "Di media sosial,",
+    35.58
+   ],
+   [
+    "Hipotesis Riemann.",
+    37.84
+   ],
+   [
+    "Kecerdasan buatan.",
+    39.3
+   ],
+   [
+    "Dan komputer kuantum.",
+    40.64
+   ],
+   [
+    "Suspek pertama, hipotesis",
+    41.9
+   ],
+   [
+    "Kalau anda sudah",
+    44.42
+   ],
+   [
+    "anda tahu jawapannya.",
+    47.06
+   ],
+   [
+    "Bukti yang diumumkan",
+    48.4
+   ],
+   [
+    "bukan cara membuka",
+    51.92
+   ],
+   [
+    "Lagipun, Bitcoin tidak",
+    53.94
+   ],
+   [
+    "yang bergantung pada",
+    56.4
+   ],
+   [
+    "Suspek pertama, tidak",
+    58.3
+   ],
+   [
+    "Hirup kopi dulu...",
+    60.48
+   ],
+   [
+    "Suspek kedua, AI.",
+    62.34
+   ],
+   [
+    "Pada tiga puluh",
+    64.48
+   ],
+   [
+    "Model AI mereka",
+    68.56
+   ],
+   [
+    "untuk menyerang penyulitan",
+    71.74
+   ],
+   [
+    "Tapi hanya untuk",
+    75.58
+   ],
+   [
+    "Dan ini bukan",
+    80.36
+   ],
+   [
+    "Suspek kedua, pencetus",
+    82.56
+   ],
+   [
+    "Suspek ketiga, komputer",
+    86.8
+   ],
+   [
+    "Dalam video komputer",
+    89.26
+   ],
+   [
+    "kita lihat bagaimana",
+    91.26
+   ],
+   [
+    "Bitcoin menggunakan kunci",
+    94.68
+   ],
+   [
+    "Komputer kuantum yang",
+    99.06
+   ],
+   [
+    "boleh mengira kunci",
+    101.76
+   ],
+   [
+    "Inilah ancaman sebenar.",
+    105.52
+   ],
+   [
+    "Masalahnya, mesin sebesar",
+    107.22
+   ],
+   [
+    "Dan Bitcoin boleh",
+    109.64
+   ],
+   [
+    "Satu lagi, Bitcoin",
+    112.0
+   ],
+   [
+    "Bandingkan dengan emas.",
+    117.14
+   ],
+   [
+    "Ia boleh dipegang,",
+    118.5
+   ],
+   [
+    "dan sudah ribuan",
+    122.76
+   ],
+   [
+    "Nilai Bitcoin pula",
+    126.2
+   ],
+   [
+    "Sebab itu, berita",
+    130.4
+   ],
+   [
+    "Tapi emas juga",
+    134.36
+   ],
+   [
+    "Tahun ini, emas",
+    136.86
+   ],
+   [
+    "Bitcoin pula turun",
+    140.34
+   ],
+   [
+    "Pengajarannya? Ketakutan bergerak",
+    143.62
+   ],
+   [
+    "Sebelum melabur, faham",
+    147.86
+   ],
+   [
+    "Soalan untuk anda.",
+    152.4
+   ],
+   [
+    "Antara emas dan",
+    153.62
+   ],
+   [
+    "mana yang anda",
+    155.4
+   ],
+   [
+    "Tulis di komen.",
+    158.22
+   ],
+   [
+    "Ikut Kafe Lembaran,",
+    159.14
+   ]
+  ]
+ }
+}
