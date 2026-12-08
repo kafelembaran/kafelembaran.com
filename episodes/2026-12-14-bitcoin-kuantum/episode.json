@@ -826,5 +826,18 @@
     159.14
    ]
   ]
+ },
+ "post": {
+  "scheduled": "2026-12-08T15:00:00+08:00",
+  "metricool_ids": {
+   "instagram+youtube": 458739156,
+   "tiktok": 458739189
+  },
+  "finance": true,
+  "book": false,
+  "tiktok": true,
+  "tiktok_caption": "tech-news framing, no money words",
+  "category": "SCIENCE_TECHNOLOGY",
+  "note": "folder dated 14 Dec but posted 8 Dec"
  }
 }
