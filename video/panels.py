@@ -1286,3 +1286,46 @@ MATHS_TYPES.update(BTC_TYPES)
 _info_maths_prev12 = info_maths
 def info_maths(P, age):
     return info_btc(P, age) if P["type"] in BTC_TYPES else _info_maths_prev12(P, age)
+
+
+# ---------------- added 9 Dec 2026: Dolar episode (chips, bignum) ----------------
+def info_dolar(P, age):
+    t = P["type"]; im = Image.new("RGBA", (CW, CH), PANEL_BG); d = ImageDraw.Draw(im)
+    fi = lambda s, w=700: F(FONTMAP.get("inter", "inter"), s, w)
+    fa = lambda s: F(FONTMAP.get("anton", "anton"), s)
+    q = lambda at, dur=0.6: (ease_out((age - at) / dur) if age > at else 0)
+    if t == "chips":
+        # {"type":"chips","title":"...","items":[["China","on",0.3],["Arab Saudi","off",3.0,"menarik diri"]],"cols":2}
+        if P.get("title"): d.text((CW / 2, 52), P["title"], font=fi(36, 800), fill=FG, anchor="mm")
+        items = P["items"]; cols = P.get("cols", 2); rows = (len(items) + cols - 1) // cols
+        w, h, gx, gy = 400, 84, 40, 26; x0 = (CW - (cols * w + (cols - 1) * gx)) / 2; y0 = 110 + max(0, (4 - rows)) * 30
+        for i, it in enumerate(items):
+            txt, st, at = it[0], it[1], it[2]; k = q(at, 0.45)
+            if not k: continue
+            x = x0 + (i % cols) * (w + gx); y = y0 + (i // cols) * (h + gy) + 16 * (1 - k)
+            on = st == "on"
+            d.rounded_rectangle([x, y, x + w, y + h], radius=20, fill=fade(GOLD if on else DIM, k), outline=fade(FG, k * (0.0 if on else 0.6)), width=3)
+            d.text((x + w / 2, y + h / 2), txt, font=fi(36, 900), fill=fade(PANEL_BG if on else MUTED, k), anchor="mm")
+            if not on:
+                ks = q(at + 0.5, 0.4)
+                if ks: d.line([x + 24, y + h / 2, x + 24 + (w - 48) * ks, y + h / 2], fill=RED, width=6)
+                if len(it) > 3 and ks: d.text((x + w / 2, y + h + 18), it[3], font=fi(24, 800), fill=RED, anchor="mm")
+    elif t == "bignum":
+        # {"type":"bignum","num":"675","unit":"tan","sub":"...","at":0.3,"color":"accent|red"}
+        k = q(P.get("at", 0.3), 0.5); c = RED if P.get("color") == "red" else GOLD
+        if k:
+            sc = 0.7 + 0.3 * back_out(k)
+            f = fa(int(200 * sc)); num = P["num"]; tw = text_w(f, num)
+            fu = fi(int(60 * sc), 900); uw = text_w(fu, " " + P.get("unit", "")) if P.get("unit") else 0
+            x = (CW - tw - uw) / 2
+            d.text((x, 250), num, font=f, fill=fade(c, k), anchor="lm")
+            if uw: d.text((x + tw, 290), " " + P["unit"], font=fu, fill=fade(FG, k), anchor="lm")
+            for j, s in enumerate(P.get("sub", "").split("|")):
+                d.text((CW / 2, 420 + j * 44), s, font=fi(32, 700), fill=fade(FG if j == 0 else MUTED, k), anchor="mm")
+    return im
+
+DOLAR_TYPES = {"chips", "bignum"}
+MATHS_TYPES.update(DOLAR_TYPES)
+_info_maths_prev13 = info_maths
+def info_maths(P, age):
+    return info_dolar(P, age) if P["type"] in DOLAR_TYPES else _info_maths_prev13(P, age)

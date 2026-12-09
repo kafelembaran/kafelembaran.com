@@ -1,0 +1,619 @@
+{
+ "slug": "kafelembaran-dunia-tinggalkan-dolar",
+ "date": "2026-12-09",
+ "style": "kopitiam",
+ "title": [
+  "Dunia tinggalkan dolar?",
+  "Iran, BRICS dan ringgit"
+ ],
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Ikut Kafe Lembaran, untuk lebih banyak cerita di antara dua hirupan kopi.",
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan Tucker",
+    "sub": "kepada Menteri Luar Iran"
+   },
+   "panel": {
+    "type": "quote",
+    "lines": [
+     "20 tahun lagi,",
+     "adakah minyak masih",
+     "!dijual dalam dolar?"
+    ],
+    "at": [
+     5.5,
+     6.4,
+     7.6
+    ],
+    "by": "Tucker Carlson kepada Abbas Araghchi, Doha (terjemahan)"
+   },
+   "say": [
+    "Minggu ini, Tucker Carlson menemu bual Menteri Luar Iran, Abbas Araghchi.",
+    {
+     "say": "Tucker bertanya, dua puluh tahun lagi, adakah minyak masih dijual dalam dolar Amerika?",
+     "show": "Tucker bertanya, *20 tahun* lagi, adakah minyak masih dijual dalam dolar Amerika?"
+    }
+   ],
+   "source": "The Tucker Carlson Show, 7 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "Hampir sifar",
+    "sub": "dolar dalam perdagangan Iran"
+   },
+   "panel": {
+    "type": "quote",
+    "lines": [
+     "Penggunaan dolar dalam",
+     "perdagangan luar kami",
+     "!hampir sifar.",
+     "Dan kami bertahan."
+    ],
+    "at": [
+     8.8,
+     9.5,
+     10.6,
+     12.9
+    ],
+    "by": "Abbas Araghchi, 7 Dis 2026 (terjemahan)"
+   },
+   "say": [
+    "Araghchi mengaku dia bukan ahli ekonomi.",
+    "Tapi katanya, negara di rantaunya mula guna mata wang lain, malah tukar barang.",
+    "Bagi Iran, penggunaan dolar dalam perdagangan luarnya hampir sifar.",
+    "\"Dan kami bertahan.\""
+   ],
+   "source": "The Tucker Carlson Show, 7 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pilihan atau terpaksa?",
+    "sub": "sekatan bertahun-tahun"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Sebahagiannya terpaksa:",
+     "sekatan Amerika"
+    ],
+    "size": 62
+   },
+   "say": [
+    "Tapi sifar itu sebahagiannya terpaksa, kerana sekatan Amerika bertahun-tahun."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Petrodolar",
+    "sub": "minyak dijual dalam dolar"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_c01.jpg",
+    "label": "Kapal tangki minyak (gambar hiasan)",
+    "credit": "Foto: Niels Johannes, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 14
+   },
+   "say": [
+    {
+     "say": "Hirup kopi dulu...",
+     "sfx_after": "ahh_A"
+    },
+    {
+     "say": "Sejak tahun tujuh puluhan, minyak dunia dijual dalam dolar.",
+     "show": "Sejak tahun *1970-an*, minyak dunia dijual dalam dolar."
+    },
+    "Ini dipanggil petrodolar.",
+    {
+     "say": "Pada dua ribu dua puluh tiga, kira-kira lapan puluh peratus perdagangan minyak masih dalam dolar.",
+     "show": "Pada *2023*, kira-kira *80%* perdagangan minyak masih dalam dolar."
+    }
+   ],
+   "source": "Carnegie Endowment, Jul 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Rizab bank pusat",
+    "sub": "bahagian dolar"
+   },
+   "panel": {
+    "type": "hbars",
+    "title": "Bahagian dolar dalam rizab dunia",
+    "rows": [
+     [
+      "Puncak, 2001",
+      72,
+      "fg",
+      "72%"
+     ],
+     [
+      "Jun 2026",
+      56.7,
+      "accent",
+      "56.7%"
+     ]
+    ],
+    "at": [
+     7.2,
+     11.0
+    ]
+   },
+   "say": [
+    "Adakah dunia sedang beralih?",
+    "Ada tandanya.",
+    "Bahagian dolar dalam rizab bank pusat dunia jatuh,",
+    {
+     "say": "dari lebih tujuh puluh peratus sekitar tahun dua ribu, kepada kira-kira lima puluh tujuh peratus tahun ini.",
+     "show": "dari lebih *70%* sekitar tahun 2000, kepada kira-kira *57%* tahun ini."
+    }
+   ],
+   "source": "IMF COFER, 30 Sep 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "BRICS",
+    "sub": "New Delhi, September 2026"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_c10.jpg",
+    "label": "Bharat Mandapam, New Delhi",
+    "credit": "Foto: Kuldeepburjbhalaike, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 12
+   },
+   "say": [
+    {
+     "say": "BRICS kini ada sebelas ahli, termasuk Iran.",
+     "show": "BRICS kini ada *11 ahli*, termasuk Iran."
+    },
+    "September lalu, BRICS menyokong perdagangan dalam mata wang tempatan.",
+    "Tapi tiada mata wang BRICS... buat masa ini."
+   ],
+   "source": "The Star; Outlook Business, Sep 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "CIPS",
+    "sub": "sistem pembayaran yuan"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "192",
+    "unit": "negara",
+    "sub": "dan wilayah dijangkau CIPS|alternatif China kepada SWIFT",
+    "at": 8.4
+   },
+   "say": [
+    "Inisiatif lain pun bergerak.",
+    "China membina CIPS, sistem pembayaran yuan sebagai alternatif kepada SWIFT,",
+    {
+     "say": "kini menjangkau seratus sembilan puluh dua negara dan wilayah.",
+     "show": "kini menjangkau *192* negara dan wilayah."
+    }
+   ],
+   "source": "Bank Rakyat China (PBOC), Ogos 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "mBridge",
+    "sub": "wang digital bank pusat"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Projek mBridge",
+    "items": [
+     [
+      "China",
+      "on",
+      4.0
+     ],
+     [
+      "Hong Kong",
+      "on",
+      4.7
+     ],
+     [
+      "Thailand",
+      "on",
+      5.7
+     ],
+     [
+      "UAE",
+      "on",
+      6.5
+     ],
+     [
+      "Arab Saudi",
+      "off",
+      8.3,
+      "menarik diri"
+     ]
+    ]
+   },
+   "say": [
+    "Projek mBridge pula menghubungkan wang digital bank pusat China, Hong Kong, Thailand dan Emiriah Arab Bersatu,",
+    "walaupun Arab Saudi menarik diri."
+   ],
+   "source": "Financial Times via Fortune, Sep 2026"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "675 tan",
+    "sub": "emas dibeli bank pusat"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "675",
+    "unit": "tan",
+    "sub": "emas dibeli bank pusat dunia|Jan hingga Sep 2026",
+    "at": 1.8
+   },
+   "say": [
+    {
+     "say": "Dan bank pusat dunia membeli enam ratus tujuh puluh lima tan emas, dalam sembilan bulan pertama tahun ini.",
+     "show": "Dan bank pusat dunia membeli *675 tan* emas, dalam *9 bulan* pertama tahun ini."
+    }
+   ],
+   "source": "World Gold Council, 3 Nov 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Sisi lain",
+    "sub": "dolar masih dominan"
+   },
+   "panel": {
+    "type": "hbars",
+    "title": "Dua ukuran berbeza",
+    "rows": [
+     [
+      "Dolar: urus niaga tukaran asing",
+      89.2,
+      "accent",
+      "89%"
+     ],
+     [
+      "Yuan: pembayaran SWIFT",
+      2.9,
+      "red",
+      "~3%"
+     ]
+    ],
+    "at": [
+     3.9,
+     8.8
+    ]
+   },
+   "say": [
+    "Sekarang, lihat sisi lain.",
+    {
+     "say": "Dolar masih terlibat dalam lapan puluh sembilan peratus urus niaga tukaran asing dunia.",
+     "show": "Dolar masih terlibat dalam *89%* urus niaga tukaran asing dunia."
+    },
+    {
+     "say": "Yuan pula hanya sekitar tiga peratus pembayaran global.",
+     "show": "Yuan pula hanya sekitar *3%* pembayaran global."
+    }
+   ],
+   "source": "BIS, Sep 2025; SWIFT via The Star, Jun 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Malaysia",
+    "sub": "rakan BRICS sejak 2025"
+   },
+   "panel": {
+    "type": "hbars",
+    "title": "Ringgit + yuan dalam dagangan Malaysia-China",
+    "rows": [
+     [
+      "2009",
+      1.2,
+      "fg",
+      "1.2%"
+     ],
+     [
+      "2025",
+      25.4,
+      "accent",
+      "25.4%"
+     ]
+    ],
+    "at": [
+     9.0,
+     11.6
+    ]
+   },
+   "say": [
+    "Bagaimana dengan Malaysia?",
+    {
+     "say": "Kita negara rakan BRICS sejak dua ribu dua puluh lima.",
+     "show": "Kita negara rakan BRICS sejak *2025*."
+    },
+    "Perdagangan Malaysia dengan China yang guna ringgit dan yuan naik,",
+    {
+     "say": "dari satu peratus pada dua ribu sembilan, kepada dua puluh lima peratus pada dua ribu dua puluh lima.",
+     "show": "dari *1%* pada 2009, kepada *25%* pada 2025."
+    }
+   ],
+   "source": "Bank Negara Malaysia, Jun 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "DuitNow QR",
+    "sub": "rentas sempadan"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Imbas QR, bayar tanpa dolar",
+    "items": [
+     [
+      "Thailand",
+      "on",
+      2.9
+     ],
+     [
+      "Indonesia",
+      "on",
+      3.7
+     ],
+     [
+      "Singapura",
+      "on",
+      4.5
+     ],
+     [
+      "Kemboja",
+      "on",
+      5.1
+     ]
+    ]
+   },
+   "say": [
+    "Bila anda imbas DuitNow QR di Thailand atau Indonesia,",
+    "bayaran diselesaikan dalam mata wang tempatan, tanpa melalui dolar."
+   ],
+   "source": "Bank Negara Malaysia; PayNet"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Namun...",
+    "sub": "dolar masih raja"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "82%",
+    "sub": "perdagangan Malaysia diselesaikan|dalam dolar (2023)",
+    "at": 3.0,
+    "color": "red"
+   },
+   "say": [
+    {
+     "say": "Namun pada dua ribu dua puluh tiga, lebih lapan puluh peratus perdagangan Malaysia masih dalam dolar.",
+     "show": "Namun pada *2023*, lebih *80%* perdagangan Malaysia masih dalam dolar."
+    }
+   ],
+   "source": "Bank Negara Malaysia, Mac 2024"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pengajaran",
+    "sub": "beralih, bukan runtuh"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_c13.jpg",
+    "label": "Bank Negara Malaysia, Kuala Lumpur",
+    "credit": "Foto: Kaihsu Tai, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Pengajarannya? Dunia tidak meninggalkan dolar dalam sekelip mata.",
+    "Ia bergerak perlahan, ke arah dunia dengan banyak mata wang."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan untuk anda",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Lebih banyak ringgit?"
+    ],
+    "size": 84
+   },
+   "say": [
+    "Soalan untuk anda.",
+    "Patutkah Malaysia guna lebih banyak ringgit dalam perdagangan?",
+    "Tulis di komen."
+   ]
+  }
+ ],
+ "anchors": {
+  "voice_fx.wav": [
+   [
+    "Biar saya terangkan",
+    0.0
+   ],
+   [
+    "Minggu ini, Tucker",
+    3.64
+   ],
+   [
+    "Tucker bertanya, dua",
+    8.68
+   ],
+   [
+    "Araghchi mengaku dia",
+    14.14
+   ],
+   [
+    "Tapi katanya, negara",
+    17.04
+   ],
+   [
+    "Bagi Iran, penggunaan",
+    22.54
+   ],
+   [
+    "\"Dan kami bertahan.\"",
+    26.74
+   ],
+   [
+    "Tapi sifar itu",
+    28.26
+   ],
+   [
+    "Hirup kopi dulu...",
+    33.7
+   ],
+   [
+    "Sejak tahun tujuh",
+    36.0
+   ],
+   [
+    "Ini dipanggil petrodolar.",
+    40.16
+   ],
+   [
+    "Pada dua ribu",
+    42.2
+   ],
+   [
+    "Adakah dunia sedang",
+    48.16
+   ],
+   [
+    "Ada tandanya.",
+    50.06
+   ],
+   [
+    "Bahagian dolar dalam",
+    51.02
+   ],
+   [
+    "dari lebih tujuh",
+    54.2
+   ],
+   [
+    "BRICS kini ada",
+    61.32
+   ],
+   [
+    "September lalu, BRICS",
+    64.76
+   ],
+   [
+    "Tapi tiada mata",
+    68.7
+   ],
+   [
+    "Inisiatif lain pun",
+    71.6
+   ],
+   [
+    "China membina CIPS,",
+    73.34
+   ],
+   [
+    "kini menjangkau seratus",
+    78.9
+   ],
+   [
+    "Projek mBridge pula",
+    82.26
+   ],
+   [
+    "walaupun Arab Saudi",
+    89.92
+   ],
+   [
+    "Dan bank pusat",
+    92.0
+   ],
+   [
+    "Sekarang, lihat sisi",
+    98.58
+   ],
+   [
+    "Dolar masih terlibat",
+    100.52
+   ],
+   [
+    "Yuan pula hanya",
+    105.62
+   ],
+   [
+    "Bagaimana dengan Malaysia?",
+    109.12
+   ],
+   [
+    "Kita negara rakan",
+    109.9
+   ],
+   [
+    "Perdagangan Malaysia dengan",
+    113.62
+   ],
+   [
+    "dari satu peratus",
+    117.6
+   ],
+   [
+    "Bila anda imbas",
+    123.54
+   ],
+   [
+    "bayaran diselesaikan dalam",
+    128.26
+   ],
+   [
+    "Namun pada dua",
+    132.6
+   ],
+   [
+    "Pengajarannya? Dunia tidak",
+    139.02
+   ],
+   [
+    "Ia bergerak perlahan,",
+    143.88
+   ],
+   [
+    "Soalan untuk anda.",
+    147.9
+   ],
+   [
+    "Patutkah Malaysia guna",
+    149.18
+   ],
+   [
+    "Tulis di komen.",
+    152.62
+   ],
+   [
+    "Ikut Kafe Lembaran,",
+    153.66
+   ]
+  ]
+ }
+}
