@@ -615,5 +615,17 @@
     153.66
    ]
   ]
+ },
+ "post": {
+  "scheduled": "2026-12-09T15:00:00+08:00",
+  "metricool_ids": {
+   "instagram+youtube": 460180090,
+   "tiktok": 460180125
+  },
+  "political": true,
+  "finance": true,
+  "book": false,
+  "tiktok_caption": "world-news framing, no money figures",
+  "category": "NEWS_POLITICS"
  }
 }
