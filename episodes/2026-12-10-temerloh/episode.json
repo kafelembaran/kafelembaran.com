@@ -1,0 +1,575 @@
+{
+ "slug": "kafelembaran-pekan-kecil-temerloh",
+ "date": "2026-12-10",
+ "style": "kopitiam",
+ "title": [
+  "Temerloh melawan",
+  "Pekan Kecil, Cerita Besar #2"
+ ],
+ "book": {
+  "title": "Ilmu Alam Melayu",
+  "slip_lines": [
+   "Ilmu Alam",
+   "Melayu"
+  ],
+  "author": "Naim Tamdjis",
+  "shopee": "https://s.shopee.com.my/6AmhcCSg7D"
+ },
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Nak faham sejarah dan pemikiran Melayu lama? Baca Ilmu Alam Melayu. Link kat bio.",
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pekan Kecil, Cerita Besar",
+    "sub": "minggu lepas"
+   },
+   "panel": {
+    "type": "tonton",
+    "file": "thumbs/semanggol.jpg",
+    "kicker": "Minggu lepas",
+    "title": "Gunung|Semanggol",
+    "sub": "melawan dengan sekolah dan parti",
+    "at": 2.6
+   },
+   "say": [
+    "Pekan Kecil, Cerita Besar.",
+    "Minggu lepas, kita ke Gunung Semanggol...",
+    "pekan yang melawan penjajah dengan sekolah dan parti."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Hari ini: Temerloh",
+    "sub": "Pahang"
+   },
+   "panel": {
+    "type": "peta",
+    "town": "Temerloh",
+    "sub": "Pahang",
+    "lat": 3.45,
+    "lon": 102.42,
+    "dot_at": 1.2
+   },
+   "say": [
+    "Hari ini... Temerloh, Pahang.",
+    "Pekan yang pernah melawan dengan senjata."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Bandar Ikan Patin",
+    "sub": "Pekan Sehari setiap Ahad"
+   },
+   "panel": {
+    "type": "photos",
+    "items": [
+     {
+      "file": "photos/keep_c23.jpg",
+      "label": "Gulai tempoyak ikan patin (gambar hiasan)",
+      "credit": "Foto: Gunawan Kartapranata, CC BY-SA 4.0, Wikimedia Commons",
+      "at": 0
+     },
+     {
+      "file": "photos/keep_c04.jpg",
+      "label": "Sungai Pahang dekat Temerloh",
+      "credit": "Foto: Tabdulla, CC BY-SA 3.0, Wikimedia Commons",
+      "at": 3.5
+     }
+    ],
+    "last_dur": 6
+   },
+   "say": [
+    "Ramai kenal Temerloh sebagai Bandar Ikan Patin.",
+    "Setiap Ahad, Pekan Sehari di tepi Sungai Pahang dibuka,",
+    {
+     "say": "dengan lebih enam ratus peniaga sepanjang dua kilometer.",
+     "show": "dengan lebih *600 peniaga* sepanjang *2 km*."
+    }
+   ],
+   "source": "RTM; Sinar Harian, Dis 2023"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "150 tahun",
+    "sub": "pasar tukar barang"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "~150",
+    "unit": "tahun",
+    "sub": "usia Pekan Sehari Temerloh|tukar barang masih diamalkan",
+    "at": 0.6
+   },
+   "say": [
+    {
+     "say": "Pasar ini dipercayai sudah wujud kira-kira seratus lima puluh tahun...",
+     "show": "Pasar ini dipercayai sudah wujud kira-kira *150 tahun*..."
+    },
+    "dan sistem tukar barang lama masih diamalkan di sini."
+   ],
+   "source": "Bernama; Malay Mail, Dis 2023"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Asal nama",
+    "sub": "menurut legenda"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "mereloh = tidur",
+     "tempat mereloh: Temerloh"
+    ],
+    "size": 62
+   },
+   "say": [
+    "Nama Temerloh pun ada kisahnya.",
+    "Menurut legenda yang dicatat Majlis Perbandaran Temerloh,",
+    "dalam bahasa orang asli di sini, tidur disebut mereloh.",
+    "Tempat mereloh... menjadi Temerloh."
+   ],
+   "source": "Majlis Perbandaran Temerloh"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Dulu: Kuala Semantan",
+    "sub": "hingga 1898"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_c05.jpg",
+    "label": "Sungai Pahang, Temerloh",
+    "credit": "Foto: Tabdulla, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 5
+   },
+   "say": [
+    {
+     "say": "Sebelum tahun lapan belas sembilan puluh lapan, pekan ini dikenali sebagai Kuala Semantan.",
+     "show": "Sebelum tahun *1898*, pekan ini dikenali sebagai Kuala Semantan."
+    }
+   ],
+   "source": "Majlis Perbandaran Temerloh"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Titik tengah Semenanjung",
+    "sub": "Kg Paya Siput, Lanchang"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_c19.jpg",
+    "label": "Mercu tanda Titik Tengah Semenanjung",
+    "credit": "Foto: Mzunaidi, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 16
+   },
+   "say": [
+    "Dan tahukah anda...",
+    "titik tengah Semenanjung Malaysia terletak di daerah ini, di Kampung Paya Siput, Lanchang.",
+    {
+     "say": "Pencariannya bermula pada tahun dua ribu sembilan, melibatkan Jabatan Ukur dan Pemetaan Malaysia.",
+     "show": "Pencariannya bermula pada tahun *2009*, melibatkan Jabatan Ukur dan Pemetaan Malaysia."
+    },
+    "Dua tahun lalu, Yang di-Pertuan Agong merasmikan mercu tandanya."
+   ],
+   "source": "Sinar Harian; Bernama, Jan 2024"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kisah perang",
+    "sub": "Lubuk Terua, 1890"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Balai polis British",
+     "di Lubuk Terua, tanpa izin"
+    ],
+    "size": 58
+   },
+   "say": [
+    "Tapi di sebalik patin dan pasar, ada kisah perang.",
+    {
+     "say": "Pada Disember lapan belas sembilan puluh, seorang pegawai British membina balai polis di Lubuk Terua,",
+     "show": "Pada Disember *1890*, seorang pegawai British membina balai polis di Lubuk Terua,"
+    },
+    "dalam kawasan Dato' Bahaman, Orang Kaya Semantan... tanpa izinnya."
+   ],
+   "source": "W. Linehan, A History of Pahang (1936)"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Dato' Bahaman",
+    "sub": "Orang Kaya Semantan"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Gelaran dilucutkan",
+     "atas desakan Residen"
+    ],
+    "size": 62
+   },
+   "say": [
+    "Bahaman membantah.",
+    "Atas desakan Residen British, Sultan kemudian melucutkan gelarannya."
+   ],
+   "source": "W. Linehan, A History of Pahang (1936)"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "15 Dis 1891",
+    "sub": "serang hendap di Sungai Semantan"
+   },
+   "panel": {
+    "type": "calendar",
+    "month": "DIS 1891",
+    "day": "15",
+    "who": "Serang hendap",
+    "note": "Sungai Semantan",
+    "note2": "British berundur"
+   },
+   "say": [
+    {
+     "say": "Hirup kopi dulu...",
+     "sfx_after": "ahh_A"
+    },
+    {
+     "say": "Pada lima belas Disember lapan belas sembilan puluh satu,",
+     "show": "Pada *15 Disember 1891*,"
+    },
+    "Bahaman menyerang hendap pasukan British di Sungai Semantan.",
+    "Mereka berundur ke Temerloh."
+   ],
+   "source": "W. Linehan, A History of Pahang (1936)"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Perang Pahang",
+    "sub": "1891 hingga 1895"
+   },
+   "panel": {
+    "type": "timeline",
+    "start": 1891,
+    "end": 1895,
+    "ticks": [],
+    "left": "Semantan",
+    "right": "Perang tamat",
+    "caption": "{n} tahun"
+   },
+   "say": [
+    {
+     "say": "Itulah percikan Perang Pahang, yang berlarutan empat tahun, hingga lapan belas sembilan puluh lima.",
+     "show": "Itulah percikan Perang Pahang, yang berlarutan *4 tahun*, hingga *1895*."
+    },
+    "Antara yang berjuang bersamanya... Tok Gajah, dan anaknya, Mat Kilau."
+   ],
+   "source": "Kajian Malaysia (USM), 2016"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "135 tahun",
+    "sub": "Selasa depan, 15 Dis 2026"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "135",
+    "unit": "tahun",
+    "sub": "15 Dis 1891 hingga 15 Dis 2026",
+    "at": 1.3
+   },
+   "say": [
+    {
+     "say": "Selasa depan, genaplah seratus tiga puluh lima tahun peristiwa itu.",
+     "show": "Selasa depan, genaplah *135 tahun* peristiwa itu."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kajian",
+    "sub": "tercatat dan dikaji"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "A History of Pahang (Linehan)",
+     "Kajian Malaysia (USM)"
+    ],
+    "size": 50
+   },
+   "say": [
+    "Kisah ini tercatat dalam A History of Pahang oleh W. Linehan,",
+    "yang mempunyai satu bab khas tentang pemberontakan Orang Kaya Semantan.",
+    "Ulasan sejarah Pahang dalam jurnal Kajian Malaysia, terbitan Universiti Sains Malaysia,",
+    "membincangkan kebangkitan ini sebagai antara tema utama sejarah negeri."
+   ],
+   "source": "Linehan 1936; Kajian Malaysia (USM) 2016"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Taktik Bahaman",
+    "sub": "menurut satu kajian"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Taktik perang Bahaman",
+    "items": [
+     [
+      "Menyamar",
+      "on",
+      3.1
+     ],
+     [
+      "Berundur",
+      "on",
+      3.8
+     ],
+     [
+      "Menyerang",
+      "on",
+      4.5
+     ],
+     [
+      "Membina kubu",
+      "on",
+      5.4
+     ]
+    ]
+   },
+   "say": [
+    "Satu kajian lain menganalisis taktik Bahaman...",
+    "menyamar, berundur, menyerang, dan membina kubu."
+   ],
+   "source": "Amnah Saayah Ismail et al., 2019"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Ingatlah",
+    "sub": "sungai yang sama"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_c02.jpg",
+    "label": "Jambatan Sungai Pahang, Temerloh",
+    "credit": "Foto: Tabdulla, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Jadi, bila anda makan patin tempoyak di Temerloh... ingatlah.",
+    "Sungai yang sama pernah menyaksikan perjuangan menentang penjajah."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Minggu depan?",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Pekan kecil mana",
+     "minggu depan?"
+    ],
+    "size": 74
+   },
+   "say": [
+    "Pekan kecil mana patut saya cerita minggu depan?",
+    "Tulis di komen."
+   ]
+  }
+ ],
+ "anchors": {
+  "voice_fx.wav": [
+   [
+    "Biar saya terangkan",
+    0.0
+   ],
+   [
+    "Pekan Kecil, Cerita",
+    4.08
+   ],
+   [
+    "Minggu lepas, kita",
+    6.42
+   ],
+   [
+    "pekan yang melawan",
+    8.72
+   ],
+   [
+    "Hari ini... Temerloh,",
+    11.72
+   ],
+   [
+    "Pekan yang pernah",
+    14.2
+   ],
+   [
+    "Ramai kenal Temerloh",
+    16.58
+   ],
+   [
+    "Setiap Ahad, Pekan",
+    19.3
+   ],
+   [
+    "dengan lebih enam",
+    22.2
+   ],
+   [
+    "Pasar ini dipercayai",
+    25.02
+   ],
+   [
+    "dan sistem tukar",
+    29.98
+   ],
+   [
+    "Nama Temerloh pun",
+    33.06
+   ],
+   [
+    "Menurut legenda yang",
+    35.32
+   ],
+   [
+    "dalam bahasa orang",
+    38.46
+   ],
+   [
+    "Tempat mereloh... menjadi",
+    42.3
+   ],
+   [
+    "Sebelum tahun lapan",
+    45.0
+   ],
+   [
+    "Dan tahukah anda...",
+    49.34
+   ],
+   [
+    "titik tengah Semenanjung",
+    51.08
+   ],
+   [
+    "Pencariannya bermula pada",
+    56.22
+   ],
+   [
+    "Dua tahun lalu,",
+    61.52
+   ],
+   [
+    "Tapi di sebalik",
+    65.1
+   ],
+   [
+    "Pada Disember lapan",
+    69.1
+   ],
+   [
+    "dalam kawasan Dato'",
+    74.5
+   ],
+   [
+    "Bahaman membantah.",
+    78.18
+   ],
+   [
+    "Atas desakan Residen",
+    79.82
+   ],
+   [
+    "Hirup kopi dulu...",
+    83.88
+   ],
+   [
+    "Pada lima belas",
+    86.0
+   ],
+   [
+    "Bahaman menyerang hendap",
+    88.88
+   ],
+   [
+    "Mereka berundur ke",
+    92.04
+   ],
+   [
+    "Itulah percikan Perang",
+    93.6
+   ],
+   [
+    "Antara yang berjuang",
+    99.42
+   ],
+   [
+    "Selasa depan, genaplah",
+    103.92
+   ],
+   [
+    "Kisah ini tercatat",
+    107.12
+   ],
+   [
+    "yang mempunyai satu",
+    111.5
+   ],
+   [
+    "Ulasan sejarah Pahang",
+    114.94
+   ],
+   [
+    "membincangkan kebangkitan ini",
+    119.94
+   ],
+   [
+    "Satu kajian lain",
+    124.28
+   ],
+   [
+    "menyamar, berundur, menyerang,",
+    127.04
+   ],
+   [
+    "Jadi, bila anda",
+    131.26
+   ],
+   [
+    "Sungai yang sama",
+    136.08
+   ],
+   [
+    "Pekan kecil mana",
+    140.3
+   ],
+   [
+    "Tulis di komen.",
+    143.06
+   ],
+   [
+    "Nak faham sejarah",
+    143.88
+   ]
+  ]
+ }
+}
