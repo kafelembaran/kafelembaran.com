@@ -571,5 +571,16 @@
     143.88
    ]
   ]
+ },
+ "post": {
+  "scheduled": "2026-12-10T15:00:00+08:00",
+  "metricool_ids": {
+   "instagram+youtube": 461911390,
+   "tiktok": 461911425
+  },
+  "political": true,
+  "book": "Ilmu Alam Melayu (IG+YT only)",
+  "tiktok": "no-book cut",
+  "category": "EDUCATION"
  }
 }

@@ -36,3 +36,8 @@ No NC, no ND. No photos of identifiable people. Credit on screen and in the capt
 - Masjid Abdul Gaffoor, Little India: Marcin Konsek, CC BY-SA 4.0, Wikimedia Commons
 - Kompleks Kerajaan Seoul (gambar hiasan): Hoseoklee88, CC BY-SA 3.0, Wikimedia Commons
 - Stesen Lapangan Terbang Incheon T2 (gambar hiasan): LERK, CC BY-SA 4.0, Wikimedia Commons
+
+## 2026-12-10 Pekan Kecil #2: Temerloh
+- Sungai Pahang dekat Temerloh; Sungai Pahang, Temerloh; Jambatan Sungai Pahang: Tabdulla at English Wikipedia, CC BY-SA 3.0, Wikimedia Commons
+- Mercu tanda Titik Tengah Semenanjung: Mzunaidi, CC BY-SA 4.0, Wikimedia Commons
+- Tempoyak ikan patin (gambar hiasan): Gunawan Kartapranata, CC BY-SA 4.0, Wikimedia Commons
