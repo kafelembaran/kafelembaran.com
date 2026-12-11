@@ -316,5 +316,14 @@
     116.28
    ]
   ]
+ },
+ "post": {
+  "scheduled": "2026-12-11T15:30:00+08:00",
+  "metricool_ids": {
+   "instagram+youtube": 463493012,
+   "tiktok": 463493075
+  },
+  "tiktok": "same 7-story video; caption names no money stories",
+  "category": "NEWS_POLITICS"
  }
 }
