@@ -1,0 +1,320 @@
+{
+ "style": "kopitiam",
+ "title": [
+  "Minggu Lepas",
+  "Hari Ini"
+ ],
+ "intro_say": "Minggu lepas... hari ini.",
+ "outro_say": "Minggu lepas... hari ini.",
+ "intro_quote": [
+  "“Minggu lepas…",
+  "hari ini.”"
+ ],
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "slug": "kafelembaran-minggu-lepas-hari-ini-4",
+ "date": "2026-12-11",
+ "say_as": {
+  "Perijove": "pe-ri-jov",
+  "AirAsia": "er-a-sia",
+  "MySiren": "mai-sai-ren"
+ },
+ "scenes": [
+  {
+   "head": {
+    "kind": "big",
+    "text": "1",
+    "sub": "Varian Covid PJ.2.1"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_jupiter.jpg",
+    "label": "Musytari, rakaman Juno (gambar hiasan)",
+    "credit": "Foto: NASA/JPL-Caltech/SwRI/MSSS/Kevin M. Gill, domain awam, Wikimedia Commons",
+    "dur": 15
+   },
+   "source": "WHO; Al Jazeera, 7 Dis",
+   "say": [
+    "Musytari jauh di langit tinggi, Bintang berkelip di balik awan;",
+    "Perijove nama varian Covid kini, Risikonya rendah, WHO terus memerhatikan.",
+    {
+     "say": "Namanya dari astronomi: titik paling dekat dengan Musytari.",
+     "show": "Namanya dari astronomi: titik paling dekat dengan *Musytari*."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "2",
+    "sub": "Skim pelaburan emas"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_emas.jpg",
+    "label": "Barang kemas emas (gambar hiasan)",
+    "credit": "Foto: Tongkwim, CC0, Wikimedia Commons",
+    "dur": 15
+   },
+   "source": "PDRM (AMLA Bukit Aman); Bernama, 10 Dis",
+   "say": [
+    "Burung tempua membuat sarang, Sarang bergayut di pohon kelapa;",
+    "Emas diserah, janji pulangan datang, Dua belas ditahan, akaun dibeku juga.",
+    {
+     "say": "Bank Negara kata, tiada lesen untuk ambil pelaburan.",
+     "show": "Bank Negara: *tiada lesen* untuk ambil pelaburan."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "3",
+    "sub": "Mana Hutan Kami"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_hutan.jpg",
+    "label": "Hutan hujan Malaysia (gambar hiasan)",
+    "credit": "Foto: Rohitjahnavi, CC0, Wikimedia Commons",
+    "dur": 15
+   },
+   "source": "NST, 9 Dis; Eco-Business",
+   "say": [
+    "Hujan renyai di Bukit Larut, Kabus turun menutup desa;",
+    "Enam anak muda ke mahkamah menuntut, Janji separuh tanah, hutan negara.",
+    "Mahkamah benarkan kes diteruskan.",
+    {
+     "say": "Janji asal, Sidang Rio, sembilan belas sembilan puluh dua.",
+     "show": "Janji asal: Sidang Rio, *1992*."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "4",
+    "sub": "AirAsia dan jaminan kerajaan"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_pesawat.jpg",
+    "label": "Pesawat AirAsia di KLIA (gambar hiasan)",
+    "credit": "Foto: Jovi Choo, CC BY-SA 2.0, Wikimedia Commons",
+    "dur": 15
+   },
+   "source": "Kementerian Kewangan; Malay Mail, 10 Dis",
+   "say": [
+    "Kapal terbang melintas awan, Terbang tinggi ke Kota Bharu;",
+    "AirAsia memohon jaminan, Kerajaan menolak, dana rakyat dijaga dulu.",
+    {
+     "say": "Satu perpuluhan dua bilion dolar Amerika.",
+     "show": "*US$1.2 bilion*."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "5",
+    "sub": "Banjir kilat, Lembah Klang"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_banjir.jpg",
+    "label": "Banjir di Klang (gambar arkib, Disember 2021)",
+    "credit": "Foto: AiMediaMY, CC BY 3.0, Wikimedia Commons",
+    "dur": 15
+   },
+   "source": "NST, 9 Dis",
+   "say": [
+    "Pokok pisang di tepi perigi, Daunnya lebar menadah hujan;",
+    "Banjir kilat melanda lagi, Lembah Klang tenggelam sekejapan.",
+    {
+     "say": "Ingat MySiren, minggu lepas? Inilah sebabnya.",
+     "show": "Ingat *MySiren*, minggu lepas? Inilah sebabnya."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "6",
+    "sub": "Bot ditahan, Lahad Datu"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_laut.jpg",
+    "label": "Perairan Sabah (gambar hiasan)",
+    "credit": "Foto: shankar s., CC BY 2.0, Wikimedia Commons",
+    "dur": 15
+   },
+   "source": "NST, 9 Dis",
+   "say": [
+    "Ombak memukul di Tanjung Batu, Perahu nelayan pulang petang hari;",
+    "Tujuh ditahan dalam bot yang satu, Senjata api, pelancar grenad, ditemui sekali.",
+    {
+     "say": "Tujuh warga Filipina, di perairan Lahad Datu.",
+     "show": "*7* warga Filipina, perairan Lahad Datu."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "7",
+    "sub": "PRN Sarawak, Sabtu"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_dun.jpg",
+    "label": "Bangunan DUN Sarawak, Kuching",
+    "credit": "Foto: Nicky Tay, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 15
+   },
+   "source": "SPR; Malay Mail, 11 Dis",
+   "say": [
+    "Burung kenyalang terbang tinggi, Hinggap sebentar di tepi Rajang;",
+    {
+     "say": "Sarawak mengundi esok hari, Hampir sejuta empat ratus ribu pengundi datang.",
+     "show": "Sarawak mengundi esok hari, Hampir *1.4 juta* pengundi datang."
+    },
+    "Pilihan Raya Negeri ketiga belas.",
+    {
+     "say": "Seribu tiga ratus lapan pusat mengundi.",
+     "show": "*1,308* pusat mengundi."
+    }
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pilihan anda?",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Jumpa",
+     "Jumaat depan"
+    ]
+   },
+   "say": [
+    "Sampan kecil di tepi muara, Didayung perlahan ke tengah lautan;",
+    "Antara tujuh, mana pilihan saudara? Tulis di komen, jumpa Jumaat depan."
+   ]
+  }
+ ],
+ "anchors": {
+  "voice_tight.wav": [
+   [
+    "Minggu lepas... hari ini.",
+    0.0
+   ],
+   [
+    "Musytari jauh di langit t",
+    2.36
+   ],
+   [
+    "Perijove nama varian Covi",
+    7.66
+   ],
+   [
+    "Namanya dari astronomi: t",
+    14.38
+   ],
+   [
+    "Burung tempua membuat sar",
+    18.64
+   ],
+   [
+    "Emas diserah, janji pulan",
+    23.84
+   ],
+   [
+    "Bank Negara kata, tiada l",
+    30.44
+   ],
+   [
+    "Hujan renyai di Bukit Lar",
+    33.8
+   ],
+   [
+    "Enam anak muda ke mahkama",
+    38.56
+   ],
+   [
+    "Mahkamah benarkan kes dit",
+    44.06
+   ],
+   [
+    "Janji asal, Sidang Rio, s",
+    46.3
+   ],
+   [
+    "Kapal terbang melintas aw",
+    49.98
+   ],
+   [
+    "AirAsia memohon jaminan, ",
+    54.7
+   ],
+   [
+    "Satu perpuluhan dua bilio",
+    60.0
+   ],
+   [
+    "Pokok pisang di tepi peri",
+    63.04
+   ],
+   [
+    "Banjir kilat melanda lagi",
+    67.98
+   ],
+   [
+    "Ingat MySiren, minggu lep",
+    72.58
+   ],
+   [
+    "Ombak memukul di Tanjung ",
+    75.6
+   ],
+   [
+    "Tujuh ditahan dalam bot y",
+    81.04
+   ],
+   [
+    "Tujuh warga Filipina, di ",
+    87.26
+   ],
+   [
+    "Burung kenyalang terbang ",
+    90.74
+   ],
+   [
+    "Sarawak mengundi esok har",
+    95.64
+   ],
+   [
+    "Pilihan Raya Negeri ketig",
+    100.58
+   ],
+   [
+    "Seribu tiga ratus lapan pu",
+    102.78
+   ],
+   [
+    "Sampan kecil di tepi muar",
+    105.5
+   ],
+   [
+    "Antara tujuh, mana piliha",
+    110.24
+   ],
+   [
+    "Minggu lepas... hari ini.",
+    116.28
+   ]
+  ]
+ }
+}
