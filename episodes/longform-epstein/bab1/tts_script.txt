@@ -1,4 +1,4 @@
-FAIL ARKIB: EPSTEIN, BAB SATU (long-form, YouTube only)
+FAIL ARKIB: EPSTEIN, BAB SATU (long-form, YouTube only) - take 2
 VOICE: enzo
 LONGFORM: yes
 STYLE: Read in Malaysian Malay as a calm, serious documentary narrator. Slow and deliberate, about 115 words per minute, low and steady, deadpan, never dramatic, never excited. Leave a clear pause at each full stop, and a longer pause at each "...". English names in English: "Dalton", "Cooper Union", "Bear Stearns" as "bair sterns", "Seagram", "Hoffenberg", "Wexner", "Victoria's Secret", "Ace" as "eis", "Bloomberg". Say "P.S.D." as letters "pi, es, di". Read "Poor, smart, and desperate to be rich" in English, slowly.
