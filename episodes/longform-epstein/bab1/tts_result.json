@@ -172,72 +172,12 @@
    "part": 2,
    "model": "gemini-3.8-flash-tts",
    "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h58m22s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 2,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
    "ok": true,
    "error": null
   },
   {
    "part": 3,
    "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h57m12s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 3,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h56m27s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 3,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h55m42s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 3,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h54m57s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 3,
-   "model": "gemini-3.1-flash-tts-preview",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 400,
-    "body": "{'error': {'message': 'Speech metadata is not supported for this model.', 'code': 'invalid_request'}}"
-   }
-  },
-  {
-   "part": 3,
-   "model": "gemini-3.8-flash-lite-tts",
    "voice": "en-us-enzo",
    "ok": true,
    "error": null
@@ -256,37 +196,7 @@
    "ok": false,
    "error": {
     "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h53m39s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 5,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h52m54s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 5,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h52m9s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 5,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h51m24s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 3 requests per minute on Free Tier). Please retry in 58s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
    }
   },
   {
@@ -313,37 +223,7 @@
    "ok": false,
    "error": {
     "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h50m21s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 6,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h49m36s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 6,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h48m51s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 6,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h48m6s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 3 requests per minute on Free Tier). Please retry in 52s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
    }
   },
   {
@@ -370,37 +250,7 @@
    "ok": false,
    "error": {
     "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h47m2s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 7,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h46m17s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 7,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h45m31s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 7,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h44m46s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
+    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 3 requests per minute on Free Tier). Please retry in 46s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
    }
   },
   {
@@ -424,212 +274,12 @@
    "part": 8,
    "model": "gemini-3.8-flash-tts",
    "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h43m42s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 8,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h42m57s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 8,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h42m12s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 8,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h41m27s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 8,
-   "model": "gemini-3.1-flash-tts-preview",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 400,
-    "body": "{'error': {'message': 'Speech metadata is not supported for this model.', 'code': 'invalid_request'}}"
-   }
-  },
-  {
-   "part": 8,
-   "model": "gemini-3.8-flash-lite-tts",
-   "voice": "en-us-enzo",
    "ok": true,
    "error": null
   },
   {
    "part": 9,
    "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h40m21s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h39m36s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h38m51s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h38m5s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.1-flash-tts-preview",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.1-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h37m20s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.1-flash-tts-preview",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 400,
-    "body": "{'error': {'message': 'Speech metadata is not supported for this model.', 'code': 'invalid_request'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-lite-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 18h36m35s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-lite-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 18h35m50s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-lite-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 18h35m5s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-lite-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-lite-tts (limit: 10 requests per day on Free Tier). Please retry in 18h34m20s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h33m35s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h32m50s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h32m4s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h31m19s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.1-flash-tts-preview",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 400,
-    "body": "{'error': {'message': 'Speech metadata is not supported for this model.', 'code': 'invalid_request'}}"
-   }
-  },
-  {
-   "part": 9,
-   "model": "gemini-3.8-flash-lite-tts",
    "voice": "en-us-enzo",
    "ok": true,
    "error": null
@@ -638,142 +288,12 @@
    "part": 10,
    "model": "gemini-3.8-flash-tts",
    "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h30m15s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 10,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h29m30s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 10,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h28m45s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 10,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h28m or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 10,
-   "model": "gemini-3.1-flash-tts-preview",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 400,
-    "body": "{'error': {'message': 'Speech metadata is not supported for this model.', 'code': 'invalid_request'}}"
-   }
-  },
-  {
-   "part": 10,
-   "model": "gemini-3.8-flash-lite-tts",
-   "voice": "en-us-enzo",
    "ok": true,
    "error": null
   },
   {
    "part": 11,
    "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h26m54s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 11,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h26m9s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 11,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h25m24s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 11,
-   "model": "gemini-3.8-flash-tts",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h24m39s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 11,
-   "model": "gemini-3.1-flash-tts-preview",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.1-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h23m54s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 11,
-   "model": "gemini-3.1-flash-tts-preview",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.1-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h23m9s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 11,
-   "model": "gemini-3.1-flash-tts-preview",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.1-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h22m24s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 11,
-   "model": "gemini-3.1-flash-tts-preview",
-   "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.1-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 18h21m38s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
-  },
-  {
-   "part": 11,
-   "model": "gemini-3.8-flash-lite-tts",
    "voice": "en-us-enzo",
    "ok": true,
    "error": null
@@ -782,5 +302,5 @@
  "voice_wanted": "enzo",
  "status": "ok",
  "parts": 12,
- "final_s": 471.2
+ "final_s": 471.6
 }

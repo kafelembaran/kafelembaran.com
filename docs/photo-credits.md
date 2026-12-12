@@ -41,3 +41,12 @@ No NC, no ND. No photos of identifiable people. Credit on screen and in the capt
 - Sungai Pahang dekat Temerloh; Sungai Pahang, Temerloh; Jambatan Sungai Pahang: Tabdulla at English Wikipedia, CC BY-SA 3.0, Wikimedia Commons
 - Mercu tanda Titik Tengah Semenanjung: Mzunaidi, CC BY-SA 4.0, Wikimedia Commons
 - Tempoyak ikan patin (gambar hiasan): Gunawan Kartapranata, CC BY-SA 4.0, Wikimedia Commons
+
+## Fail Arkib: Epstein, Bab 1 (2026-12-12, YouTube long-form)
+- keep_kaabah.jpg: "Kaaba, Never still", omar_chatriwala, CC BY 2.0, Wikimedia Commons
+- keep_dalton.jpg: "Dalton 109 E89 jeh", Jim.henderson, CC0, Wikimedia Commons
+- keep_cooper.jpg: "Cooper Union, New York City, Valentine's Manual", Pettit-Field (engraver), public domain
+- keep_nyse.jpg: NYSE trading floor, Carol M. Highsmith (Library of Congress), public domain
+- keep_bear.jpg: "383 Madison Avenue 001", Kidfly182, CC BY-SA 4.0
+- keep_villard.jpg: "2017 Villiard Houses from south", Beyond My Ken, CC BY-SA 4.0
+- keep_palmbeach.jpg: "Aerial views of Palm Beach, Florida" (LCCN2002712829), Library of Congress, public domain
