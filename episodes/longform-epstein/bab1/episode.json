@@ -3,149 +3,6 @@
  "title": "Fail Arkib: Epstein. Bab 1, Guru fizik",
  "shots": [
   {
-   "part": 0,
-   "at": "Awal tahun",
-   "card": "type",
-   "lines": [
-    "AWAL 2017",
-    "",
-    "Kargo udara:",
-    "Arab Saudi ke Amerika Syarikat"
-   ]
-  },
-  {
-   "part": 0,
-   "at": "Dalam dokumen",
-   "card": "type",
-   "lines": [
-    "Dokumen penghantaran:",
-    "",
-    "\"bingkai gambar\""
-   ]
-  },
-  {
-   "part": 0,
-   "at": "Di dalamnya, kepingan",
-   "photo": "photos/keep_kaabah.jpg",
-   "label": "Kaabah, Masjidil Haram, Makkah",
-   "credit": "Foto: omar_chatriwala, CC BY 2.0, Wikimedia Commons"
-  },
-  {
-   "part": 0,
-   "at": "Nilai dalam invois",
-   "card": "type",
-   "lines": [
-    "Nilai dalam invois:",
-    "",
-    "US$10,980"
-   ]
-  },
-  {
-   "part": 1,
-   "at": "Penghantaran itu",
-   "card": "type",
-   "lines": [
-    "Pengirim:",
-    "- ahli perniagaan, Emiriah Arab Bersatu",
-    "- seorang kenalan, Arab Saudi",
-    "",
-    "Sebab: tidak dinyatakan dalam e-mel."
-   ]
-  },
-  {
-   "part": 1,
-   "at": "Penerimanya",
-   "card": "type",
-   "lines": [
-    "Penerima:",
-    "",
-    "pesalah seks yang disabitkan",
-    "di mahkamah (2008)"
-   ]
-  },
-  {
-   "part": 1,
-   "at": "Namanya Jeffrey",
-   "card": "person",
-   "name": "Jeffrey Epstein",
-   "role": [
-    "Ahli kewangan, New York",
-    "1953 - 2019"
-   ],
-   "tag": "Disabitkan, 2008 (Florida)",
-   "pose": "suit",
-   "menace": true
-  },
-  {
-   "part": 2,
-   "at": "Kita tahu",
-   "card": "type",
-   "lines": [
-    "JANUARI 2026",
-    "",
-    "Jabatan Kehakiman Amerika membuka",
-    "berjuta-juta muka surat fail Epstein."
-   ]
-  },
-  {
-   "part": 2,
-   "at": "Fail itu penuh",
-   "card": "type",
-   "lines": [
-    "Ahli politik.",
-    "Bilionair.",
-    "Saintis.",
-    "Kerabat diraja."
-   ]
-  },
-  {
-   "part": 2,
-   "at": "Dalam siri ini",
-   "card": "levels",
-   "rows": [
-    [
-     "DISABITKAN",
-     "oleh mahkamah"
-    ],
-    [
-     "DITUDUH",
-     "dakwaan, belum dibuktikan"
-    ],
-    [
-     "DISEBUT",
-     "nama dalam fail, itu sahaja"
-    ]
-   ]
-  },
-  {
-   "part": 3,
-   "at": "Soalan sebenar",
-   "card": "title",
-   "text": "Bukan siapa kawan Epstein.",
-   "sub": "",
-   "size": 80
-  },
-  {
-   "part": 3,
-   "at": "Soalannya",
-   "card": "type",
-   "lines": [
-    "Bagaimana dia dilindungi",
-    "begitu lama?",
-    "",
-    "Bagaimana, akhirnya,",
-    "dia dibongkar?"
-   ]
-  },
-  {
-   "part": 3,
-   "at": "Untuk menjawabnya",
-   "card": "title",
-   "text": "Kembali ke permulaan.",
-   "sub": "",
-   "size": 80
-  },
-  {
    "part": 4,
    "at": "FAIL ARKIB",
    "card": "title",
@@ -494,6 +351,298 @@
    "text": "Dari mana kekayaannya?",
    "sub": "",
    "size": 100
+  },
+  {
+   "part": 0,
+   "at": "Awal tahun",
+   "card": "type",
+   "lines": [
+    "AWAL 2017"
+   ]
+  },
+  {
+   "part": 0,
+   "at": "Tiga bingkai",
+   "photo": "photos/keep_frame.jpg",
+   "label": "Bingkai gambar (gambar hiasan)",
+   "credit": "Foto: Jeldris, CC BY-SA 3.0, Wikimedia Commons",
+   "fit": "contain"
+  },
+  {
+   "part": 0,
+   "at": "Tiga bingkai",
+   "photo": "photos/keep_cargo.jpg",
+   "label": "Pesawat kargo British Airways (gambar hiasan)",
+   "credit": "Foto: Piotr Pasula, CC BY-SA 3.0, Wikimedia Commons",
+   "word": "kargo"
+  },
+  {
+   "part": 0,
+   "at": "Tiga bingkai",
+   "photo": "photos/keep_jeddah.jpg",
+   "label": "Jeddah, Arab Saudi",
+   "credit": "Foto: Nick-D, CC BY-SA 4.0, Wikimedia Commons",
+   "word": "Arab"
+  },
+  {
+   "part": 0,
+   "at": "Dalam dokumen",
+   "card": "type",
+   "lines": [
+    "Dokumen penghantaran:",
+    "",
+    "\"bingkai gambar\""
+   ]
+  },
+  {
+   "part": 0,
+   "at": "Tapi di dalamnya",
+   "card": "title",
+   "text": "Tapi di dalamnya, bukan gambar.",
+   "sub": "",
+   "size": 80
+  },
+  {
+   "part": 0,
+   "at": "Di dalamnya, kepingan",
+   "photo": "photos/keep_kiswah.jpg",
+   "label": "Kiswah, pintu Kaabah",
+   "credit": "Foto: Abdullah Shakoor, CC0, Wikimedia Commons"
+  },
+  {
+   "part": 0,
+   "at": "Kain hitam",
+   "photo": "photos/keep_kiswah2.jpg",
+   "label": "Sulaman emas pada kiswah",
+   "credit": "Foto: Abdullah Shakoor, CC0, Wikimedia Commons"
+  },
+  {
+   "part": 0,
+   "at": "Kain hitam",
+   "photo": "photos/keep_kaabah.jpg",
+   "label": "Kaabah, Masjidil Haram, Makkah",
+   "credit": "Foto: omar_chatriwala, CC BY 2.0, Wikimedia Commons",
+   "word": "Kaabah"
+  },
+  {
+   "part": 0,
+   "at": "Kain yang setiap",
+   "photo": "photos/keep_jemaah.jpg",
+   "label": "Jemaah di Masjidil Haram",
+   "credit": "Foto: Al Jazeera English, CC BY-SA 2.0, Wikimedia Commons",
+   "word": "jemaah"
+  },
+  {
+   "part": 0,
+   "at": "Nilai dalam invois",
+   "card": "type",
+   "lines": [
+    "Nilai dalam invois:",
+    "",
+    "US$10,980"
+   ]
+  },
+  {
+   "part": 1,
+   "at": "Penghantaran itu",
+   "card": "person",
+   "name": "Ahli perniagaan",
+   "role": [
+    "Wanita, Emiriah Arab Bersatu",
+    "Menguruskan penghantaran, 2017"
+   ],
+   "tag": "",
+   "gender": "f",
+   "menace": false
+  },
+  {
+   "part": 1,
+   "at": "Penghantaran itu",
+   "photo": "photos/keep_dubai.jpg",
+   "label": "Dubai, Emiriah Arab Bersatu (gambar hiasan)",
+   "credit": "Foto: Joi Ito, CC BY 2.0, Wikimedia Commons",
+   "word": "Emiriah"
+  },
+  {
+   "part": 1,
+   "at": "Penghantaran itu",
+   "card": "person",
+   "name": "Seorang kenalan",
+   "role": [
+    "Arab Saudi"
+   ],
+   "tag": "",
+   "gender": "m",
+   "menace": false,
+   "word": "kenalan"
+  },
+  {
+   "part": 1,
+   "at": "E-mel mereka",
+   "card": "type",
+   "lines": [
+    "Dalam e-mel:",
+    "",
+    "Bagaimana mereka mengenalinya?",
+    "Tidak dinyatakan.",
+    "",
+    "Kenapa kain itu dihantar?",
+    "Tidak dinyatakan."
+   ]
+  },
+  {
+   "part": 1,
+   "at": "Penerimanya",
+   "card": "type",
+   "lines": [
+    "Penerima:",
+    "",
+    "pesalah seks yang disabitkan",
+    "di mahkamah (2008)"
+   ]
+  },
+  {
+   "part": 1,
+   "at": "Penerimanya",
+   "photo": "photos/keep_gavel.jpg",
+   "label": "Mahkamah (gambar hiasan)",
+   "credit": "Foto: Joe Gratz, CC0, Wikimedia Commons",
+   "word": "mahkamah"
+  },
+  {
+   "part": 1,
+   "at": "Namanya Jeffrey",
+   "card": "person",
+   "name": "Jeffrey Epstein",
+   "role": [
+    "Ahli kewangan, New York",
+    "1953 - 2019"
+   ],
+   "tag": "Disabitkan, 2008 (Florida)",
+   "gender": "m",
+   "menace": true
+  },
+  {
+   "part": 2,
+   "at": "Kita tahu",
+   "card": "type",
+   "lines": [
+    "JANUARI 2026"
+   ]
+  },
+  {
+   "part": 2,
+   "at": "Kita tahu",
+   "photo": "photos/keep_doj.jpg",
+   "label": "Jabatan Kehakiman Amerika, Washington DC",
+   "credit": "Foto: Gunnar Klack, CC BY-SA 4.0, Wikimedia Commons",
+   "word": "Jabatan"
+  },
+  {
+   "part": 2,
+   "at": "Kita tahu",
+   "photo": "photos/keep_boxes.jpg",
+   "label": "Kotak dokumen arkib (gambar hiasan)",
+   "credit": "Foto: The National Archives UK, CC BY 3.0, Wikimedia Commons",
+   "word": "berjuta"
+  },
+  {
+   "part": 2,
+   "at": "Fail itu penuh",
+   "photo": "photos/keep_shelves.jpg",
+   "label": "Fail arkib (gambar hiasan)",
+   "credit": "Foto: Smallison, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "part": 2,
+   "at": "Ahli politik",
+   "photo": "photos/keep_capitol.jpg",
+   "label": "Capitol, Washington DC (gambar hiasan)",
+   "credit": "Foto: Diego Delso, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
+   "part": 2,
+   "at": "Bilionair",
+   "photo": "photos/keep_jet.jpg",
+   "label": "Jet peribadi (gambar hiasan)",
+   "credit": "Foto: Highway-99, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "part": 2,
+   "at": "Saintis",
+   "photo": "photos/keep_lab.jpg",
+   "label": "Makmal (gambar hiasan)",
+   "credit": "Foto: Tweenk, CC BY 3.0, Wikimedia Commons"
+  },
+  {
+   "part": 2,
+   "at": "Kerabat diraja",
+   "photo": "photos/keep_crown.jpg",
+   "label": "Mahkota (gambar hiasan)",
+   "credit": "Foto: Dennis G. Jarvis, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  {
+   "part": 2,
+   "at": "Tapi berada",
+   "card": "title",
+   "text": "Berada dalam fail",
+   "sub": "tidak bermakna bersalah.",
+   "size": 90
+  },
+  {
+   "part": 2,
+   "at": "Dalam siri ini",
+   "card": "levels",
+   "rows": [
+    [
+     "DISABITKAN",
+     "oleh mahkamah"
+    ],
+    [
+     "DITUDUH",
+     "dakwaan, belum dibuktikan"
+    ],
+    [
+     "DISEBUT",
+     "nama dalam fail, itu sahaja"
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "at": "Soalan sebenar",
+   "card": "title",
+   "text": "Bukan siapa kawan Epstein.",
+   "sub": "",
+   "size": 80
+  },
+  {
+   "part": 3,
+   "at": "Soalannya",
+   "card": "type",
+   "lines": [
+    "Bagaimana dia dilindungi",
+    "begitu lama?",
+    "",
+    "Bagaimana, akhirnya,",
+    "dia dibongkar?"
+   ]
+  },
+  {
+   "part": 3,
+   "at": "Untuk menjawabnya",
+   "card": "title",
+   "text": "Kembali ke permulaan.",
+   "sub": "",
+   "size": 80
+  },
+  {
+   "part": 3,
+   "at": "Untuk menjawabnya",
+   "photo": "photos/keep_chalkboard.jpg",
+   "label": "Papan hitam (gambar hiasan)",
+   "credit": "Foto: thepatrick, CC BY 2.0, Wikimedia Commons",
+   "word": "guru"
   }
  ],
  "end": {

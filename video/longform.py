@@ -46,6 +46,62 @@ def whisper_words(wav):
     return [(x.word.strip(), x.start, x.end) for s in segs for x in s.words]
 
 
+def _syll(w):
+    w = w.lower()
+    if re.search(r"\d", w): return 3
+    return max(1, len(re.findall(r"[aeiou]+", w)))
+
+
+def pause_words(ep_dir):
+    """Offline timing (no speech model): sentence breaks from the pauses in each voice part,
+    words spread inside each sentence by syllable count. Returns [(word, start, end)]."""
+    P = json.load(open(os.path.join(ep_dir, "parts.json")))
+    w = wave.open(os.path.join(ep_dir, "voice.wav")); sr = w.getframerate()
+    a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    if w.getnchannels() > 1: a = a.reshape(-1, w.getnchannels()).mean(1)
+    hop = int(sr * 0.02)
+    rms = np.sqrt(np.convolve(a ** 2, np.ones(hop) / hop, mode="same"))[::hop]
+    out, t = [], 0.0
+    for p in P["parts"]:
+        f0, f1 = int(t / 0.02), int((t + p["dur"]) / 0.02)
+        r = rms[f0:f1]; thr = 0.07 * np.percentile(r, 95)
+        loud = np.where(r > thr)[0]
+        s0, s1 = (loud[0], loud[-1]) if len(loud) else (0, len(r) - 1)
+        quiet = r < thr; gaps, k = [], s0
+        while k < s1:
+            if quiet[k]:
+                j = k
+                while j < s1 and quiet[j]: j += 1
+                if (j - k) * 0.02 >= 0.16: gaps.append((k, j))
+                k = j
+            else: k += 1
+        sents = sentences(p["text"]); n = len(sents)
+        # pick one pause per sentence break: near where syllable counts put it, longer pauses preferred
+        syl_s = [sum(_syll(x) for x in s.split()) for s in sents]; tot_s = sum(syl_s)
+        exp = [s0 + (s1 - s0) * sum(syl_s[:i + 1]) / tot_s for i in range(n - 1)]
+        cut, prev = [], -1
+        for e in exp:
+            opts = [g for g in gaps if g[0] > prev]
+            if not opts: break
+            g = min(opts, key=lambda g: abs((g[0] + g[1]) / 2 - e) * 0.02 - 1.5 * (g[1] - g[0]) * 0.02)
+            cut.append(g); prev = g[1]
+        spans = []
+        if len(cut) == n - 1:
+            edges = [s0] + [x for g in cut for x in g] + [s1]
+            spans = [(edges[2 * i], edges[2 * i + 1]) for i in range(n)]
+        else:                                   # not enough pauses: split by syllables
+            syl = [sum(_syll(x) for x in s.split()) for s in sents]; acc = s0
+            for q in syl:
+                d = (s1 - s0) * q / sum(syl); spans.append((acc, acc + d)); acc += d
+        for s, (b0, b1) in zip(sents, spans):
+            ws = s.split(); syl = [_syll(x) for x in ws]; tot = sum(syl); acc = 0
+            for x, q in zip(ws, syl):
+                st = t + (b0 + (b1 - b0) * acc / tot) * 0.02; acc += q
+                out.append((x, round(st, 3), round(t + (b0 + (b1 - b0) * acc / tot) * 0.02, 3)))
+        t += p["dur"] + P["jeda_s"]
+    return out
+
+
 def sentences(part_text):
     out = []
     for ln in part_text.splitlines():
@@ -60,7 +116,12 @@ def timeline(ep_dir):
     if os.path.exists(cache) and os.path.getmtime(cache) > os.path.getmtime(os.path.join(ep_dir, "voice.wav")):
         words = json.load(open(cache))
     else:
-        words = whisper_words(os.path.join(ep_dir, "voice.wav")); json.dump(words, open(cache, "w"))
+        try:
+            words = whisper_words(os.path.join(ep_dir, "voice.wav"))
+        except Exception as e:                  # no speech model here: time from the pauses instead
+            print("speech model unavailable (%s); timing from pauses" % type(e).__name__)
+            words = pause_words(ep_dir)
+        json.dump(words, open(cache, "w"))
     t, rows = 0.0, []
     for i, p in enumerate(P["parts"]):
         start, end = t, t + p["dur"]
@@ -133,7 +194,7 @@ def blend(fr, im, x, y, alpha=1.0):
 
 
 class Photo:
-    def __init__(self, path):
+    def __init__(self, path, fit="cover"):
         im = cv2.imread(path)
         g = cv2.cvtColor(im, cv2.COLOR_BGR2GRAY)
         g3 = cv2.cvtColor(g, cv2.COLOR_GRAY2BGR)
@@ -143,6 +204,13 @@ class Photo:
         tint = np.array([0.92, 0.98, 1.04])                              # faint warm tint (BGR)
         im = np.clip(im * tint, 0, 255).astype(np.uint8)
         h, w = im.shape[:2]
+        if fit == "contain":                     # whole object visible, on black
+            s = min(W * 0.86 / w, H * 0.86 / h)
+            small = cv2.resize(im, (int(w * s), int(h * s)), interpolation=cv2.INTER_AREA)
+            im = np.zeros((int(H * 1.12), int(W * 1.12), 3), np.uint8)
+            y0, x0 = (im.shape[0] - small.shape[0]) // 2, (im.shape[1] - small.shape[1]) // 2
+            im[y0:y0 + small.shape[0], x0:x0 + small.shape[1]] = small
+            self.im = im; return
         s = max(W * 1.12 / w, H * 1.12 / h)
         self.im = cv2.resize(im, (int(w * s), int(h * s)), interpolation=cv2.INTER_AREA)
 
@@ -262,12 +330,21 @@ def build(ep_dir, stills=False, span=None):
     for sh in E["shots"]:
         r = next((r for r in rows if r["part"] == sh["part"] and r["text"].startswith(sh["at"])), None)
         if r is None: sys.exit("shot anchor not found: %s / %s" % (sh["part"], sh["at"]))
-        shots.append(dict(sh, t0=r["t0"] - 0.25))
+        t0 = r["t0"] - 0.25
+        if sh.get("word"):                       # switch mid-sentence, when this word is spoken
+            WW = json.load(open(os.path.join(ep_dir, "words.json")))
+            key = norm(sh["word"]).replace(" ", "")
+            cand = [w for w in WW if r["t0"] - 0.2 <= w[1] < r["t1"] + 0.6]
+            hit = next((w for w in cand if norm(w[0]).replace(" ", "").startswith(key)), None) or \
+                  next((w for w in cand if key[:4] in norm(w[0]).replace(" ", "")), None)
+            if hit is None: sys.exit("word anchor not found: %s / %s" % (sh["at"], sh["word"]))
+            t0 = hit[1] - 0.12
+        shots.append(dict(sh, t0=t0))
     shots.append(dict(E["end"], t0=vend + 0.6))
     shots.sort(key=lambda s: s["t0"])
     for k, s in enumerate(shots): s["t1"] = shots[k + 1]["t0"] if k + 1 < len(shots) else total
     for s in shots:
-        s["obj"] = Photo(os.path.join(ep_dir, s["photo"])) if "photo" in s else Card(s)
+        s["obj"] = Photo(os.path.join(ep_dir, s["photo"]), s.get("fit", "cover")) if "photo" in s else Card(s)
     # subtitles: pre-render; split long lines into chunks by word count
     fsub = font(F_SANS, 42)
     subs = []
