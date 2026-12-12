@@ -2,7 +2,7 @@
 """Generate voice.wav for an episode from its tts_script.txt with Gemini TTS (one block).
 Usage: GEMINI_API_KEY=... python3 scripts/tts.py episodes/<episode-dir> [...]
 Writes voice.wav and tts_result.json (status, model, voice, error text; never the key) next to the script."""
-import re, subprocess, shutil
+import re, subprocess, shutil, time
 import base64, json, os, sys, urllib.request, urllib.error, urllib.parse
 
 API = "https://generativelanguage.googleapis.com/v1beta"
@@ -123,7 +123,8 @@ def finish_audio(ep):
     return {"raw_s": round(_dur(raw), 1), "final_s": round(_dur(out), 1), "tempo": round(tempo, 4)}
 
 
-JEDA_SECONDS = 2.2            # long-form: silence put in at each "(jeda)" line
+JEDA_SECONDS = 2.2
+LONGFORM_PAUSE_S = 12          # seconds between part calls            # long-form: silence put in at each "(jeda)" line
 
 
 def longform(ep, text, style, voices):
@@ -134,10 +135,14 @@ def longform(ep, text, style, voices):
     log, files = [], []
     for i, part in enumerate(parts):
         wav = None
+        if i: time.sleep(LONGFORM_PAUSE_S)      # pace the calls: avoid the per-minute rate limit
         for voice in voices:
             for model in MODELS:
-                wav, err = synth(part, style, voice, model)
-                log.append({"part": i, "model": model, "voice": voice, "ok": wav is not None, "error": err})
+                for attempt in range(4):        # on a rate limit, wait and retry the SAME model (same sound)
+                    wav, err = synth(part, style, voice, model)
+                    log.append({"part": i, "model": model, "voice": voice, "ok": wav is not None, "error": err})
+                    if wav or not err or err.get("http") != 429: break
+                    time.sleep(45)
                 if wav: break
             if wav: break
         if not wav: return {"status": "failed", "attempts": log}
