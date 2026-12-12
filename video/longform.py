@@ -174,12 +174,8 @@ class Card:
             self.parts = [rgba_text_block([spec["text"]], fq, PAPER + (255,), align="center", maxw=1500, spacing=1.3),
                           rgba_text_block(["- " + spec["who"]], fs, (200, 190, 170, 255), align="center", maxw=1500)]
         elif k == "person":
-            sil = Image.new("RGBA", (420, 520), (0, 0, 0, 0)); d = ImageDraw.Draw(sil)
-            g = (58, 56, 52, 255); e = (120, 114, 100, 255)
-            d.rounded_rectangle((20, 330, 400, 640), radius=170, fill=g, outline=e, width=3)   # shoulders
-            d.rectangle((0, 518, 420, 520), fill=(0, 0, 0, 0))
-            d.ellipse((115, 70, 305, 300), fill=g, outline=e, width=3)                          # head
-            self.sil = sil
+            sys.path.insert(0, ROOT); import silhouette2
+            self.sil = silhouette2.person_panel(spec.get("gender", "m"), spec.get("menace", False))
             fn = font(F_SERIF, 92, 600); fr_ = font(F_MONO, 40); ft = font(F_MONO, 36)
             self.name = rgba_text_block([spec["name"]], fn, PAPER + (255,), maxw=1100, spacing=1.15)
             self.role = rgba_text_block(spec.get("role", []), fr_, (205, 196, 176, 255), maxw=1100, spacing=1.4)
@@ -208,8 +204,8 @@ class Card:
             if b: blend(fr, b, (W - b.width) / 2, y + a.height + 30, min(1, max(0, (age - 0.8) / 1.0)))
         elif k == "person":
             al = min(1, age / 0.9)
-            blend(fr, self.sil, 230, 250, al)
-            x = 760; y = 300
+            blend(fr, self.sil, 140, 200, al)
+            x = 790; y = 330
             blend(fr, self.name, x, y, al); y += self.name.height + 10
             cv2.line(fr, (x + 10, int(y)), (x + 900, int(y)), tuple(int(c * al * 0.5) for c in PAPER[::-1]), 2); y += 25
             blend(fr, self.role, x, y, min(1, max(0, (age - 0.5) / 0.8))); y += self.role.height + 15
@@ -257,7 +253,7 @@ def drone(seconds, gaps, sr=48000):
 
 
 # ---------------------------------------------------------------- render
-def build(ep_dir, stills=False):
+def build(ep_dir, stills=False, span=None):
     E = json.load(open(os.path.join(ep_dir, "episode.json")))
     rows, vend = timeline(ep_dir)
     total = vend + TAIL
@@ -353,18 +349,25 @@ def build(ep_dir, stills=False):
     vid = os.path.join(out_dir, "video_only.mp4")
     ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS),
                            "-i", "-", "-vf", "hqdn3d=3:3:0:0", "-c:v", "libx264", "-preset", "veryfast", "-crf", "25", "-pix_fmt", "yuv420p", vid], stdin=subprocess.PIPE)
-    n = int(total * FPS)
+    T0, T1 = 0.0, total
+    if span:
+        a, b = span; Pp = json.load(open(os.path.join(ep_dir, "parts.json")))
+        st, t = [], 0.0
+        for p in Pp["parts"]: st.append(t); t += p["dur"] + Pp["jeda_s"]
+        T0 = st[a]; T1 = (st[b + 1] if b + 1 < len(st) else total)
+    n = int((T1 - T0) * FPS)
     for i in range(n):
-        ff.stdin.write(frame_at(i / FPS).tobytes())
+        ff.stdin.write(frame_at(T0 + i / FPS).tobytes())
         if i % (FPS * 30) == 0: print("frame", i, "/", n, flush=True)
     ff.stdin.close(); ff.wait()
-    final = os.path.join(out_dir, E["slug"] + ".mp4")
+    final = os.path.join(out_dir, E["slug"] + (f"-parts{span[0]}-{span[1]}" if span else "") + ".mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", vid, "-i", os.path.join(ep_dir, "voice.wav"), "-i", dpath,
                     "-filter_complex", "[1:a]aresample=48000,adelay=0|0,apad[v];[2:a]volume=1.0[d];[v][d]amix=inputs=2:duration=longest:normalize=0,"
-                    "atrim=0:%.2f,loudnorm=I=-16:TP=-1.5:LRA=11[a]" % total,
+                    "atrim=%.2f:%.2f,asetpts=PTS-STARTPTS,afade=t=out:st=%.2f:d=1.2,loudnorm=I=-16:TP=-1.5:LRA=11[a]" % (T0, T1, max(0, T1 - T0 - 1.2)),
                     "-map", "0:v", "-map", "[a]", "-c:v", "copy", "-c:a", "aac", "-b:a", "192k", "-shortest", final], check=True)
     print(json.dumps({"video": final, "length": round(total, 1)}))
 
 
 if __name__ == "__main__":
-    build(sys.argv[1], stills="--stills" in sys.argv)
+    sp = next((a.split("=")[1] for a in sys.argv if a.startswith("--parts=")), None)
+    build(sys.argv[1], stills="--stills" in sys.argv, span=tuple(int(x) for x in sp.split("-")) if sp else None)

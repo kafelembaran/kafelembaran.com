@@ -72,7 +72,9 @@
     "Ahli kewangan, New York",
     "1953 - 2019"
    ],
-   "tag": "Disabitkan, 2008 (Florida)"
+   "tag": "Disabitkan, 2008 (Florida)",
+   "pose": "suit",
+   "menace": true
   },
   {
    "part": 2,
@@ -190,7 +192,9 @@
     "Anak Brooklyn, lahir 1953",
     "Guru fizik dan matematik, Dalton"
    ],
-   "tag": ""
+   "tag": "",
+   "pose": "book",
+   "menace": true
   },
   {
    "part": 5,
@@ -217,7 +221,9 @@
     "Guru besar Sekolah Dalton",
     "1964 - 1974"
    ],
-   "tag": ""
+   "tag": "",
+   "pose": "suit",
+   "menace": false
   },
   {
    "part": 6,
@@ -258,7 +264,9 @@
     "Bank pelaburan Bear Stearns",
     "Ketua eksekutif, 1978 - 1993"
    ],
-   "tag": ""
+   "tag": "",
+   "pose": "phone",
+   "menace": false
   },
   {
    "part": 7,
@@ -342,7 +350,9 @@
     "Bear Stearns",
     "Kemudian ketua eksekutif, 1993 - 2008"
    ],
-   "tag": ""
+   "tag": "",
+   "pose": "suit",
+   "menace": false
   },
   {
    "part": 8,
@@ -370,7 +380,9 @@
    "role": [
     "Ketua Towers Financial"
    ],
-   "tag": "Disabitkan: penipuan Towers Financial"
+   "tag": "Disabitkan: penipuan Towers Financial",
+   "pose": "briefcase",
+   "menace": true
   },
   {
    "part": 9,
@@ -440,7 +452,9 @@
     "Pengasas L Brands (Victoria's Secret)",
     "Bilionair, Ohio"
    ],
-   "tag": "Tidak pernah didakwa"
+   "tag": "Tidak pernah didakwa",
+   "pose": "suit",
+   "menace": false
   },
   {
    "part": 10,
