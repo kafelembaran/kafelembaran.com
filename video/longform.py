@@ -173,6 +173,17 @@ class Card:
             fq = font(F_SERIF, 66, 400); fs = font(F_MONO, 40)
             self.parts = [rgba_text_block([spec["text"]], fq, PAPER + (255,), align="center", maxw=1500, spacing=1.3),
                           rgba_text_block(["- " + spec["who"]], fs, (200, 190, 170, 255), align="center", maxw=1500)]
+        elif k == "person":
+            sil = Image.new("RGBA", (420, 520), (0, 0, 0, 0)); d = ImageDraw.Draw(sil)
+            g = (58, 56, 52, 255); e = (120, 114, 100, 255)
+            d.rounded_rectangle((20, 330, 400, 640), radius=170, fill=g, outline=e, width=3)   # shoulders
+            d.rectangle((0, 518, 420, 520), fill=(0, 0, 0, 0))
+            d.ellipse((115, 70, 305, 300), fill=g, outline=e, width=3)                          # head
+            self.sil = sil
+            fn = font(F_SERIF, 92, 600); fr_ = font(F_MONO, 40); ft = font(F_MONO, 36)
+            self.name = rgba_text_block([spec["name"]], fn, PAPER + (255,), maxw=1100, spacing=1.15)
+            self.role = rgba_text_block(spec.get("role", []), fr_, (205, 196, 176, 255), maxw=1100, spacing=1.4)
+            self.tag = rgba_text_block([spec["tag"]], ft, (230, 120, 100, 255), maxw=1100) if spec.get("tag") else None
         elif k == "levels":
             fh = font(F_MONO, 56); fs = font(F_MONO, 38)
             self.rows = [(rgba_text_block([a], fh, PAPER + (255,), maxw=700), rgba_text_block([b], fs, (190, 180, 160, 255), maxw=900))
@@ -182,7 +193,7 @@ class Card:
         k = self.s["card"]
         if k == "type":
             # typewriter: reveal characters over ~1.6 s
-            total = sum(len(x) for x in self.lines); n = int(min(1, age / max(0.8, 0.035 * total)) * total)
+            total = sum(len(x) for x in self.lines); n = int(min(1, age / max(0.8, min(1.8, 0.02 * total))) * total)
             shown, left = [], n
             for x in self.lines:
                 shown.append(x[:max(0, left)]); left -= len(x)
@@ -195,6 +206,14 @@ class Card:
             y = (H - tot) / 2 - 40
             blend(fr, a, (W - a.width) / 2, y, al)
             if b: blend(fr, b, (W - b.width) / 2, y + a.height + 30, min(1, max(0, (age - 0.8) / 1.0)))
+        elif k == "person":
+            al = min(1, age / 0.9)
+            blend(fr, self.sil, 230, 250, al)
+            x = 760; y = 300
+            blend(fr, self.name, x, y, al); y += self.name.height + 10
+            cv2.line(fr, (x + 10, int(y)), (x + 900, int(y)), tuple(int(c * al * 0.5) for c in PAPER[::-1]), 2); y += 25
+            blend(fr, self.role, x, y, min(1, max(0, (age - 0.5) / 0.8))); y += self.role.height + 15
+            if self.tag: blend(fr, self.tag, x, y, min(1, max(0, (age - 1.0) / 0.8)))
         elif k == "levels":
             y = 260
             for r, (a, b) in enumerate(self.rows):

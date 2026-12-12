@@ -66,10 +66,13 @@
   {
    "part": 1,
    "at": "Namanya Jeffrey",
-   "card": "title",
-   "text": "JEFFREY EPSTEIN",
-   "sub": "1953 - 2019",
-   "size": 120
+   "card": "person",
+   "name": "Jeffrey Epstein",
+   "role": [
+    "Ahli kewangan, New York",
+    "1953 - 2019"
+   ],
+   "tag": "Disabitkan, 2008 (Florida)"
   },
   {
    "part": 2,
@@ -180,6 +183,17 @@
   },
   {
    "part": 5,
+   "at": "Namanya Jeffrey",
+   "card": "person",
+   "name": "Jeffrey Epstein",
+   "role": [
+    "Anak Brooklyn, lahir 1953",
+    "Guru fizik dan matematik, Dalton"
+   ],
+   "tag": ""
+  },
+  {
+   "part": 5,
    "at": "Dia tiada ijazah",
    "card": "title",
    "text": "Tiada ijazah.",
@@ -191,9 +205,26 @@
    "at": "Siapa yang mengupahnya",
    "card": "type",
    "lines": [
-    "Siapa yang mengupahnya?",
-    "",
-    "Banyak laporan: guru besar Donald Barr.",
+    "Siapa yang mengupahnya?"
+   ]
+  },
+  {
+   "part": 6,
+   "at": "Banyak laporan",
+   "card": "person",
+   "name": "Donald Barr",
+   "role": [
+    "Guru besar Sekolah Dalton",
+    "1964 - 1974"
+   ],
+   "tag": ""
+  },
+  {
+   "part": 6,
+   "at": "Tapi seorang bekas guru",
+   "card": "type",
+   "lines": [
+    "Banyak laporan: Donald Barr.",
     "Penulis sejarah Dalton: tidak jelas.",
     "Buku tahunan: mula 1974-75,",
     "selepas Barr pergi."
@@ -217,6 +248,17 @@
     "",
     "Perjumpaan ibu bapa dan guru."
    ]
+  },
+  {
+   "part": 7,
+   "at": "Dia berkata kepada",
+   "card": "person",
+   "name": "Alan \"Ace\" Greenberg",
+   "role": [
+    "Bank pelaburan Bear Stearns",
+    "Ketua eksekutif, 1978 - 1993"
+   ],
+   "tag": ""
   },
   {
    "part": 7,
@@ -293,6 +335,17 @@
   },
   {
    "part": 8,
+   "at": "Jimmy Cayne",
+   "card": "person",
+   "name": "Jimmy Cayne",
+   "role": [
+    "Bear Stearns",
+    "Kemudian ketua eksekutif, 1993 - 2008"
+   ],
+   "tag": ""
+  },
+  {
+   "part": 8,
    "at": "Tapi, seperti",
    "card": "quote",
    "text": "\"In 1981, he left Bear Stearns with a cloud hanging over him.\"",
@@ -308,6 +361,16 @@
     "J. Epstein & Co.",
     "Pelanggan: orang yang sangat kaya."
    ]
+  },
+  {
+   "part": 9,
+   "at": "Steven Hoffenberg",
+   "card": "person",
+   "name": "Steven Hoffenberg",
+   "role": [
+    "Ketua Towers Financial"
+   ],
+   "tag": "Disabitkan: penipuan Towers Financial"
   },
   {
    "part": 9,
@@ -365,9 +428,19 @@
    "lines": [
     "Pertengahan 1980-an",
     "",
-    "Leslie Wexner, Ohio.",
-    "Empayar runcit. Bilionair."
+    "Seorang lelaki dari Ohio."
    ]
+  },
+  {
+   "part": 10,
+   "at": "Leslie Wexner",
+   "card": "person",
+   "name": "Leslie Wexner",
+   "role": [
+    "Pengasas L Brands (Victoria's Secret)",
+    "Bilionair, Ohio"
+   ],
+   "tag": "Tidak pernah didakwa"
   },
   {
    "part": 10,
