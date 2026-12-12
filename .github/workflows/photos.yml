@@ -42,6 +42,6 @@ jobs:
         run: |
           git config user.name "kafelembaran-photos"
           git config user.email "actions@users.noreply.github.com"
-          git add -f episodes/*/photos 2>/dev/null || true
+          for d in episodes/*/photos episodes/*/*/photos; do [ -d "$d" ] && git add -f "$d"; done
           git diff --cached --quiet || git commit -m "Photos: candidates for ${{ steps.eps.outputs.list }}"
           git pull --rebase -q && git push -q
