@@ -243,7 +243,7 @@ class Card:
                           rgba_text_block(["- " + spec["who"]], fs, (200, 190, 170, 255), align="center", maxw=1500)]
         elif k == "person":
             sys.path.insert(0, ROOT); import silhouette2
-            self.sil = silhouette2.person_panel(spec.get("gender", "m"), spec.get("menace", False))
+            self.sil = silhouette2.person_panel(spec.get("gender", "m"), spec.get("menace", False), spec.get("eye"))
             fn = font(F_SERIF, 92, 600); fr_ = font(F_MONO, 40); ft = font(F_MONO, 36)
             self.name = rgba_text_block([spec["name"]], fn, PAPER + (255,), maxw=1100, spacing=1.15)
             self.role = rgba_text_block(spec.get("role", []), fr_, (205, 196, 176, 255), maxw=1100, spacing=1.4)

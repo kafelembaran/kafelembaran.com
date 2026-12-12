@@ -51,7 +51,8 @@
    ],
    "tag": "",
    "pose": "book",
-   "menace": true
+   "menace": true,
+   "eye": "red"
   },
   {
    "part": 5,
@@ -520,7 +521,8 @@
    ],
    "tag": "Disabitkan, 2008 (Florida)",
    "gender": "m",
-   "menace": true
+   "menace": true,
+   "eye": "red"
   },
   {
    "part": 2,

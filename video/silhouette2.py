@@ -88,14 +88,18 @@ BG = {"studio": bg_studio, "red": bg_red, "spot": bg_spot, "blinds": bg_blinds, 
 def eyes(c, pts, kind):
     for (ex, ey, sgn) in pts:
         if kind == "red":
-            g = cairo.RadialGradient(ex, ey, 1, ex, ey, 22); g.add_color_stop_rgba(0, 1, 0.15, 0.1, 0.7); g.add_color_stop_rgba(1, 1, 0, 0, 0)
-            c.arc(ex, ey, 22, 0, 2 * math.pi); c.set_source(g); c.fill(); col = (1, 0.35, 0.3)
+            g = cairo.RadialGradient(ex, ey, 1, ex, ey, 30); g.add_color_stop_rgba(0, 1, 0.12, 0.06, 0.95); g.add_color_stop_rgba(0.4, 0.9, 0.05, 0.02, 0.45); g.add_color_stop_rgba(1, 1, 0, 0, 0)
+            c.arc(ex, ey, 30, 0, 2 * math.pi); c.set_source(g); c.fill(); col = (1, 0.18, 0.10)
         else:
             g = cairo.RadialGradient(ex, ey, 1, ex, ey, 16); g.add_color_stop_rgba(0, 1, 1, 1, 0.45); g.add_color_stop_rgba(1, 1, 1, 1, 0)
             c.arc(ex, ey, 16, 0, 2 * math.pi); c.set_source(g); c.fill(); col = (1, 1, 0.97)
         c.save(); c.translate(ex, ey); c.scale(sgn, 1); c.rotate(0.28)
         c.move_to(-12, -1); c.line_to(11, -2); c.curve_to(5, 3, -4, 3.5, -12, -1); c.close_path(); c.restore()
         c.set_source_rgb(*col); c.fill()
+        if kind == "red":                                   # white-hot core
+            c.save(); c.translate(ex, ey); c.scale(sgn, 1); c.rotate(0.28)
+            c.move_to(-6, -0.8); c.line_to(6, -1.3); c.curve_to(3, 1.2, -2, 1.4, -6, -0.8); c.close_path(); c.restore()
+            c.set_source_rgb(1, 0.85, 0.75); c.fill()
 
 
 def fig_stand(c, tie=(0.85, 0.12, 0.10), hat=False, eye="white", rim=None):
@@ -376,11 +380,12 @@ def fig_profile_f(c, eye="white", rim=None):
     if eye: eyes(c, [(376, 168, 1)], eye)
 
 
-def person_panel(gender="m", menace=False):
-    """Design 3 (red backlight, rim light). Glowing eye only when menace=True."""
+def person_panel(gender="m", menace=False, eye=None):
+    """Design 3 (red backlight, rim light). Glowing eye only when menace=True.
+    eye="red" is Jeffrey Epstein's trademark in every Fail Arkib video."""
     surf = cairo.ImageSurface(cairo.FORMAT_ARGB32, S, S); c = cairo.Context(surf); c.set_antialias(cairo.ANTIALIAS_BEST)
     bg_red(c)
-    eye = "white" if menace else None
+    eye = eye or ("white" if menace else None)
     if gender == "f": fig_profile_f(c, eye=eye, rim=(1, 0.35, 0.25))
     else: fig_profile2(c, eye=eye, rim=(1, 0.35, 0.25))
     c.rectangle(2, 2, S - 4, S - 4); c.set_line_width(3); c.set_source_rgba(0.5, 0.2, 0.15, 0.8); c.stroke()

@@ -44,5 +44,7 @@ I = [
 ]
 E = json.load(open(EP + "episode.json"))
 E["shots"] = [s for s in E["shots"] if s["part"] > 3] + I
+for s in E["shots"]:                     # Epstein's trademark in every Fail Arkib video: red eye
+    if s.get("card") == "person" and s.get("name") == "Jeffrey Epstein": s["eye"] = "red"
 json.dump(E, open(EP + "episode.json", "w"), ensure_ascii=False, indent=1)
 print(len(E["shots"]), "shots")
