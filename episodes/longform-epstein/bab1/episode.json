@@ -52,7 +52,8 @@
    "tag": "",
    "pose": "book",
    "menace": true,
-   "eye": "red"
+   "eye": "red",
+   "highlight": "Guru tanpa ijazah. Pengurus wang bilionair."
   },
   {
    "part": 5,
@@ -76,12 +77,14 @@
    "card": "person",
    "name": "Donald Barr",
    "role": [
-    "Guru besar Sekolah Dalton",
-    "1964 - 1974"
+    "Sekolah Dalton, 1964 - 1974",
+    "Bapa William Barr, Peguam Negara AS",
+    "(1991 - 1993, 2019 - 2020)"
    ],
    "tag": "",
    "pose": "suit",
-   "menace": false
+   "menace": false,
+   "highlight": "Guru besar sekolah elit Manhattan"
   },
   {
    "part": 6,
@@ -119,12 +122,13 @@
    "card": "person",
    "name": "Alan \"Ace\" Greenberg",
    "role": [
-    "Bank pelaburan Bear Stearns",
-    "Ketua eksekutif, 1978 - 1993"
+    "Ketua eksekutif Bear Stearns, 1978 - 1993",
+    "Juara bridge. Mentor Jimmy Cayne."
    ],
    "tag": "",
    "pose": "phone",
-   "menace": false
+   "menace": false,
+   "highlight": "Bos Wall Street yang juga ahli silap mata"
   },
   {
    "part": 7,
@@ -205,12 +209,13 @@
    "card": "person",
    "name": "Jimmy Cayne",
    "role": [
-    "Bear Stearns",
-    "Kemudian ketua eksekutif, 1993 - 2008"
+    "Ketua eksekutif Bear Stearns, 1993 - 2008",
+    "Memimpin bank itu hingga runtuh, 2008"
    ],
    "tag": "",
    "pose": "suit",
-   "menace": false
+   "menace": false,
+   "highlight": "Juara bridge yang menjadi bos Wall Street"
   },
   {
    "part": 8,
@@ -236,11 +241,12 @@
    "card": "person",
    "name": "Steven Hoffenberg",
    "role": [
-    "Ketua Towers Financial"
+    "Pemilik akhbar New York Post, Jan - Mac 1993"
    ],
    "tag": "Disabitkan: penipuan Towers Financial",
    "pose": "briefcase",
-   "menace": true
+   "menace": true,
+   "highlight": "Dalang skim Ponzi Towers Financial"
   },
   {
    "part": 9,
@@ -307,12 +313,12 @@
    "card": "person",
    "name": "Leslie Wexner",
    "role": [
-    "Pengasas L Brands (Victoria's Secret)",
-    "Bilionair, Ohio"
+    "Pengasas L Brands. Bilionair, Ohio."
    ],
-   "tag": "Tidak pernah didakwa",
+   "tag": "Tidak pernah didakwa jenayah. Dinamakan dalam saman sivil mangsa (2026), dinafikan.",
    "pose": "suit",
-   "menace": false
+   "menace": false,
+   "highlight": "Pemilik empayar pakaian dalam wanita, Victoria's Secret"
   },
   {
    "part": 10,
@@ -454,7 +460,8 @@
    ],
    "tag": "",
    "gender": "f",
-   "menace": false
+   "menace": false,
+   "highlight": "Perantara penghantaran kiswah"
   },
   {
    "part": 1,
@@ -475,7 +482,8 @@
    "tag": "",
    "gender": "m",
    "menace": false,
-   "word": "kenalan"
+   "word": "kenalan",
+   "highlight": "Rakan dalam penghantaran"
   },
   {
    "part": 1,
@@ -522,6 +530,7 @@
    "tag": "Disabitkan, 2008 (Florida)",
    "gender": "m",
    "menace": true,
+   "highlight": "Guru tanpa ijazah. Pengurus wang bilionair.",
    "eye": "red"
   },
   {

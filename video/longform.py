@@ -246,6 +246,8 @@ class Card:
             self.sil = silhouette2.person_panel(spec.get("gender", "m"), spec.get("menace", False), spec.get("eye"))
             fn = font(F_SERIF, 92, 600); fr_ = font(F_MONO, 40); ft = font(F_MONO, 36)
             self.name = rgba_text_block([spec["name"]], fn, PAPER + (255,), maxw=1100, spacing=1.15)
+            fh = font(F_SERIF, 46, 500)
+            self.hl = rgba_text_block([spec["highlight"]], fh, (232, 170, 120, 255), maxw=1050, spacing=1.2) if spec.get("highlight") else None
             self.role = rgba_text_block(spec.get("role", []), fr_, (205, 196, 176, 255), maxw=1100, spacing=1.4)
             self.tag = rgba_text_block([spec["tag"]], ft, (230, 120, 100, 255), maxw=1100) if spec.get("tag") else None
         elif k == "levels":
@@ -274,7 +276,8 @@ class Card:
             al = min(1, age / 0.9)
             blend(fr, self.sil, 140, 200, al)
             x = 790; y = 330
-            blend(fr, self.name, x, y, al); y += self.name.height + 10
+            blend(fr, self.name, x, y, al); y += self.name.height + 4
+            if self.hl: blend(fr, self.hl, x, y, min(1, max(0, (age - 0.3) / 0.8))); y += self.hl.height + 6
             cv2.line(fr, (x + 10, int(y)), (x + 900, int(y)), tuple(int(c * al * 0.5) for c in PAPER[::-1]), 2); y += 25
             blend(fr, self.role, x, y, min(1, max(0, (age - 0.5) / 0.8))); y += self.role.height + 15
             if self.tag: blend(fr, self.tag, x, y, min(1, max(0, (age - 1.0) / 0.8)))

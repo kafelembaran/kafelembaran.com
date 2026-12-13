@@ -44,7 +44,26 @@ I = [
 ]
 E = json.load(open(EP + "episode.json"))
 E["shots"] = [s for s in E["shots"] if s["part"] > 3] + I
-for s in E["shots"]:                     # Epstein's trademark in every Fail Arkib video: red eye
-    if s.get("card") == "person" and s.get("name") == "Jeffrey Epstein": s["eye"] = "red"
+# who's who: a highlight line, a link to someone known, and the legal status (three levels)
+PEOPLE = {
+    "Jeffrey Epstein": {"highlight": "Guru tanpa ijazah. Pengurus wang bilionair."},
+    "Donald Barr": {"highlight": "Guru besar sekolah elit Manhattan",
+                    "role": ["Sekolah Dalton, 1964 - 1974", "Bapa William Barr, Peguam Negara AS", "(1991 - 1993, 2019 - 2020)"]},
+    "Alan \"Ace\" Greenberg": {"highlight": "Bos Wall Street yang juga ahli silap mata",
+                    "role": ["Ketua eksekutif Bear Stearns, 1978 - 1993", "Juara bridge. Mentor Jimmy Cayne."]},
+    "Jimmy Cayne": {"highlight": "Juara bridge yang menjadi bos Wall Street",
+                    "role": ["Ketua eksekutif Bear Stearns, 1993 - 2008", "Memimpin bank itu hingga runtuh, 2008"]},
+    "Steven Hoffenberg": {"highlight": "Dalang skim Ponzi Towers Financial",
+                    "role": ["Pemilik akhbar New York Post, Jan - Mac 1993"], "tag": "Disabitkan: penipuan Towers Financial"},
+    "Leslie Wexner": {"highlight": "Pemilik empayar pakaian dalam wanita, Victoria's Secret",
+                    "role": ["Pengasas L Brands. Bilionair, Ohio."],
+                    "tag": "Tidak pernah didakwa jenayah. Dinamakan dalam saman sivil mangsa (2026), dinafikan."},
+    "Ahli perniagaan": {"highlight": "Perantara penghantaran kiswah"},
+    "Seorang kenalan": {"highlight": "Rakan dalam penghantaran"},
+}
+for s in E["shots"]:
+    if s.get("card") != "person": continue
+    s.update(PEOPLE.get(s["name"], {}))
+    if s["name"] == "Jeffrey Epstein": s["eye"] = "red"   # his trademark in every Fail Arkib video
 json.dump(E, open(EP + "episode.json", "w"), ensure_ascii=False, indent=1)
 print(len(E["shots"]), "shots")
