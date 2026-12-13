@@ -250,6 +250,15 @@ class Card:
             self.hl = rgba_text_block([spec["highlight"]], fh, (232, 170, 120, 255), maxw=1050, spacing=1.2) if spec.get("highlight") else None
             self.role = rgba_text_block(spec.get("role", []), fr_, (205, 196, 176, 255), maxw=1100, spacing=1.4)
             self.tag = rgba_text_block([spec["tag"]], ft, (230, 120, 100, 255), maxw=1100) if spec.get("tag") else None
+        elif k == "board":
+            fnm = font(F_SERIF, 34, 600); fsb = font(F_MONO, 24); fc = font(F_SERIF, 40, 600)
+            self.nodes = []
+            for n in spec["nodes"]:
+                im_n = rgba_text_block([n["name"]], fnm, PAPER + (255,), maxw=330)
+                im_s = rgba_text_block([n.get("sub", "")], fsb, (200, 190, 170, 255), maxw=330) if n.get("sub") else None
+                self.nodes.append((n, im_n, im_s))
+            self.center = rgba_text_block(["JEFFREY", "EPSTEIN"], fc, PAPER + (255,), align="center", maxw=300, spacing=1.05)
+            self.title = rgba_text_block([spec.get("title", "")], font(F_MONO, 30), (190, 180, 160, 255), maxw=1500) if spec.get("title") else None
         elif k == "levels":
             fh = font(F_MONO, 56); fs = font(F_MONO, 38)
             self.rows = [(rgba_text_block([a], fh, PAPER + (255,), maxw=700), rgba_text_block([b], fs, (190, 180, 160, 255), maxw=900))
@@ -281,6 +290,8 @@ class Card:
             cv2.line(fr, (x + 10, int(y)), (x + 900, int(y)), tuple(int(c * al * 0.5) for c in PAPER[::-1]), 2); y += 25
             blend(fr, self.role, x, y, min(1, max(0, (age - 0.5) / 0.8))); y += self.role.height + 15
             if self.tag: blend(fr, self.tag, x, y, min(1, max(0, (age - 1.0) / 0.8)))
+        elif k == "board":
+            self.draw_board(fr, age)
         elif k == "levels":
             y = 260
             for r, (a, b) in enumerate(self.rows):
@@ -288,6 +299,58 @@ class Card:
                 blend(fr, a, 260, y, al); blend(fr, b, 860, y + 10, al)
                 cv2.line(fr, (270, int(y + 100)), (1660, int(y + 100)), tuple(int(c * al * 0.35) for c in PAPER[::-1]), 1)
                 y += 180
+
+
+def _dashed(fr, p0, p1, col, th, dash=16):
+    p0, p1 = np.array(p0, float), np.array(p1, float); L = np.linalg.norm(p1 - p0)
+    if L < 1: return
+    d = (p1 - p0) / L
+    for t in np.arange(0, L, dash * 2):
+        a_ = p0 + d * t; b_ = p0 + d * min(L, t + dash)
+        cv2.line(fr, tuple(int(v) for v in a_), tuple(int(v) for v in b_), col, th, cv2.LINE_AA)
+
+
+def _board(self, fr, age):
+    """Connection board: Epstein in the centre, one box per person on an ellipse.
+    node: name, sub, ang (deg, 0 = right, 90 = down), status d/t/s, edge solid/dashed/power/cut."""
+    cx, cy, rx, ry = 960, 465, 650, 290
+    new = set(self.s.get("new", []))
+    COL = {"d": (90, 120, 230), "t": (110, 170, 230), "s": (150, 150, 150)}      # BGR: coral, amber, grey
+    if self.title: blend(fr, self.title, (W - self.title.width) / 2, 40, min(1, age / 0.8))
+    boxes = []
+    for n, im_n, im_s in self.nodes:
+        a_ = np.radians(n["ang"]); x = cx + rx * np.cos(a_); y = cy + ry * np.sin(a_)
+        w = max(im_n.width, im_s.width if im_s else 0) + 36; h = im_n.height + (im_s.height + 6 if im_s else 0) + 26
+        al = min(1, max(0, (age - 0.6) / 0.9)) if n["name"] in new else 1.0
+        boxes.append((n, im_n, im_s, x, y, w, h, al))
+    for n, im_n, im_s, x, y, w, h, al in boxes:           # edges first
+        if al <= 0: continue
+        e = n.get("edge", "solid"); grow = min(1, max(0, (age - 0.3) / 1.0)) if n["name"] in new else 1.0
+        ex, ey = cx + (x - cx) * grow, cy + (y - cy) * grow
+        if e == "power":
+            col = tuple(int(c * al) for c in (60, 60, 220)); cv2.line(fr, (cx, cy), (int(ex), int(ey)), col, 7, cv2.LINE_AA)
+        elif e == "cut":
+            col = tuple(int(c * al) for c in (60, 60, 200)); _dashed(fr, (cx, cy), (ex, ey), col, 4, 10)
+        elif e == "dashed":
+            col = tuple(int(c * al) for c in (170, 170, 170)); _dashed(fr, (cx, cy), (ex, ey), col, 2)
+        else:
+            col = tuple(int(c * al) for c in (170, 170, 170)); cv2.line(fr, (cx, cy), (int(ex), int(ey)), col, 2, cv2.LINE_AA)
+        if n.get("edge_label") and grow >= 1:
+            lab = rgba_text_block([n["edge_label"]], font(F_MONO, 24), (235, 150, 140, 255), maxw=400, shadow=True)
+            blend(fr, lab, (cx + x) / 2 - lab.width / 2, (cy + y) / 2 - lab.height - 6, al)
+    cv2.circle(fr, (cx, cy), 118, (25, 25, 60), -1, cv2.LINE_AA); cv2.circle(fr, (cx, cy), 118, (60, 60, 220), 3, cv2.LINE_AA)
+    blend(fr, self.center, cx - self.center.width / 2, cy - self.center.height / 2)
+    for n, im_n, im_s, x, y, w, h, al in boxes:
+        if al <= 0: continue
+        x0, y0 = int(x - w / 2), int(y - h / 2)
+        sub = fr[max(0, y0):y0 + h, max(0, x0):x0 + w]; sub[:] = (sub * (1 - al) + np.array([18, 18, 20]) * al).astype(np.uint8)
+        col = tuple(int(c * al) for c in COL.get(n.get("status", "s"), COL["s"]))
+        cv2.rectangle(fr, (x0, y0), (x0 + w, y0 + h), col, 3 if n["name"] in new else 2, cv2.LINE_AA)
+        blend(fr, im_n, x0 + 18, y0 + 12, al)
+        if im_s: blend(fr, im_s, x0 + 18, y0 + 18 + im_n.height, al)
+
+
+Card.draw_board = _board
 
 
 def make_overlays():
