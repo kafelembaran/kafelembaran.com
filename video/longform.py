@@ -366,7 +366,15 @@ def build(ep_dir, stills=False, span=None):
         s["lab"] = rgba_text_block([s["label"]], flab, (235, 228, 210, 255), maxw=1300, shadow=True) if s.get("label") else None
         s["ot"] = rgba_text_block([s["overlay_title"]], font(F_SERIF, 96, 600), PAPER + (255,), align="center", maxw=1700) if s.get("overlay_title") else None
         s["cred"] = rgba_text_block([s["credit"]], fcred, (200, 195, 180, 230), maxw=1200, shadow=True) if s.get("credit") else None
-    srcs = {int(k): rgba_text_block(["Sumber: " + v], fsrc, (190, 185, 170, 230), maxw=1500, shadow=True) for k, v in E["sources"].items()}
+    srcs = {int(k): rgba_text_block(["Sumber: " + v], fsrc, (190, 185, 170, 230), maxw=1150, shadow=True) for k, v in E.get("sources", {}).items()}
+    # per-claim sources: a shot's "src" stays on screen until the next shot with a src, or the part ends
+    cur, lastp, cache = None, None, {}
+    for s in shots:
+        if s.get("part") != lastp: cur, lastp = None, s.get("part")
+        if s.get("src"): cur = s["src"]
+        if cur and cur not in cache:
+            cache[cur] = rgba_text_block(["Sumber: " + cur], fsrc, (190, 185, 170, 230), maxw=1150, shadow=True)
+        s["srcim"] = cache.get(cur) if cur else None
     part_of = lambda t: max([r["part"] for r in rows if r["t0"] <= t] or [0])
     grain, vig = make_overlays()
 
@@ -401,7 +409,10 @@ def build(ep_dir, stills=False, span=None):
         fr = cv2.addWeighted(fr, 0.93, grain[int(t * FPS) % len(grain)], 0.07, 0)
         if t < vend:
             p = part_of(t)
-            if p in srcs: blend(fr, srcs[p], 40, H - 56)
+            if s.get("srcim") is not None:
+                im = s["srcim"]; fr[H - 66:H, 0:80 + im.width] = (fr[H - 66:H, 0:80 + im.width] * 0.6).astype(np.uint8)
+                blend(fr, im, 40, H - 56)
+            elif p in srcs: blend(fr, srcs[p], 40, H - 56)
         for a0, a1, im in subs:
             if a0 <= t < a1:
                 x, y = int((W - im.width) / 2), int(H - 200 - (im.height - 60))
