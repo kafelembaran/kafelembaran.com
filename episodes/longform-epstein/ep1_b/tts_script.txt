@@ -1,4 +1,4 @@
-FAIL ARKIB: EPSTEIN, EPISOD 1 - section B (Enzo natural voice, one call)
+FAIL ARKIB: EPSTEIN, EPISOD 1 - section B (Enzo natural voice, one call, take 2)
 VOICE: enzo
 STRICT: yes
 STYLE: Read in Malaysian Malay in your natural voice, calm, clear and serious, like a documentary narrator telling a true story. Steady pace of about 130 words per minute. Keep the same pace from start to end. Leave a clear pause at each full stop, a longer pause at each "...", and a long pause of about two seconds at each blank line between sections. English names and words in English: Midtown Manhattan, Dalton, Alan "Ace" Greenberg (Ace as "eis"), Bear Stearns as "bair sterns", Wall Street, Berkeley, Seagram, St. Joe Minerals, Bloomberg, Jimmy Cayne; read "P.S.D." as letters "pi, es, di" and "Poor, smart, and desperate to be rich" in English, slowly.
