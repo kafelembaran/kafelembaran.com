@@ -1,0 +1,487 @@
+{
+ "slug": "fail-arkib-epstein-ep1-intro",
+ "title": "Fail Arkib: Epstein, Episod 1 (intro)",
+ "shots": [
+  {
+   "part": 0,
+   "at": "Awal tahun",
+   "card": "type",
+   "lines": [
+    "AWAL 2017"
+   ],
+   "src": "Religion News Service (3 Feb 2026); Middle East Eye; fail DOJ, Feb-Mac 2017"
+  },
+  {
+   "part": 0,
+   "at": "Tiga bingkai",
+   "photo": "photos/keep_frame.jpg",
+   "label": "Bingkai gambar (gambar hiasan)",
+   "credit": "Foto: Jeldris, CC BY-SA 3.0, Wikimedia Commons",
+   "fit": "contain"
+  },
+  {
+   "part": 0,
+   "at": "Tiga bingkai",
+   "photo": "photos/keep_cargo.jpg",
+   "label": "Pesawat kargo British Airways (gambar hiasan)",
+   "credit": "Foto: Piotr Pasula, CC BY-SA 3.0, Wikimedia Commons",
+   "word": "kargo"
+  },
+  {
+   "part": 0,
+   "at": "Tiga bingkai",
+   "photo": "photos/keep_jeddah.jpg",
+   "label": "Jeddah, Arab Saudi",
+   "credit": "Foto: Nick-D, CC BY-SA 4.0, Wikimedia Commons",
+   "word": "Arab"
+  },
+  {
+   "part": 0,
+   "at": "Dalam dokumen",
+   "card": "type",
+   "lines": [
+    "Dokumen penghantaran:",
+    "",
+    "\"picture frames\""
+   ],
+   "src": "Religion News Service (3 Feb 2026); Middle East Eye; fail DOJ, Feb-Mac 2017"
+  },
+  {
+   "part": 0,
+   "at": "Tapi di dalamnya",
+   "card": "title",
+   "text": "Tapi di dalamnya, bukan gambar.",
+   "sub": "",
+   "size": 80
+  },
+  {
+   "part": 0,
+   "at": "Di dalamnya, kepingan",
+   "photo": "photos/keep_kaabah.jpg",
+   "label": "Kaabah, Masjidil Haram, Makkah",
+   "credit": "Foto: omar_chatriwala, CC BY 2.0, Wikimedia Commons",
+   "src": "The New York Times (Apr 2026), berdasarkan fail DOJ"
+  },
+  {
+   "part": 0,
+   "at": "Satu lagi",
+   "photo": "photos/keep_kiswah.jpg",
+   "label": "Kiswah, pintu Kaabah",
+   "credit": "Foto: Abdullah Shakoor, CC0, Wikimedia Commons"
+  },
+  {
+   "part": 0,
+   "at": "Satu lagi",
+   "photo": "photos/keep_kiswah2.jpg",
+   "label": "Sulaman emas pada kiswah",
+   "credit": "Foto: Abdullah Shakoor, CC0, Wikimedia Commons",
+   "word": "hitam"
+  },
+  {
+   "part": 0,
+   "at": "Dalam e-melnya",
+   "card": "quote",
+   "text": "\"...disentuh oleh sekurang-kurangnya 10 juta orang Islam.\"",
+   "who": "E-mel pengirim kepada pejabat Epstein, 2017",
+   "src": "E-mel pengirim, 22 Mac 2017 (fail DOJ), dipetik Religion News Service"
+  },
+  {
+   "part": 0,
+   "at": "Dalam e-melnya",
+   "photo": "photos/keep_jemaah.jpg",
+   "label": "Jemaah di Masjidil Haram",
+   "credit": "Foto: Al Jazeera English, CC BY-SA 2.0, Wikimedia Commons",
+   "word": "Islam"
+  },
+  {
+   "part": 0,
+   "at": "Nilai dalam invois",
+   "card": "type",
+   "lines": [
+    "Nilai dalam invois:",
+    "",
+    "US$10,980"
+   ],
+   "src": "Religion News Service (3 Feb 2026); Middle East Eye; fail DOJ, Feb-Mac 2017"
+  },
+  {
+   "part": 1,
+   "at": "Penghantaran itu",
+   "card": "person",
+   "name": "Ahli perniagaan",
+   "role": [
+    "Wanita, Emiriah Arab Bersatu",
+    "Menguruskan penghantaran, 2017"
+   ],
+   "tag": "Tidak didakwa. Tidak dinamakan dalam siri ini.",
+   "gender": "f",
+   "highlight": "Perantara penghantaran kiswah",
+   "menace": false,
+   "src": "Middle East Eye (Feb 2026), e-mel dalam fail DOJ"
+  },
+  {
+   "part": 1,
+   "at": "Penghantaran itu",
+   "photo": "photos/keep_dubai.jpg",
+   "label": "Dubai, Emiriah Arab Bersatu (gambar hiasan)",
+   "credit": "Foto: Joi Ito, CC BY 2.0, Wikimedia Commons",
+   "word": "Emiriah"
+  },
+  {
+   "part": 1,
+   "at": "Penghantaran itu",
+   "card": "person",
+   "name": "Seorang kenalan",
+   "role": [
+    "Arab Saudi"
+   ],
+   "tag": "",
+   "gender": "m",
+   "highlight": "Rakan dalam penghantaran",
+   "menace": false,
+   "word": "kenalan"
+  },
+  {
+   "part": 1,
+   "at": "Destinasinya",
+   "photo": "photos/keep_island.jpg",
+   "label": "Little Saint James, Kepulauan Virgin AS",
+   "credit": "Foto: Kerajaan Kepulauan Virgin AS (2020), domain awam, Wikimedia Commons",
+   "src": "The New York Times (Apr 2026), berdasarkan fail DOJ"
+  },
+  {
+   "part": 1,
+   "at": "Di atas pulau",
+   "photo": "photos/keep_mosque.jpg",
+   "label": "Bangunan di Little Saint James (gambar arkib FBI, 2019)",
+   "credit": "Foto: FBI, domain awam, Wikimedia Commons"
+  },
+  {
+   "part": 1,
+   "at": "Pemilik pulau itu memanggilnya",
+   "card": "type",
+   "lines": [
+    "Epstein memanggilnya:",
+    "",
+    "\"masjid\""
+   ]
+  },
+  {
+   "part": 1,
+   "at": "Pembantunya menulis",
+   "card": "quote",
+   "text": "\"We are receiving 3 pieces from the Kaaba.\"",
+   "who": "Pembantu Epstein kepada ejen kastam, 2017",
+   "src": "The New York Times (Apr 2026), berdasarkan fail DOJ"
+  },
+  {
+   "part": 1,
+   "at": "Pemilik pulau itu, ketika",
+   "card": "type",
+   "lines": [
+    "Pemilik pulau:",
+    "",
+    "pesalah seks yang disabitkan",
+    "di mahkamah (2008)"
+   ],
+   "src": "Mahkamah negeri Florida, Jun 2008"
+  },
+  {
+   "part": 1,
+   "at": "Pemilik pulau itu, ketika",
+   "photo": "photos/keep_gavel.jpg",
+   "label": "Mahkamah (gambar hiasan)",
+   "credit": "Foto: Joe Gratz, CC0, Wikimedia Commons",
+   "word": "mahkamah"
+  },
+  {
+   "part": 1,
+   "at": "Namanya Jeffrey",
+   "card": "person",
+   "name": "Jeffrey Epstein",
+   "role": [
+    "Ahli kewangan, New York",
+    "1953 - 2019"
+   ],
+   "tag": "Disabitkan, 2008 (Florida)",
+   "gender": "m",
+   "highlight": "Guru tanpa ijazah. Pengurus wang bilionair.",
+   "menace": false,
+   "src": "Mahkamah negeri Florida, Jun 2008",
+   "eye": "red"
+  },
+  {
+   "part": 2,
+   "at": "Kita tahu",
+   "card": "type",
+   "lines": [
+    "30 JANUARI 2026"
+   ],
+   "src": "Jabatan Kehakiman AS, 30 Jan 2026 (Epstein Files Transparency Act)"
+  },
+  {
+   "part": 2,
+   "at": "Kita tahu",
+   "photo": "photos/keep_doj.jpg",
+   "label": "Jabatan Kehakiman Amerika, Washington DC",
+   "credit": "Foto: Gunnar Klack, CC BY-SA 4.0, Wikimedia Commons",
+   "word": "Jabatan"
+  },
+  {
+   "part": 2,
+   "at": "Kita tahu",
+   "photo": "photos/keep_boxes.jpg",
+   "label": "Kotak dokumen arkib (gambar hiasan)",
+   "credit": "Foto: The National Archives UK, CC BY 3.0, Wikimedia Commons",
+   "word": "berjuta"
+  },
+  {
+   "part": 2,
+   "at": "Fail itu penuh",
+   "photo": "photos/keep_shelves.jpg",
+   "label": "Fail arkib (gambar hiasan)",
+   "credit": "Foto: Smallison, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "part": 2,
+   "at": "Ahli politik",
+   "photo": "photos/keep_capitol.jpg",
+   "label": "Capitol, Washington DC (gambar hiasan)",
+   "credit": "Foto: Diego Delso, CC BY-SA 3.0, Wikimedia Commons"
+  },
+  {
+   "part": 2,
+   "at": "Bilionair",
+   "photo": "photos/keep_jet.jpg",
+   "label": "Jet peribadi (gambar hiasan)",
+   "credit": "Foto: Highway-99, CC BY-SA 4.0, Wikimedia Commons"
+  },
+  {
+   "part": 2,
+   "at": "Saintis",
+   "photo": "photos/keep_lab.jpg",
+   "label": "Makmal (gambar hiasan)",
+   "credit": "Foto: Tweenk, CC BY 3.0, Wikimedia Commons"
+  },
+  {
+   "part": 2,
+   "at": "Kerabat",
+   "photo": "photos/keep_crown.jpg",
+   "label": "Mahkota (gambar hiasan)",
+   "credit": "Foto: Dennis G. Jarvis, CC BY-SA 2.0, Wikimedia Commons"
+  },
+  {
+   "part": 2,
+   "at": "Tapi berada",
+   "card": "title",
+   "text": "Berada dalam fail",
+   "sub": "tidak bermakna bersalah.",
+   "size": 90
+  },
+  {
+   "part": 2,
+   "at": "Dalam siri ini",
+   "card": "levels",
+   "rows": [
+    [
+     "DISABITKAN",
+     "oleh mahkamah"
+    ],
+    [
+     "DITUDUH",
+     "dakwaan, belum dibuktikan"
+    ],
+    [
+     "DISEBUT",
+     "nama dalam fail, itu sahaja"
+    ]
+   ]
+  },
+  {
+   "part": 3,
+   "at": "Jadi",
+   "card": "title",
+   "text": "Siapakah sebenarnya Jeffrey Epstein?",
+   "sub": "",
+   "size": 96
+  },
+  {
+   "part": 3,
+   "at": "Seorang pemangsa",
+   "card": "type",
+   "lines": [
+    "PEMANGSA?"
+   ]
+  },
+  {
+   "part": 3,
+   "at": "Seorang pengintip",
+   "card": "type",
+   "lines": [
+    "PEMANGSA?",
+    "PENGINTIP?"
+   ]
+  },
+  {
+   "part": 3,
+   "at": "Atau aset",
+   "card": "type",
+   "lines": [
+    "PEMANGSA?",
+    "PENGINTIP?",
+    "ASET NEGARA?"
+   ]
+  },
+  {
+   "part": 3,
+   "at": "Dalam fail itu",
+   "card": "quote",
+   "text": "\"CHS became convinced Epstein was a co-opted Mossad Agent.\"",
+   "who": "Pemberi maklumat FBI, memo Okt 2020",
+   "src": "Memo FBI Los Angeles, Okt 2020 (fail DOJ); Al Jazeera; Times of Israel"
+  },
+  {
+   "part": 3,
+   "at": "Tetapi itu dakwaan",
+   "card": "type",
+   "lines": [
+    "DAKWAAN SATU SUMBER.",
+    "",
+    "Tidak pernah disahkan."
+   ],
+   "src": "Memo FBI Los Angeles, Okt 2020 (fail DOJ); Al Jazeera; Times of Israel"
+  },
+  {
+   "part": 3,
+   "at": "Bekas ketua",
+   "card": "quote",
+   "text": "\"Bukan ejen. Bukan operatif. Bukan apa-apa.\"",
+   "who": "Yossi Cohen, bekas ketua Mossad, Feb 2026",
+   "src": "Yossi Cohen kepada The Free Press, dipetik Fox News (15 Feb 2026)"
+  },
+  {
+   "part": 3,
+   "at": "Perdana Menteri Poland",
+   "photo": "photos/keep_warsaw.jpg",
+   "label": "Pejabat Perdana Menteri, Warsaw, Poland",
+   "credit": "Foto: Wistula, CC BY 3.0, Wikimedia Commons",
+   "src": "Reuters (3 Feb 2026); Pejabat Perdana Menteri Poland",
+   "fit": "contain"
+  },
+  {
+   "part": 3,
+   "at": "Perdana Menteri Poland",
+   "card": "type",
+   "lines": [
+    "3 Feb 2026:",
+    "Poland tubuh pasukan khas.",
+    "",
+    "Kaitan dengan perisikan Rusia?"
+   ],
+   "src": "Reuters (3 Feb 2026); Pejabat Perdana Menteri Poland",
+   "word": "pasukan"
+  },
+  {
+   "part": 3,
+   "at": "Kremlin menolaknya",
+   "photo": "photos/keep_kremlin.jpg",
+   "label": "Kremlin, Moscow",
+   "credit": "Foto: Alexxx1979, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "Reuters, 5 Feb 2026"
+  },
+  {
+   "part": 3,
+   "at": "Dan pendakwa raya",
+   "card": "type",
+   "lines": [
+    "Pejabat Peguam AS, Florida, 2007:",
+    "perjanjian tanpa pendakwaan."
+   ],
+   "src": "Laporan OPR Jabatan Kehakiman AS (Nov 2020), nota kaki hlm. 169"
+  },
+  {
+   "part": 3,
+   "at": "Dan pendakwa raya",
+   "card": "quote",
+   "text": "Aset perisikan? \"The answer is no.\"",
+   "who": "Pendakwa raya kes Epstein, kepada penyiasat DOJ",
+   "src": "Laporan OPR Jabatan Kehakiman AS (Nov 2020), nota kaki hlm. 169",
+   "word": "ditanya"
+  },
+  {
+   "part": 3,
+   "at": "Yang disahkan",
+   "card": "title",
+   "text": "Disahkan mahkamah:",
+   "sub": "pesalah seks (Florida, 2008)",
+   "size": 100,
+   "src": "Mahkamah negeri Florida, Jun 2008"
+  },
+  {
+   "part": 3,
+   "at": "Selebihnya",
+   "photo": "photos/keep_shelves.jpg",
+   "label": "Fail arkib (gambar hiasan)",
+   "credit": "Foto: Smallison, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "Jabatan Kehakiman AS, 30 Jan 2026 (Epstein Files Transparency Act)"
+  },
+  {
+   "part": 4,
+   "at": "Tetapi soalan sebenar",
+   "card": "title",
+   "text": "Bukan untuk siapa dia bekerja.",
+   "sub": "",
+   "size": 80
+  },
+  {
+   "part": 4,
+   "at": "Soalannya",
+   "card": "type",
+   "lines": [
+    "Bagaimana dia dilindungi",
+    "begitu lama?",
+    "",
+    "Bagaimana, akhirnya,",
+    "dia dibongkar?"
+   ]
+  },
+  {
+   "part": 4,
+   "at": "Untuk menjawabnya",
+   "card": "title",
+   "text": "Kembali ke permulaan.",
+   "sub": "",
+   "size": 80
+  },
+  {
+   "part": 4,
+   "at": "Kepada seorang budak",
+   "photo": "photos/keep_coney.jpg",
+   "label": "Coney Island, Brooklyn (poskad, c. 1940)",
+   "credit": "Poskad c. 1940, koleksi Steve Shook, CC BY 2.0, Wikimedia Commons"
+  },
+  {
+   "part": 5,
+   "at": "FAIL ARKIB",
+   "card": "title",
+   "text": "FAIL ARKIB",
+   "sub": "Epstein",
+   "size": 150
+  },
+  {
+   "part": 6,
+   "at": "EPISOD SATU",
+   "card": "title",
+   "text": "EPISOD SATU",
+   "sub": "Siapakah Jeffrey Epstein?",
+   "size": 130
+  }
+ ],
+ "end": {
+  "card": "title",
+  "text": "Bersambung",
+  "sub": "Episod 1",
+  "size": 110
+ },
+ "sources": {}
+}
