@@ -335,9 +335,6 @@ def _board(self, fr, age):
             col = tuple(int(c * al) for c in (170, 170, 170)); _dashed(fr, (cx, cy), (ex, ey), col, 2)
         else:
             col = tuple(int(c * al) for c in (170, 170, 170)); cv2.line(fr, (cx, cy), (int(ex), int(ey)), col, 2, cv2.LINE_AA)
-        if n.get("edge_label") and grow >= 1:
-            lab = rgba_text_block([n["edge_label"]], font(F_MONO, 24), (235, 150, 140, 255), maxw=400, shadow=True)
-            blend(fr, lab, (cx + x) / 2 - lab.width / 2, (cy + y) / 2 - lab.height - 6, al)
     cv2.circle(fr, (cx, cy), 118, (25, 25, 60), -1, cv2.LINE_AA); cv2.circle(fr, (cx, cy), 118, (60, 60, 220), 3, cv2.LINE_AA)
     blend(fr, self.center, cx - self.center.width / 2, cy - self.center.height / 2)
     for n, im_n, im_s, x, y, w, h, al in boxes:
@@ -348,6 +345,14 @@ def _board(self, fr, age):
         cv2.rectangle(fr, (x0, y0), (x0 + w, y0 + h), col, 3 if n["name"] in new else 2, cv2.LINE_AA)
         blend(fr, im_n, x0 + 18, y0 + 12, al)
         if im_s: blend(fr, im_s, x0 + 18, y0 + 18 + im_n.height, al)
+    for n, im_n, im_s, x, y, w, h, al in boxes:           # edge labels, clear of the centre circle
+        grow = min(1, max(0, (age - 0.3) / 1.0)) if n["name"] in new else 1.0
+        if al <= 0 or not n.get("edge_label") or grow < 1: continue
+        lab = rgba_text_block([n["edge_label"]], font(F_MONO, 24), (235, 150, 140, 255), maxw=400, shadow=True)
+        lx, ly = cx + (x - cx) * 0.5, cy + (y - cy) * 0.5
+        bx = int(lx - lab.width - 4 if x >= cx else lx + 4); by = int(ly + 10)
+        sub = fr[by - 4:by + lab.height + 4, bx - 8:bx + lab.width + 8]; sub[:] = (sub * (1 - 0.9 * al) + np.array([14, 14, 16]) * 0.9 * al).astype(np.uint8)
+        blend(fr, lab, bx, by, al)
 
 
 Card.draw_board = _board
