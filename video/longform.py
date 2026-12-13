@@ -52,7 +52,7 @@ def _syll(w):
     return max(1, len(re.findall(r"[aeiou]+", w)))
 
 
-def pause_words(ep_dir):
+def pause_words_v1(ep_dir):
     """Offline timing (no speech model): sentence breaks from the pauses in each voice part,
     words spread inside each sentence by syllable count. Returns [(word, start, end)]."""
     P = json.load(open(os.path.join(ep_dir, "parts.json")))
@@ -98,6 +98,91 @@ def pause_words(ep_dir):
             for x, q in zip(ws, syl):
                 st = t + (b0 + (b1 - b0) * acc / tot) * 0.02; acc += q
                 out.append((x, round(st, 3), round(t + (b0 + (b1 - b0) * acc / tot) * 0.02, 3)))
+        t += p["dur"] + P["jeda_s"]
+    return out
+
+
+def pause_words(ep_dir):
+    """Offline timing (no speech model). For each voice part: find the real pauses, then match
+    them all at once (dynamic programming) to word boundaries, preferring sentence ends, then
+    commas / ellipses / colons, and keeping the speaking rate even between pauses. Words inside
+    each stretch of speech are spread by syllable count. Returns [(word, start, end)]."""
+    P = json.load(open(os.path.join(ep_dir, "parts.json")))
+    w = wave.open(os.path.join(ep_dir, "voice.wav")); sr = w.getframerate()
+    a = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
+    if w.getnchannels() > 1: a = a.reshape(-1, w.getnchannels()).mean(1)
+    H = 0.01; hop = int(sr * H)
+    rms = np.sqrt(np.convolve(a ** 2, np.ones(hop * 2) / (hop * 2), mode="same"))[::hop]
+    out, t = [], 0.0
+    for p in P["parts"]:
+        f0, f1 = int(t / H), int((t + p["dur"]) / H)
+        r = rms[f0:f1]; thr = 0.07 * np.percentile(r, 95)
+        loud = np.where(r > thr)[0]
+        s0, s1 = (loud[0], loud[-1]) if len(loud) else (0, len(r) - 1)
+        quiet = r < thr; gaps, k = [], s0
+        while k < s1:
+            if quiet[k]:
+                j = k
+                while j < s1 and quiet[j]: j += 1
+                if (j - k) * H >= 0.15: gaps.append((k * H, j * H))
+                k = j
+            else: k += 1
+        ws = [x for s in sentences(p["text"]) for x in s.split()]
+        syl = [_syll(x) for x in ws]; W = len(ws); cum = np.concatenate([[0], np.cumsum(syl)])
+        def bpen(i):            # cost of a pause after word i
+            x = ws[i]
+            if re.search(r'[.?!]["\']?$', x) and not x.endswith('...'): return 0.0
+            if x.endswith('...') or re.search(r'[,:;]["\']?$', x): return 0.15
+            return 2.5
+        def miss(i):            # cost of NO pause after word i
+            x = ws[i]
+            if re.search(r'[.?!]["\']?$', x): return 0.6
+            if re.search(r'[,:;]["\']?$', x): return 0.1
+            return 0.0
+        speech = (s1 - s0) * H - sum(g1 - g0 for g0, g1 in gaps)
+        rate = cum[-1] / max(speech, 1e-3)                     # syllables per second
+        def seg(i0, i1, d):                                    # words i0..i1-1 spoken in d seconds
+            q = cum[i1] - cum[i0]; de = q / rate
+            return ((d - de) / (0.22 * de + 0.25)) ** 2 + sum(miss(i) for i in range(i0, i1 - 1))
+        G = len(gaps); INF = 1e18
+        # nodes: (gap g assigned after word b); start node = (-1, 0)
+        best = {(-1, 0): (0.0, None)}
+        prevs = [(-1, 0)]
+        for g in range(G):
+            g0, g1 = gaps[g]; opt = (g1 - g0) < 0.25           # short gaps may be inside a word
+            for b in range(1, W):
+                cands = []
+                for (pg, pb) in prevs:
+                    if pb >= b or b - pb > 45: continue
+                    skipped = range(pg + 1, g)
+                    if any((gaps[s][1] - gaps[s][0]) >= 0.25 for s in skipped): continue
+                    st = s0 * H if pg < 0 else gaps[pg][1]
+                    d = g0 - st - sum(gaps[s][1] - gaps[s][0] for s in skipped)
+                    c = best[(pg, pb)][0] + seg(pb, b, d) + bpen(b - 1) + 0.4 * len(skipped)
+                    cands.append((c, (pg, pb)))
+                if cands: best[(g, b)] = min(cands)
+            newn = [n for n in best if n[0] == g]
+            prevs = [n for n in prevs if n[0] >= g - 3] + newn   # allow skipping up to 3 short gaps
+        ends = []
+        for (pg, pb), (c, _) in best.items():
+            skipped = range(pg + 1, G)
+            if any((gaps[s][1] - gaps[s][0]) >= 0.25 for s in skipped) or W - pb > 45 and pg >= 0: continue
+            st = s0 * H if pg < 0 else gaps[pg][1]
+            d = s1 * H - st - sum(gaps[s][1] - gaps[s][0] for s in skipped)
+            ends.append((c + seg(pb, W, d) + 0.4 * len(skipped), (pg, pb)))
+        node = min(ends)[1] if ends else (-1, 0)
+        chain = []
+        while node is not None and node != (-1, 0):
+            chain.append(node); node = best[node][1]
+        chain.reverse()
+        # stretches of speech: (first word, last word+1, start s, end s)
+        bounds = [(0, s0 * H)] + [(b, gaps[g][1]) for g, b in chain]
+        ends_t = [gaps[g][0] for g, b in chain] + [s1 * H]
+        for (b0, st), (b1, _), en in zip(bounds, bounds[1:] + [(W, None)], ends_t):
+            tot = cum[b1] - cum[b0]; acc = 0
+            for i in range(b0, b1):
+                x0 = st + (en - st) * acc / tot; acc += syl[i]
+                out.append((ws[i], round(t + x0, 3), round(t + st + (en - st) * acc / tot, 3)))
         t += p["dur"] + P["jeda_s"]
     return out
 
