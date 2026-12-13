@@ -65,5 +65,9 @@ for s in E["shots"]:
     if s.get("card") != "person": continue
     s.update(PEOPLE.get(s["name"], {}))
     if s["name"] == "Jeffrey Epstein": s["eye"] = "red"   # his trademark in every Fail Arkib video
+for s in E["shots"]:
+    if s.get("card") == "title" and s.get("text") == "BAB SATU": s["sub"] = "Asal usul"
+E["title"] = "Fail Arkib: Asal Usul Jeffrey Epstein (Bab 1)"
+E["youtube_title"] = "Fail Arkib: Asal Usul Jeffrey Epstein | Dari Guru Fizik ke Wall Street (Bab 1)"
 json.dump(E, open(EP + "episode.json", "w"), ensure_ascii=False, indent=1)
 print(len(E["shots"]), "shots")

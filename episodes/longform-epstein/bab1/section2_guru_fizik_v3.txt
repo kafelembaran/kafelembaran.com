@@ -1,5 +1,5 @@
 # Bab 1, section 2 "Guru fizik" (replaces parts 5-6 of tts_script.txt once approved). Draft v3: each person tied to someone known.
-BAB SATU. Guru fizik.
+BAB SATU. Asal usul.
 
 Brooklyn, New York. Tahun lima puluhan.
 Di hujung barat Coney Island, ada sebuah kawasan berpagar bernama Sea Gate.
