@@ -1,0 +1,20 @@
+FAIL ARKIB: EPSTEIN, EPISOD 1 - section C (Enzo natural voice, one call)
+VOICE: enzo
+STRICT: yes
+STYLE: Read in Malaysian Malay in your natural voice, calm, clear and serious, like a documentary narrator telling a true story. Steady pace of about 130 words per minute. Keep the same pace from start to end. Leave a clear pause at each full stop, a longer pause at each "...", and a long pause of about two seconds at each blank line between sections. English names and words in English: Intercontinental Assets Group, New York Times, Cayman, Douglas Leese, Steven Hoffenberg, Towers Financial, Ponzi, Washington Post.
+
+--- paste below ---
+
+Ogos sembilan belas lapan puluh satu. Epstein menubuhkan syarikatnya sendiri. Intercontinental Assets Group.
+Dia menggelar dirinya... pemburu harta. Mengesan wang orang kaya yang dicuri.
+Menurut New York Times, satu kes menjadikannya jutawan. Dia mengesan wang sebuah keluarga kaya Sepanyol yang dicuri... di Kepulauan Cayman.
+Dalam tempoh ini, dia rapat dengan seorang kontraktor pertahanan Britain, Douglas Leese, yang menjadi mentornya. Leese kemudian memecatnya... kerana didakwa menggunakan kad syarikat untuk tiket penerbangan dan hotel mewah.
+Seorang pelabur, pemilik syarikat mesin pinball, menyerahkan empat ratus lima puluh ribu dolar kepadanya untuk pelaburan minyak. Pelaburan itu tidak pernah membuahkan hasil. Pelabur itu menyaman. Epstein menang... atas isu teknikal.
+
+Sembilan belas lapan puluh tujuh. Melalui Leese, Epstein dikenalkan kepada Steven Hoffenberg, ketua Towers Financial.
+Hoffenberg mengupahnya sebagai perunding. Dua puluh lima ribu dolar sebulan.
+Enam tahun kemudian, Towers Financial runtuh. Ia ternyata salah satu skim Ponzi terbesar dalam sejarah Amerika. Lebih empat ratus lima puluh juta dolar wang pelabur lenyap.
+Hoffenberg mengaku bersalah, dan dihukum penjara dua puluh tahun.
+Epstein? Menurut Washington Post, namanya digugurkan daripada kes kerajaan pada awal sembilan belas sembilan puluh empat. Dia tidak pernah didakwa.
+Bertahun-tahun kemudian, dalam afidavit bersumpah, Hoffenberg mendakwa Epstein membantu menyediakan dokumen pelaburan... yang penuh dengan angka palsu.
+Peguam Epstein menafikannya. Saman itu ditarik balik. Dakwaan itu tidak pernah diuji di mahkamah.

@@ -1,0 +1,30 @@
+FAIL ARKIB: EPSTEIN, EPISOD 1 - section B (Enzo natural voice, one call)
+VOICE: enzo
+STRICT: yes
+STYLE: Read in Malaysian Malay in your natural voice, calm, clear and serious, like a documentary narrator telling a true story. Steady pace of about 130 words per minute. Keep the same pace from start to end. Leave a clear pause at each full stop, a longer pause at each "...", and a long pause of about two seconds at each blank line between sections. English names and words in English: Midtown Manhattan, Dalton, Alan "Ace" Greenberg (Ace as "eis"), Bear Stearns as "bair sterns", Wall Street, Berkeley, Seagram, St. Joe Minerals, Bloomberg, Jimmy Cayne; read "P.S.D." as letters "pi, es, di" and "Poor, smart, and desperate to be rich" in English, slowly.
+
+--- paste below ---
+
+Awal tahun sembilan belas tujuh puluh enam. Epstein dijemput ke sebuah majlis di galeri seni, di Midtown Manhattan.
+Di situ, dia bertemu seorang lagi bapa pelajar Dalton... yang pernah mendengar tentang kehebatannya dalam matematik.
+Bapa itu menelefon seorang kenalan. Alan "Ace" Greenberg, tokoh besar bank pelaburan Bear Stearns. Katanya, budak ini... membuang masa di Dalton.
+Greenberg terkenal menyukai pekerja jenis P.S.D. Poor, smart, and desperate to be rich. Miskin, bijak... dan terdesak untuk kaya.
+Pada tahun yang sama, Dalton memberhentikan Epstein. Kata guru besar yang menggantikan Barr, cara mengajarnya... tidak mencapai tahap.
+Dia pun ke Wall Street.
+
+Dalam borang pekerjaan Bear Stearns, Epstein mengisi beberapa perkara.
+Dia menulis dia ada ijazah sarjana dari Universiti New York. Tidak benar.
+Dia menulis dia pernah menjadi pensyarah di Universiti California, Berkeley. Tidak benar.
+Dia menulis dia tidak pernah terlibat dalam mana-mana saman. Ketika itu, Universiti New York sedang menyamannya.
+Bear Stearns mendapat tahu. Tetapi... mereka memaafkannya.
+Ingat detik ini. Ia bukan kali terakhir.
+
+Di Bear Stearns, dia bermula sebagai pembantu kepada seorang pedagang lantai, di Bursa Saham Amerika.
+Kemudian, dia dipindahkan ke bahagian yang menasihati pelanggan kaya... tentang cukai.
+Pada sembilan belas lapan puluh, dia menjadi rakan kongsi terhad. Empat tahun selepas tiba. Tanpa ijazah.
+Kemudian... dia pergi.
+Sebelas Mac, sembilan belas lapan puluh satu. Syarikat Seagram membuat tawaran untuk membeli sebuah syarikat perlombongan, St. Joe Minerals. Suruhanjaya Sekuriti Amerika mula menyiasat dagangan orang dalam.
+Keesokan harinya, Epstein meletak jawatan.
+Menurut Bloomberg, majikannya mendapat tahu dia telah meminjamkan lima belas ribu dolar kepada seorang kawan... untuk membeli saham. Satu kemungkinan pelanggaran undang-undang sekuriti.
+Jimmy Cayne, yang kemudian menjadi ketua Bear Stearns, berkata Epstein pergi atas kehendak sendiri.
+Tapi, seperti ditulis Bloomberg... dia pergi dengan awan hitam di atas kepalanya.

@@ -1,0 +1,25 @@
+FAIL ARKIB: EPSTEIN, EPISOD 1 - section A (Enzo natural voice, one call)
+VOICE: enzo
+STRICT: yes
+STYLE: Read in Malaysian Malay in your natural voice, calm, clear and serious, like a documentary narrator telling a true story. Steady pace of about 130 words per minute. Keep the same pace from start to end. Leave a clear pause at each full stop, a longer pause at each "...", and a long pause of about two seconds at each blank line between sections. English names and words in English: Jeffrey Epstein, Sea Gate, Coney Island, Lafayette, Cooper Union, Mark, Dalton, Manhattan, Donald Barr, William Barr.
+
+--- paste below ---
+
+Brooklyn, New York. Tahun lima puluhan.
+Di hujung barat Coney Island, ada sebuah kawasan berpagar bernama Sea Gate.
+Di situlah Jeffrey Epstein membesar. Anak sulung daripada dua beradik.
+Bapanya bekerja dengan Jabatan Taman Bandar New York, sebagai penjaga taman. Ibunya, pembantu sekolah.
+Keluarga biasa. Tapi anak sulungnya... luar biasa dengan nombor.
+Dia melompat dua kelas, dan tamat Sekolah Tinggi Lafayette pada sembilan belas enam puluh sembilan... ketika berusia enam belas tahun.
+
+Kemudian, dua tahun di Cooper Union. Kolej yang, empat puluh tahun kemudian, dipengerusikan oleh adiknya sendiri, Mark.
+Selepas itu, Universiti New York. Di sinilah rekodnya mula bercanggah.
+Surat rasmi universiti itu menyatakan dia pelajar tanpa ijazah, di Jabatan Muzik. Transkripnya pula menyatakan... matematik.
+Yang pasti, dia tidak tamat. Dan pada sembilan belas tujuh puluh lima, universiti itu menyamannya... kerana cek yuran yang tidak dapat ditunaikan.
+
+New York, tahun sembilan belas tujuh puluh empat.
+Di sekolah swasta Dalton, di Manhattan, anak-anak keluarga paling kaya di Amerika belajar fizik dan matematik... daripada seorang guru berusia dua puluh satu tahun.
+Tanpa ijazah.
+Siapa yang mengupahnya? Banyak laporan menyebut guru besar sekolah itu, Donald Barr. Bapa kepada William Barr... yang kemudian menjadi Peguam Negara Amerika, dua kali. Kali kedua, pada dua ribu sembilan belas. Tahun Epstein ditangkap.
+Tapi seorang bekas guru Dalton, yang menulis sejarah sekolah itu, berkata ia tidak jelas. Menurut rekod sekolah, Epstein mula bertugas pada satu Julai sembilan belas tujuh puluh empat... sehari selepas kontrak Barr tamat.
+Ini pengajaran pertama kita. Dalam kisah Epstein, cerita yang paling kerap diulang... tidak semestinya yang paling tepat.

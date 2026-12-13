@@ -73,6 +73,7 @@ def parse(path):
         if ln.startswith("STYLE:"): style = ln[6:].strip()
         elif ln.startswith("VOICE:"): globals()["SCRIPT_VOICE"] = ln[6:].strip()
         elif ln.startswith("LONGFORM:"): globals()["SCRIPT_LONGFORM"] = ln[9:].strip().lower() in ("yes", "true", "1")
+        elif ln.startswith("STRICT:"): globals()["SCRIPT_STRICT"] = ln[7:].strip().lower() in ("yes", "true", "1")
         elif "--- paste below ---" in ln: on = True
         elif on: body.append(ln)
     return style, "\n".join(body).strip()
@@ -182,8 +183,9 @@ def main():
             print(ep, res["status"], "longform", res.get("parts"), res.get("final_s")); continue
         os.makedirs("docs", exist_ok=True)
         json.dump(notes.get("malay_voices", []), open("docs/tts_voices_malay.json", "w"), ensure_ascii=False, indent=1)
-        for voice in [v for v in (first, enzo, FALLBACK_VOICE) if v]:
-            for model in MODELS:
+        strict = globals().pop("SCRIPT_STRICT", False)   # STRICT: yes -> requested voice on the top model only, never a fallback
+        for voice in ([first] if strict else [v for v in (first, enzo, FALLBACK_VOICE) if v]):
+            for model in (MODELS[:1] if strict else MODELS):
                 wav, err = synth(text, style, voice, model)
                 res["attempts"].append({"model": model, "voice": voice, "ok": wav is not None, "error": err})
                 if wav:
