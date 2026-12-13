@@ -157,13 +157,18 @@
   {
    "model": "gemini-3.8-flash-tts",
    "voice": "en-us-enzo",
-   "ok": false,
-   "error": {
-    "http": 429,
-    "body": "{'error': {'message': 'Rate limit exceeded for model gemini-3.8-flash-tts (limit: 10 requests per day on Free Tier). Please retry in 5h33m4s or upgrade your tier at https://ai.dev/rate-limit.', 'code': 'too_many_requests'}}"
-   }
+   "ok": true,
+   "error": null
   }
  ],
  "voice_wanted": "enzo",
- "status": "failed"
+ "post": {
+  "raw_s": 103.9,
+  "final_s": 103.0,
+  "tempo": 1.0
+ },
+ "status": "ok",
+ "model": "gemini-3.8-flash-tts",
+ "voice": "en-us-enzo",
+ "bytes": 4994000
 }
