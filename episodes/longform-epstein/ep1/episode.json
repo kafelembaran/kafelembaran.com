@@ -14,15 +14,7 @@
   },
   {
    "part": 0,
-   "at": "Tiga bingkai",
-   "photo": "photos/keep_frame.jpg",
-   "label": "Bingkai gambar (gambar hiasan)",
-   "credit": "Foto: Jeldris, CC BY-SA 3.0, Wikimedia Commons",
-   "fit": "contain"
-  },
-  {
-   "part": 0,
-   "at": "Tiga bingkai",
+   "at": "Awal tahun",
    "photo": "photos/keep_cargo.jpg",
    "label": "Pesawat kargo British Airways (gambar hiasan)",
    "credit": "Foto: Piotr Pasula, CC BY-SA 3.0, Wikimedia Commons",
@@ -30,7 +22,7 @@
   },
   {
    "part": 0,
-   "at": "Tiga bingkai",
+   "at": "Awal tahun",
    "photo": "photos/keep_jeddah.jpg",
    "label": "Jeddah, Arab Saudi",
    "credit": "Foto: Nick-D, CC BY-SA 4.0, Wikimedia Commons",
@@ -39,25 +31,33 @@
   {
    "part": 0,
    "at": "Dalam dokumen",
+   "photo": "photos/keep_frame.jpg",
+   "label": "Bingkai gambar (gambar hiasan)",
+   "credit": "Foto: Jeldris, CC BY-SA 3.0, Wikimedia Commons",
+   "fit": "contain"
+  },
+  {
+   "part": 0,
+   "at": "Tiga keping",
    "card": "type",
    "lines": [
     "Dokumen penghantaran:",
     "",
-    "\"picture frames\""
+    "\"picture frames\"  x 3"
    ],
    "src": "Religion News Service (3 Feb 2026); Middle East Eye; fail DOJ, Feb-Mac 2017"
   },
   {
    "part": 0,
-   "at": "Tapi di dalamnya",
+   "at": "Tapi yang ada",
    "card": "title",
-   "text": "Tapi di dalamnya, bukan gambar.",
+   "text": "Tapi bukan gambar.",
    "sub": "",
    "size": 80
   },
   {
    "part": 0,
-   "at": "Di dalamnya, kepingan",
+   "at": "Ia kepingan",
    "photo": "photos/keep_kaabah.jpg",
    "label": "Kaabah, Masjidil Haram, Makkah",
    "credit": "Foto: omar_chatriwala, CC BY 2.0, Wikimedia Commons",
@@ -80,7 +80,7 @@
   },
   {
    "part": 0,
-   "at": "Dalam e-melnya",
+   "at": "Dalam e-mel,",
    "card": "quote",
    "text": "\"...disentuh oleh sekurang-kurangnya 10 juta orang Islam.\"",
    "who": "E-mel pengirim kepada pejabat Epstein, 2017",
@@ -88,7 +88,7 @@
   },
   {
    "part": 0,
-   "at": "Dalam e-melnya",
+   "at": "Dalam e-mel,",
    "photo": "photos/keep_jemaah.jpg",
    "label": "Jemaah di Masjidil Haram",
    "credit": "Foto: Al Jazeera English, CC BY-SA 2.0, Wikimedia Commons",
@@ -107,7 +107,7 @@
   },
   {
    "part": 1,
-   "at": "Penghantaran itu",
+   "at": "Yang uruskan",
    "card": "person",
    "name": "Ahli perniagaan",
    "role": [
@@ -122,7 +122,7 @@
   },
   {
    "part": 1,
-   "at": "Penghantaran itu",
+   "at": "Yang uruskan",
    "photo": "photos/keep_dubai.jpg",
    "label": "Dubai, Emiriah Arab Bersatu (gambar hiasan)",
    "credit": "Foto: Joi Ito, CC BY 2.0, Wikimedia Commons",
@@ -130,7 +130,7 @@
   },
   {
    "part": 1,
-   "at": "Penghantaran itu",
+   "at": "Yang uruskan",
    "card": "person",
    "name": "Seorang kenalan",
    "role": [
@@ -144,7 +144,7 @@
   },
   {
    "part": 1,
-   "at": "Destinasinya",
+   "at": "Kargo ni dihantar",
    "photo": "photos/keep_island.jpg",
    "label": "Little Saint James, Kepulauan Virgin AS",
    "credit": "Foto: Kerajaan Kepulauan Virgin AS (2020), domain awam, Wikimedia Commons",
@@ -152,14 +152,14 @@
   },
   {
    "part": 1,
-   "at": "Di atas pulau",
+   "at": "Atas pulau tu",
    "photo": "photos/keep_mosque.jpg",
    "label": "Bangunan di Little Saint James (gambar arkib FBI, 2019)",
    "credit": "Foto: FBI, domain awam, Wikimedia Commons"
   },
   {
    "part": 1,
-   "at": "Pemilik pulau itu memanggilnya",
+   "at": "Tuan pulau tu panggil",
    "card": "type",
    "lines": [
     "Epstein memanggilnya:",
@@ -169,7 +169,7 @@
   },
   {
    "part": 1,
-   "at": "Pembantunya menulis",
+   "at": "Pembantunya pun",
    "card": "quote",
    "text": "\"We are receiving 3 pieces from the Kaaba.\"",
    "who": "Pembantu Epstein kepada ejen kastam, 2017",
@@ -177,27 +177,110 @@
   },
   {
    "part": 1,
-   "at": "Pemilik pulau itu, ketika",
+   "at": "Siapa tuan pulau",
+   "card": "title",
+   "text": "Siapa tuan pulau ni?",
+   "sub": "",
+   "size": 96
+  },
+  {
+   "part": 1,
+   "at": "Seorang pengurus wang",
    "card": "type",
    "lines": [
-    "Pemilik pulau:",
+    "Pengurus wang, New York.",
     "",
-    "pesalah seks yang disabitkan",
-    "di mahkamah (2008)"
+    "Kaya raya."
    ],
+   "src": "The New York Times (Jul 2019); Forbes (2019)"
+  },
+  {
+   "part": 1,
+   "at": "Ada rumah agam",
+   "photo": "photos/keep_straus.jpg",
+   "label": "9 East 71st Street, Manhattan (gambar kini)",
+   "credit": "Foto: Jim.henderson, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "The New York Times (Jul 2019); Forbes (2019)"
+  },
+  {
+   "part": 1,
+   "at": "Ada rumah agam",
+   "photo": "photos/keep_ranch.jpg",
+   "label": "Tanah tinggi New Mexico (gambar hiasan)",
+   "credit": "Foto: US National Park Service, domain awam, Wikimedia Commons",
+   "src": "The New York Times (Jul 2019); Forbes (2019)",
+   "word": "ladang"
+  },
+  {
+   "part": 1,
+   "at": "Ada rumah agam",
+   "photo": "photos/keep_jet.jpg",
+   "label": "Jet peribadi (gambar hiasan)",
+   "credit": "Foto: Highway-99, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "The New York Times (Jul 2019); Forbes (2019)",
+   "word": "jet"
+  },
+  {
+   "part": 1,
+   "at": "Buku telefonnya",
+   "photo": "photos/keep_rolodex.jpg",
+   "label": "Fail kad alamat (gambar hiasan)",
+   "credit": "Foto: Asurnipal, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "Buku alamat Epstein, didedahkan Gawker (Jan 2015)"
+  },
+  {
+   "part": 1,
+   "at": "Buku telefonnya",
+   "card": "type",
+   "lines": [
+    "Buku alamat:",
+    "",
+    "nama orang-orang berkuasa"
+   ],
+   "src": "Buku alamat Epstein, didedahkan Gawker (Jan 2015)",
+   "word": "nama"
+  },
+  {
+   "part": 1,
+   "at": "Dan masa kain",
+   "photo": "photos/keep_gavel.jpg",
+   "label": "Mahkamah (gambar hiasan)",
+   "credit": "Foto: Joe Gratz, CC0, Wikimedia Commons",
    "src": "Mahkamah negeri Florida, Jun 2008"
   },
   {
    "part": 1,
-   "at": "Pemilik pulau itu, ketika",
-   "photo": "photos/keep_gavel.jpg",
-   "label": "Mahkamah (gambar hiasan)",
-   "credit": "Foto: Joe Gratz, CC0, Wikimedia Commons",
-   "word": "mahkamah"
+   "at": "Pada dua ribu lapan",
+   "photo": "photos/keep_pbcourt.jpg",
+   "label": "Mahkamah Palm Beach County, Florida (gambar kini)",
+   "credit": "Foto: Michael Rivera, CC BY-SA 4.0, Wikimedia Commons",
+   "src": "Mahkamah negeri Florida, Jun 2008"
   },
   {
    "part": 1,
-   "at": "Namanya Jeffrey",
+   "at": "Pada dua ribu lapan",
+   "card": "type",
+   "lines": [
+    "JUN 2008, FLORIDA",
+    "",
+    "Mengaku bersalah:",
+    "mendapatkan budak bawah umur",
+    "untuk pelacuran."
+   ],
+   "src": "Mahkamah negeri Florida, Jun 2008",
+   "word": "mengaku"
+  },
+  {
+   "part": 1,
+   "at": "Namanya",
+   "card": "title",
+   "text": "Namanya...",
+   "sub": "",
+   "size": 110
+  },
+  {
+   "part": 1,
+   "at": "Jeffrey Epstein",
    "card": "person",
    "name": "Jeffrey Epstein",
    "role": [
@@ -213,7 +296,7 @@
   },
   {
    "part": 2,
-   "at": "Kita tahu",
+   "at": "Pada Januari",
    "card": "type",
    "lines": [
     "30 JANUARI 2026"
@@ -222,7 +305,7 @@
   },
   {
    "part": 2,
-   "at": "Kita tahu",
+   "at": "Pada Januari",
    "photo": "photos/keep_doj.jpg",
    "label": "Jabatan Kehakiman Amerika, Washington DC",
    "credit": "Foto: Gunnar Klack, CC BY-SA 4.0, Wikimedia Commons",
@@ -230,7 +313,7 @@
   },
   {
    "part": 2,
-   "at": "Kita tahu",
+   "at": "Pada Januari",
    "photo": "photos/keep_boxes.jpg",
    "label": "Kotak dokumen arkib (gambar hiasan)",
    "credit": "Foto: The National Archives UK, CC BY 3.0, Wikimedia Commons",
@@ -238,7 +321,7 @@
   },
   {
    "part": 2,
-   "at": "Fail itu penuh",
+   "at": "Dalam fail tu ada",
    "photo": "photos/keep_shelves.jpg",
    "label": "Fail arkib (gambar hiasan)",
    "credit": "Foto: Smallison, CC BY-SA 4.0, Wikimedia Commons"
@@ -252,36 +335,39 @@
   },
   {
    "part": 2,
-   "at": "Bilionair",
+   "at": "Ahli politik",
    "photo": "photos/keep_jet.jpg",
    "label": "Jet peribadi (gambar hiasan)",
-   "credit": "Foto: Highway-99, CC BY-SA 4.0, Wikimedia Commons"
+   "credit": "Foto: Highway-99, CC BY-SA 4.0, Wikimedia Commons",
+   "word": "bilionair"
   },
   {
    "part": 2,
-   "at": "Saintis",
+   "at": "Ahli politik",
    "photo": "photos/keep_lab.jpg",
    "label": "Makmal (gambar hiasan)",
-   "credit": "Foto: Tweenk, CC BY 3.0, Wikimedia Commons"
+   "credit": "Foto: Tweenk, CC BY 3.0, Wikimedia Commons",
+   "word": "saintis"
   },
   {
    "part": 2,
-   "at": "Kerabat",
+   "at": "Ahli politik",
    "photo": "photos/keep_crown.jpg",
    "label": "Mahkota (gambar hiasan)",
-   "credit": "Foto: Dennis G. Jarvis, CC BY-SA 2.0, Wikimedia Commons"
+   "credit": "Foto: Dennis G. Jarvis, CC BY-SA 2.0, Wikimedia Commons",
+   "word": "kerabat"
   },
   {
    "part": 2,
-   "at": "Tapi berada",
+   "at": "Tapi ada nama",
    "card": "title",
-   "text": "Berada dalam fail",
+   "text": "Ada nama dalam fail",
    "sub": "tidak bermakna bersalah.",
    "size": 90
   },
   {
    "part": 2,
-   "at": "Dalam siri ini",
+   "at": "Jadi dalam siri",
    "card": "levels",
    "rows": [
     [
@@ -300,7 +386,7 @@
   },
   {
    "part": 3,
-   "at": "Jadi",
+   "at": "Jadi, siapa sebenarnya",
    "card": "title",
    "text": "Siapakah sebenarnya Jeffrey Epstein?",
    "sub": "",
@@ -308,7 +394,7 @@
   },
   {
    "part": 3,
-   "at": "Seorang pemangsa",
+   "at": "Ada yang kata dia pemangsa",
    "card": "type",
    "lines": [
     "PEMANGSA?"
@@ -316,7 +402,7 @@
   },
   {
    "part": 3,
-   "at": "Seorang pengintip",
+   "at": "Ada yang kata dia pengintip",
    "card": "type",
    "lines": [
     "PEMANGSA?",
@@ -325,7 +411,7 @@
   },
   {
    "part": 3,
-   "at": "Atau aset",
+   "at": "Ada juga yang",
    "card": "type",
    "lines": [
     "PEMANGSA?",
@@ -335,7 +421,7 @@
   },
   {
    "part": 3,
-   "at": "Dalam fail itu",
+   "at": "Dalam fail tu, seorang",
    "card": "quote",
    "text": "\"CHS became convinced Epstein was a co-opted Mossad Agent.\"",
    "who": "Pemberi maklumat FBI, memo Okt 2020",
@@ -343,7 +429,7 @@
   },
   {
    "part": 3,
-   "at": "Tetapi itu dakwaan",
+   "at": "Tapi itu dakwaan",
    "card": "type",
    "lines": [
     "DAKWAAN SATU SUMBER.",
@@ -362,7 +448,7 @@
   },
   {
    "part": 3,
-   "at": "Perdana Menteri Poland",
+   "at": "Di Poland",
    "photo": "photos/keep_warsaw.jpg",
    "label": "Pejabat Perdana Menteri, Warsaw, Poland",
    "credit": "Foto: Wistula, CC BY 3.0, Wikimedia Commons",
@@ -371,7 +457,7 @@
   },
   {
    "part": 3,
-   "at": "Perdana Menteri Poland",
+   "at": "Di Poland",
    "card": "type",
    "lines": [
     "3 Feb 2026:",
@@ -384,7 +470,7 @@
   },
   {
    "part": 3,
-   "at": "Kremlin menolaknya",
+   "at": "Kremlin tolak",
    "photo": "photos/keep_kremlin.jpg",
    "label": "Kremlin, Moscow",
    "credit": "Foto: Alexxx1979, CC BY-SA 4.0, Wikimedia Commons",
@@ -392,7 +478,7 @@
   },
   {
    "part": 3,
-   "at": "Dan pendakwa raya",
+   "at": "Pendakwa raya yang",
    "card": "type",
    "lines": [
     "Pejabat Peguam AS, Florida, 2007:",
@@ -402,7 +488,7 @@
   },
   {
    "part": 3,
-   "at": "Dan pendakwa raya",
+   "at": "Pendakwa raya yang",
    "card": "quote",
    "text": "Aset perisikan? \"The answer is no.\"",
    "who": "Pendakwa raya kes Epstein, kepada penyiasat DOJ",
@@ -411,7 +497,7 @@
   },
   {
    "part": 3,
-   "at": "Yang disahkan",
+   "at": "Yang mahkamah sahkan",
    "card": "title",
    "text": "Disahkan mahkamah:",
    "sub": "pesalah seks (Florida, 2008)",
@@ -420,7 +506,7 @@
   },
   {
    "part": 3,
-   "at": "Selebihnya",
+   "at": "Yang lain, kita",
    "photo": "photos/keep_shelves.jpg",
    "label": "Fail arkib (gambar hiasan)",
    "credit": "Foto: Smallison, CC BY-SA 4.0, Wikimedia Commons",
@@ -428,7 +514,7 @@
   },
   {
    "part": 4,
-   "at": "Tetapi soalan sebenar",
+   "at": "Tapi siri ni",
    "card": "title",
    "text": "Bukan untuk siapa dia bekerja.",
    "sub": "",
@@ -436,19 +522,19 @@
   },
   {
    "part": 4,
-   "at": "Soalannya",
+   "at": "Yang kita nak tahu",
    "card": "type",
    "lines": [
-    "Bagaimana dia dilindungi",
+    "Macam mana dia dilindungi",
     "begitu lama?",
     "",
-    "Bagaimana, akhirnya,",
-    "dia dibongkar?"
+    "Macam mana akhirnya",
+    "dia terbongkar?"
    ]
   },
   {
    "part": 4,
-   "at": "Untuk menjawabnya",
+   "at": "Untuk faham",
    "card": "title",
    "text": "Kembali ke permulaan.",
    "sub": "",
@@ -456,7 +542,7 @@
   },
   {
    "part": 4,
-   "at": "Kepada seorang budak",
+   "at": "Dari seorang budak",
    "photo": "photos/keep_coney.jpg",
    "label": "Coney Island, Brooklyn (poskad, c. 1940)",
    "credit": "Poskad c. 1940, koleksi Steve Shook, CC BY 2.0, Wikimedia Commons"
@@ -479,7 +565,7 @@
   },
   {
    "part": 7,
-   "at": "Brooklyn, New York",
+   "at": "Brooklyn, New York, tahun",
    "card": "type",
    "lines": [
     "BROOKLYN, 1950-AN"
@@ -496,14 +582,14 @@
   },
   {
    "part": 7,
-   "at": "Di situlah",
+   "at": "Situlah Jeffrey",
    "photo": "photos/keep_coney.jpg",
    "label": "Coney Island (poskad, c. 1940)",
    "credit": "Poskad c. 1940, koleksi Steve Shook, CC BY 2.0, Wikimedia Commons"
   },
   {
    "part": 7,
-   "at": "Bapanya bekerja",
+   "at": "Ayahnya kerja",
    "card": "type",
    "lines": [
     "Bapa: penjaga taman,",
@@ -515,15 +601,15 @@
   },
   {
    "part": 7,
-   "at": "Keluarga biasa",
+   "at": "Tapi anak sulung",
    "card": "title",
-   "text": "Luar biasa dengan nombor.",
+   "text": "Lain macam bila bab nombor.",
    "sub": "",
    "size": 90
   },
   {
    "part": 7,
-   "at": "Dia melompat",
+   "at": "Dia lompat",
    "card": "type",
    "lines": [
     "Sekolah Tinggi Lafayette",
@@ -535,7 +621,7 @@
   },
   {
    "part": 8,
-   "at": "Kemudian, dua tahun",
+   "at": "Lepas tu dia masuk",
    "photo": "photos/keep_cooper.jpg",
    "label": "Cooper Union, New York (ukiran lama, gambar arkib)",
    "credit": "Foto: Valentine's Manual, Pettit-Field, domain awam, Wikimedia Commons",
@@ -543,7 +629,7 @@
   },
   {
    "part": 8,
-   "at": "Kolej yang",
+   "at": "Empat puluh tahun",
    "card": "type",
    "lines": [
     "Mark Epstein (adik)",
@@ -554,7 +640,7 @@
   },
   {
    "part": 8,
-   "at": "Selepas itu",
+   "at": "Kemudian dia ke",
    "photo": "photos/keep_nyu.jpg",
    "label": "Washington Square, Universiti New York (gambar kini)",
    "credit": "Foto: Yair-haklai, CC BY-SA 4.0, Wikimedia Commons",
@@ -575,7 +661,7 @@
   },
   {
    "part": 8,
-   "at": "Yang pasti",
+   "at": "Satu benda",
    "card": "type",
    "lines": [
     "Tiada ijazah.",
@@ -587,7 +673,7 @@
   },
   {
    "part": 9,
-   "at": "New York, tahun",
+   "at": "Tahun sembilan belas tujuh",
    "card": "type",
    "lines": [
     "MANHATTAN, 1974"
@@ -603,7 +689,7 @@
   },
   {
    "part": 9,
-   "at": "Tanpa ijazah",
+   "at": "Cikgu ni",
    "card": "title",
    "text": "Umur 21. Tanpa ijazah.",
    "sub": "",
@@ -628,7 +714,7 @@
   },
   {
    "part": 9,
-   "at": "Tapi seorang bekas guru",
+   "at": "Ikut rekod sekolah",
    "card": "type",
    "lines": [
     "Kontrak Barr tamat:  30 Jun 1974",
@@ -638,15 +724,15 @@
   },
   {
    "part": 9,
-   "at": "Ini pengajaran",
+   "at": "Ini yang kita",
    "card": "title",
-   "text": "Pengajaran pertama",
-   "sub": "Cerita paling kerap diulang tidak semestinya paling tepat.",
-   "size": 100
+   "text": "Cerita paling kerap diulang...",
+   "sub": "...belum tentu paling tepat.",
+   "size": 90
   },
   {
    "part": 9,
-   "at": "Dalam kisah Epstein",
+   "at": "Cerita yang paling",
    "card": "board",
    "title": "PAPAN SIASATAN",
    "nodes": [
@@ -678,7 +764,7 @@
   },
   {
    "part": 10,
-   "at": "Alan",
+   "at": "Ayah ni telefon",
    "card": "person",
    "name": "Alan \"Ace\" Greenberg",
    "role": [
@@ -693,7 +779,7 @@
   },
   {
    "part": 10,
-   "at": "Katanya, budak",
+   "at": "Dia kata, budak",
    "card": "quote",
    "text": "\"...wasting his time at Dalton.\"",
    "who": "Bapa pelajar Dalton kepada Greenberg, 1976",
@@ -701,7 +787,7 @@
   },
   {
    "part": 10,
-   "at": "Greenberg terkenal",
+   "at": "Greenberg memang",
    "card": "type",
    "lines": [
     "P.S.D.",
@@ -713,7 +799,7 @@
   },
   {
    "part": 10,
-   "at": "Pada tahun yang sama",
+   "at": "Tahun yang sama",
    "card": "type",
    "lines": [
     "Jun 1976: Dalton memberhentikan Epstein.",
@@ -724,7 +810,7 @@
   },
   {
    "part": 10,
-   "at": "Dia pun ke Wall Street",
+   "at": "Jadi dia pun",
    "photo": "photos/keep_water55.jpg",
    "label": "55 Water Street, pejabat Bear Stearns pada 1976 (gambar kini)",
    "credit": "Foto: Kidfly182, CC BY-SA 4.0, Wikimedia Commons",
@@ -732,7 +818,7 @@
   },
   {
    "part": 11,
-   "at": "Dalam borang pekerjaan",
+   "at": "Masa isi borang",
    "photo": "photos/keep_pen.jpg",
    "label": "Borang dan dokumen (gambar hiasan)",
    "credit": "Foto: Blogtrepreneur, CC BY 2.0, Wikimedia Commons",
@@ -740,7 +826,7 @@
   },
   {
    "part": 11,
-   "at": "Dia menulis dia ada",
+   "at": "Dia kata dia ada",
    "card": "type",
    "lines": [
     "Ijazah sarjana, NYU ........ TIDAK BENAR"
@@ -749,7 +835,7 @@
   },
   {
    "part": 11,
-   "at": "Dia menulis dia pernah",
+   "at": "Dia kata dia pernah",
    "card": "type",
    "lines": [
     "Ijazah sarjana, NYU ........ TIDAK BENAR",
@@ -759,7 +845,7 @@
   },
   {
    "part": 11,
-   "at": "Dia menulis dia tidak",
+   "at": "Dia kata dia tak",
    "card": "type",
    "lines": [
     "Ijazah sarjana, NYU ........ TIDAK BENAR",
@@ -770,20 +856,20 @@
   },
   {
    "part": 11,
-   "at": "Bear Stearns mendapat tahu",
+   "at": "Tapi mereka maafkan",
    "card": "title",
-   "text": "Mereka memaafkannya.",
+   "text": "Mereka maafkan dia.",
    "sub": "",
    "size": 100,
    "src": "The New York Times Magazine (16 Dis 2025)"
   },
   {
    "part": 11,
-   "at": "Ingat detik ini",
+   "at": "Dan ini bukan",
    "card": "title",
-   "text": "Pemaafan #1",
+   "text": "Kali pertama dia dimaafkan.",
    "sub": "1976",
-   "size": 120
+   "size": 90
   },
   {
    "part": 12,
@@ -795,7 +881,7 @@
   },
   {
    "part": 12,
-   "at": "Kemudian, dia dipindahkan",
+   "at": "Lepas tu dia dipindahkan",
    "photo": "photos/keep_nyse.jpg",
    "label": "Lantai dagangan (gambar hiasan)",
    "credit": "Foto: Carol M. Highsmith, Library of Congress, domain awam",
@@ -814,15 +900,15 @@
   },
   {
    "part": 12,
-   "at": "Kemudian...",
+   "at": "Tapi tak lama",
    "card": "title",
-   "text": "Kemudian... dia pergi.",
+   "text": "Kemudian, dia keluar.",
    "sub": "",
    "size": 90
   },
   {
    "part": 12,
-   "at": "Syarikat Seagram",
+   "at": "Sebelas Mac",
    "photo": "photos/keep_seagram.jpg",
    "label": "Bangunan Seagram, New York (gambar kini)",
    "credit": "Foto: Epicgenius, CC BY-SA 4.0, Wikimedia Commons",
@@ -847,7 +933,7 @@
   },
   {
    "part": 12,
-   "at": "Menurut Bloomberg, majikannya",
+   "at": "Bloomberg melaporkan",
    "card": "type",
    "lines": [
     "Pinjaman kepada seorang kawan:",
@@ -873,7 +959,7 @@
   },
   {
    "part": 12,
-   "at": "Tapi, seperti ditulis",
+   "at": "Tapi macam yang",
    "card": "quote",
    "text": "\"...a cloud hanging over him.\"",
    "who": "Bloomberg, 2025",
@@ -881,7 +967,7 @@
   },
   {
    "part": 12,
-   "at": "Tapi, seperti ditulis",
+   "at": "Tapi macam yang",
    "card": "board",
    "title": "PAPAN SIASATAN",
    "nodes": [
@@ -919,7 +1005,7 @@
   },
   {
    "part": 13,
-   "at": "Ogos sembilan belas",
+   "at": "Ogos sembilan belas lapan puluh satu, Epstein",
    "card": "type",
    "lines": [
     "OGOS 1981",
@@ -929,7 +1015,7 @@
   },
   {
    "part": 13,
-   "at": "Dia menggelar dirinya",
+   "at": "Dia gelar diri",
    "card": "title",
    "text": "\"Pemburu harta\"",
    "sub": "bounty hunter",
@@ -938,7 +1024,7 @@
   },
   {
    "part": 13,
-   "at": "Menurut New York Times, satu",
+   "at": "New York Times kata",
    "photo": "photos/keep_cayman.jpg",
    "label": "George Town, Kepulauan Cayman (gambar hiasan)",
    "credit": "Foto: Roger Wollstadt, CC BY-SA 2.0, Wikimedia Commons",
@@ -946,7 +1032,7 @@
   },
   {
    "part": 13,
-   "at": "Dalam tempoh ini",
+   "at": "Masa ni juga",
    "card": "person",
    "name": "Douglas Leese",
    "role": [
@@ -962,7 +1048,7 @@
   },
   {
    "part": 13,
-   "at": "Seorang pelabur",
+   "at": "Ada juga seorang pelabur",
    "photo": "photos/keep_oil.jpg",
    "label": "Pam minyak (gambar hiasan)",
    "credit": "Foto: Rjcastillo, CC BY-SA 3.0, Wikimedia Commons",
@@ -971,7 +1057,7 @@
   },
   {
    "part": 13,
-   "at": "Pelabur itu menyaman",
+   "at": "Pelabur tu saman",
    "card": "type",
    "lines": [
     "Pelaburan: US$450,000",
@@ -982,7 +1068,7 @@
   },
   {
    "part": 14,
-   "at": "Melalui Leese",
+   "at": "Sembilan belas lapan puluh tujuh, Leese",
    "card": "person",
    "name": "Steven Hoffenberg",
    "role": [
@@ -998,7 +1084,7 @@
   },
   {
    "part": 14,
-   "at": "Hoffenberg mengupahnya",
+   "at": "Hoffenberg ambil",
    "photo": "photos/keep_villard.jpg",
    "label": "Villard Houses, Manhattan: pejabat Towers Financial (gambar kini)",
    "credit": "Foto: Beyond My Ken, CC BY-SA 4.0, Wikimedia Commons",
@@ -1006,13 +1092,13 @@
   },
   {
    "part": 14,
-   "at": "Hoffenberg mengupahnya",
+   "at": "Hoffenberg ambil",
    "card": "type",
    "lines": [
     "Perunding: US$25,000 sebulan"
    ],
    "src": "Washington Post (2019); Quartz (2019); NPR (2022)",
-   "word": "Dua"
+   "word": "bayaran"
   },
   {
    "part": 14,
@@ -1043,7 +1129,7 @@
   },
   {
    "part": 14,
-   "at": "Epstein?",
+   "at": "Epstein pula?",
    "photo": "photos/keep_court.jpg",
    "label": "Mahkamah persekutuan, Manhattan (gambar hiasan)",
    "credit": "Foto: Ken Lund, CC BY-SA 2.0, Wikimedia Commons",
@@ -1051,7 +1137,7 @@
   },
   {
    "part": 14,
-   "at": "Menurut Washington Post",
+   "at": "Washington Post melaporkan",
    "card": "type",
    "lines": [
     "Awal 1994: nama Epstein digugurkan",
@@ -1071,7 +1157,7 @@
   },
   {
    "part": 14,
-   "at": "Peguam Epstein menafikannya",
+   "at": "Peguam Epstein nafikan",
    "card": "type",
    "lines": [
     "Peguam Epstein: tidak benar.",
@@ -1082,7 +1168,7 @@
   },
   {
    "part": 14,
-   "at": "Dakwaan itu tidak",
+   "at": "Saman tu ditarik",
    "card": "board",
    "title": "PAPAN SIASATAN",
    "nodes": [
@@ -1155,7 +1241,7 @@
   },
   {
    "part": 15,
-   "at": "Leslie Wexner.",
+   "at": "Meister ada seorang",
    "card": "person",
    "name": "Leslie Wexner",
    "role": [
@@ -1170,14 +1256,14 @@
   },
   {
    "part": 15,
-   "at": "Pemilik empayar",
+   "at": "Bilionair, tuan punya",
    "photo": "photos/keep_vs.jpg",
    "label": "Kedai Victoria's Secret (gambar hiasan)",
    "credit": "Foto: FASTILY, CC BY-SA 3.0, Wikimedia Commons"
   },
   {
    "part": 15,
-   "at": "Meister memperkenalkan",
+   "at": "Meister kenalkan",
    "photo": "photos/keep_columbus.jpg",
    "label": "Columbus, Ohio: pangkalan empayar Wexner (gambar kini)",
    "credit": "Foto: GabboT, CC BY-SA 2.0, Wikimedia Commons"
@@ -1198,7 +1284,7 @@
   },
   {
    "part": 15,
-   "at": "Katanya...",
+   "at": "Kata dia, ada",
    "card": "quote",
    "text": "\"I smell a rat... I don't trust him.\"",
    "who": "Harold Levin kepada Wexner",
@@ -1206,7 +1292,7 @@
   },
   {
    "part": 15,
-   "at": "Wexner tidak mendengar",
+   "at": "Tapi Wexner tak",
    "card": "title",
    "text": "Amaran pertama.",
    "sub": "Diabaikan.",
@@ -1215,7 +1301,7 @@
   },
   {
    "part": 15,
-   "at": "Beberapa penasihat",
+   "at": "Beberapa penasihat lain",
    "card": "type",
    "lines": [
     "Amaran demi amaran.",
@@ -1227,7 +1313,7 @@
   },
   {
    "part": 15,
-   "at": "Wexner tetap memilih",
+   "at": "Wexner tetap pilih",
    "card": "board",
    "title": "PAPAN SIASATAN",
    "nodes": [
@@ -1297,7 +1383,7 @@
   },
   {
    "part": 16,
-   "at": "Julai, sembilan belas",
+   "at": "Julai sembilan belas",
    "card": "type",
    "lines": [
     "JULAI 1991"
@@ -1306,15 +1392,7 @@
   },
   {
    "part": 16,
-   "at": "Inilah detik",
-   "card": "title",
-   "text": "Detik paling penting.",
-   "sub": "",
-   "size": 100
-  },
-  {
-   "part": 16,
-   "at": "Wexner menandatangani",
+   "at": "Bahagian ni penting",
    "photo": "photos/keep_pen.jpg",
    "label": "Dokumen undang-undang (gambar hiasan)",
    "credit": "Foto: Blogtrepreneur, CC BY 2.0, Wikimedia Commons",
@@ -1322,18 +1400,18 @@
   },
   {
    "part": 16,
-   "at": "Wexner menandatangani",
+   "at": "Wexner tandatangan",
    "card": "type",
    "lines": [
     "SURAT KUASA WAKIL",
     "3 muka surat"
    ],
    "src": "The New York Times (Jul 2019); Axios (Feb 2026)",
-   "word": "Tiga"
+   "word": "tiga"
   },
   {
    "part": 16,
-   "at": "Apa itu surat",
+   "at": "Apa benda surat",
    "card": "title",
    "text": "Apa itu surat kuasa wakil?",
    "sub": "",
@@ -1341,10 +1419,10 @@
   },
   {
    "part": 16,
-   "at": "Ia dokumen",
+   "at": "Dia tandatangan, kira",
    "card": "type",
    "lines": [
-    "Tandatangannya",
+    "Tandatangan dia",
     "= tandatangan anda."
    ]
   },
@@ -1366,21 +1444,21 @@
   },
   {
    "part": 16,
-   "at": "Sekarang, ingat",
+   "at": "Sekarang cuba ingat",
    "photo": "photos/keep_kiswah.jpg",
    "label": "Kiswah, pintu Kaabah",
    "credit": "Foto: Abdullah Shakoor, CC0, Wikimedia Commons"
   },
   {
    "part": 16,
-   "at": "Bayangkan seseorang",
+   "at": "Bayangkan ada orang",
    "photo": "photos/keep_cargo.jpg",
    "label": "Pesawat kargo (gambar hiasan)",
    "credit": "Foto: Piotr Pasula, CC BY-SA 3.0, Wikimedia Commons"
   },
   {
    "part": 16,
-   "at": "Invois kiswah",
+   "at": "Invois kiswah tu",
    "card": "type",
    "lines": [
     "Invois kiswah ....... US$10,980",
@@ -1391,7 +1469,7 @@
   },
   {
    "part": 16,
-   "at": "Dokumen itu memberi",
+   "at": "Dokumen tu bagi",
    "card": "quote",
    "text": "\"...full power and authority to do and perform every act necessary...\"",
    "who": "Surat kuasa wakil Wexner, Julai 1991",
@@ -1399,7 +1477,7 @@
   },
   {
    "part": 16,
-   "at": "Dia boleh menandatangani",
+   "at": "Dia boleh tandatangan",
    "card": "type",
    "lines": [
     "Menandatangani cek.",
@@ -1411,7 +1489,7 @@
   },
   {
    "part": 16,
-   "at": "Seorang pakar",
+   "at": "Maksudnya, saya",
    "card": "quote",
    "text": "\"Essentially what this means is, I can sign your name to anything.\"",
    "who": "Pakar harta pusaka, kepada The New York Times",
@@ -1419,7 +1497,7 @@
   },
   {
    "part": 16,
-   "at": "Ketika itu, Wexner",
+   "at": "Masa tu Wexner baru",
    "card": "type",
    "lines": [
     "Wexner: 53 tahun. Sihat."
@@ -1428,7 +1506,7 @@
   },
   {
    "part": 16,
-   "at": "Kuasa seperti ini",
+   "at": "Kuasa macam ni",
    "card": "type",
    "lines": [
     "Biasanya diberi kepada:",
@@ -1438,7 +1516,7 @@
   },
   {
    "part": 16,
-   "at": "Wexner sendiri",
+   "at": "Tapi kemudian, Wexner",
    "card": "quote",
    "text": "\"...as is common in that context.\"",
    "who": "Surat Wexner, Ogos 2019",
@@ -1516,7 +1594,7 @@
   },
   {
    "part": 17,
-   "at": "Kuasa itu kekal",
+   "at": "Kuasa tu kekal",
    "card": "type",
    "lines": [
     "1991 - 2007",
@@ -1526,14 +1604,14 @@
   },
   {
    "part": 17,
-   "at": "Dalam tempoh itu",
+   "at": "Sepanjang tempoh tu",
    "photo": "photos/keep_nyse.jpg",
    "label": "Lantai dagangan (gambar hiasan)",
    "credit": "Foto: Carol M. Highsmith, Library of Congress, domain awam"
   },
   {
    "part": 17,
-   "at": "Dalam tempoh itu",
+   "at": "Sepanjang tempoh tu",
    "card": "type",
    "lines": [
     "Saham amanah keluarga Wexner dijual:",
@@ -1544,7 +1622,7 @@
   },
   {
    "part": 17,
-   "at": "Sebuah rumah agam",
+   "at": "Ada sebuah rumah",
    "photo": "photos/keep_straus.jpg",
    "label": "9 East 71st Street, Manhattan (gambar kini)",
    "credit": "Foto: Jim.henderson, CC BY-SA 4.0, Wikimedia Commons",
@@ -1552,7 +1630,7 @@
   },
   {
    "part": 17,
-   "at": "Pada dua ribu sebelas",
+   "at": "Pada dua ribu sebelas, rumah",
    "card": "type",
    "lines": [
     "1989: Wexner membeli, US$13.2 juta",
@@ -1563,7 +1641,7 @@
   },
   {
    "part": 17,
-   "at": "Sebuah Boeing",
+   "at": "Ada sebuah Boeing",
    "photo": "photos/keep_b727.jpg",
    "label": "Boeing 727 peribadi (gambar hiasan)",
    "credit": "Foto: Kev Cook, CC BY 4.0, Wikimedia Commons",
@@ -1571,15 +1649,14 @@
   },
   {
    "part": 17,
-   "at": "Sebuah Boeing",
+   "at": "Dan sebuah estet",
    "photo": "photos/keep_newalbany.jpg",
    "label": "New Albany, Ohio (gambar hiasan)",
-   "credit": "Foto: Lisa Hinson, CC BY-SA 4.0, Wikimedia Commons",
-   "word": "estet"
+   "credit": "Foto: Lisa Hinson, CC BY-SA 4.0, Wikimedia Commons"
   },
   {
    "part": 17,
-   "at": "Menurut New York Times, semuanya",
+   "at": "Ikut kiraan",
    "card": "type",
    "lines": [
     "Rumah agam + jet + estet:",
@@ -1608,14 +1685,14 @@
   },
   {
    "part": 18,
-   "at": "Ketika Epstein disiasat",
+   "at": "Masa Epstein tengah",
    "photo": "photos/keep_doj.jpg",
    "label": "Jabatan Kehakiman Amerika, Washington DC",
    "credit": "Foto: Gunnar Klack, CC BY-SA 4.0, Wikimedia Commons"
   },
   {
    "part": 18,
-   "at": "Menurut nota",
+   "at": "Ikut nota",
    "card": "quote",
    "text": "\"...very advanced in age and has no interaction with his 'money manager'.\"",
    "who": "Peguam Wexner, menurut nota DOJ, Ogos 2007",
@@ -1623,11 +1700,11 @@
   },
   {
    "part": 18,
-   "at": "Ketika itu, Wexner berusia enam",
+   "at": "Padahal masa tu",
    "card": "type",
    "lines": [
     "Wexner: 69 tahun.",
-    "Masih menerajui syarikatnya."
+    "Masih mengetuai syarikatnya."
    ],
    "src": "Nota tulisan tangan DOJ, Ogos 2007 (fail DOJ); ABC News (Feb 2026)"
   },
@@ -1643,7 +1720,7 @@
   },
   {
    "part": 18,
-   "at": "Mereka menarik balik",
+   "at": "Mereka tarik balik",
    "card": "type",
    "lines": [
     "Kuasa wakil ...... DIBATALKAN",
@@ -1654,7 +1731,7 @@
   },
   {
    "part": 18,
-   "at": "Sebaliknya, peguam",
+   "at": "Sebaliknya, peguam mereka",
    "card": "board",
    "title": "PAPAN SIASATAN",
    "nodes": [
@@ -1734,7 +1811,7 @@
   },
   {
    "part": 18,
-   "at": "Pada dua ribu dua puluh enam",
+   "at": "Pada dua ribu dua puluh enam, depan",
    "photo": "photos/keep_capitol.jpg",
    "label": "Kongres Amerika (gambar hiasan)",
    "credit": "Foto: Diego Delso, CC BY-SA 3.0, Wikimedia Commons",
@@ -1742,7 +1819,7 @@
   },
   {
    "part": 18,
-   "at": "Pada dua ribu dua puluh enam",
+   "at": "Pada dua ribu dua puluh enam, depan",
    "card": "quote",
    "text": "\"...duped by a world-class con man.\"",
    "who": "Leslie Wexner, 18 Feb 2026",
@@ -1751,7 +1828,7 @@
   },
   {
    "part": 19,
-   "at": "Jadi, siapakah",
+   "at": "Jadi, siapa Jeffrey",
    "card": "title",
    "text": "Siapakah Jeffrey Epstein?",
    "sub": "",
@@ -1759,15 +1836,15 @@
   },
   {
    "part": 19,
-   "at": "Di permulaan",
+   "at": "Yang kita jumpa",
    "card": "title",
-   "text": "Seorang lelaki yang berbohong...",
+   "text": "Seorang lelaki yang menipu...",
    "sub": "...dan terus dimaafkan.",
    "size": 90
   },
   {
    "part": 19,
-   "at": "Bear Stearns memaafkan",
+   "at": "Bear Stearns maafkan",
    "card": "type",
    "lines": [
     "1976   Bear Stearns memaafkan borang palsu."
@@ -1784,7 +1861,7 @@
   },
   {
    "part": 19,
-   "at": "Namanya digugurkan",
+   "at": "Nama dia digugurkan",
    "card": "type",
    "lines": [
     "1976   Bear Stearns memaafkan borang palsu.",
@@ -1794,7 +1871,7 @@
   },
   {
    "part": 19,
-   "at": "Wexner diberi amaran",
+   "at": "Wexner dapat amaran",
    "card": "type",
    "lines": [
     "1976   Bear Stearns memaafkan borang palsu.",
@@ -1873,7 +1950,7 @@
   },
   {
    "part": 19,
-   "at": "Dan pada dua ribu lima",
+   "at": "Sampailah dua ribu lima",
    "photo": "photos/keep_pbaerial.jpg",
    "label": "Palm Beach, Florida (gambar arkib)",
    "credit": "Foto: Library of Congress, domain awam",
@@ -1881,11 +1958,11 @@
   },
   {
    "part": 19,
-   "at": "Kali ini",
+   "at": "Dan kali ni",
    "card": "title",
-   "text": "Kali ini...",
+   "text": "Kali ni, mereka tak nak diam.",
    "sub": "Episod 2: Palm Beach",
-   "size": 110
+   "size": 90
   }
  ],
  "sources": {},
