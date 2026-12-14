@@ -1,30 +1,30 @@
-FAIL ARKIB: EPSTEIN, EPISOD 1 - section B (Enzo natural voice, one call, take 2)
+FAIL ARKIB: EPSTEIN, EPISOD 1 - section B v5 (Enzo, conversational storyteller, one call)
 VOICE: enzo
 STRICT: yes
-STYLE: Read in Malaysian Malay in your natural voice, calm, clear and serious, like a documentary narrator telling a true story. Steady pace of about 130 words per minute. Keep the same pace from start to end. Leave a clear pause at each full stop, a longer pause at each "...", and a long pause of about two seconds at each blank line between sections. English names and words in English: Midtown Manhattan, Dalton, Alan "Ace" Greenberg (Ace as "eis"), Bear Stearns as "bair sterns", Wall Street, Berkeley, Seagram, St. Joe Minerals, Bloomberg, Jimmy Cayne; read "P.S.D." as letters "pi, es, di" and "Poor, smart, and desperate to be rich" in English, slowly.
+STYLE: Read in Malaysian Malay as a storyteller talking to a friend: relaxed and conversational, but serious about the facts. Natural rhythm, not a fixed pace: a little quicker through the everyday details, slower on the key lines. Short breath at commas, a clear pause at full stops, a slightly longer pause at "...", and a long pause of about two seconds at each blank line between sections. Do not sound like a news anchor or an announcer. Casual words like "tak", "dah", "nak", "tu", "ni", "pun" are spoken casually, as Malaysians say them. English names and words in English: Midtown Manhattan, Dalton, Alan "Ace" Greenberg (Ace as "eis"), Bear Stearns as "bair sterns", Wall Street, Berkeley, Seagram, St. Joe Minerals, Bloomberg, Jimmy Cayne; read "P.S.D." as letters "pi, es, di" and "Poor, smart, and desperate to be rich" in English, slowly.
 
 --- paste below ---
 
-Awal tahun sembilan belas tujuh puluh enam. Epstein dijemput ke sebuah majlis di galeri seni, di Midtown Manhattan.
-Di situ, dia bertemu seorang lagi bapa pelajar Dalton... yang pernah mendengar tentang kehebatannya dalam matematik.
-Bapa itu menelefon seorang kenalan. Alan "Ace" Greenberg, tokoh besar bank pelaburan Bear Stearns. Katanya, budak ini... membuang masa di Dalton.
-Greenberg terkenal menyukai pekerja jenis P.S.D. Poor, smart, and desperate to be rich. Miskin, bijak... dan terdesak untuk kaya.
-Pada tahun yang sama, Dalton memberhentikan Epstein. Kata guru besar yang menggantikan Barr, cara mengajarnya... tidak mencapai tahap.
-Dia pun ke Wall Street.
+Awal tahun sembilan belas tujuh puluh enam, Epstein dijemput ke satu majlis di galeri seni, di Midtown Manhattan.
+Kat situ dia jumpa seorang lagi ayah kepada pelajar Dalton, yang pernah dengar pasal kepandaian dia dalam matematik.
+Ayah ni telefon seorang kenalan, Alan "Ace" Greenberg, orang besar di bank pelaburan Bear Stearns. Dia kata, budak ni buang masa saja mengajar di Dalton.
+Greenberg memang suka ambil pekerja jenis P.S.D. Poor, smart, and desperate to be rich. Miskin, bijak, dan terdesak nak kaya.
+Tahun yang sama, Dalton berhentikan Epstein. Guru besar yang ganti Barr kata cara dia mengajar tak capai tahap.
+Jadi dia pun pergi ke Wall Street.
 
-Dalam borang pekerjaan Bear Stearns, Epstein mengisi beberapa perkara.
-Dia menulis dia ada ijazah sarjana dari Universiti New York. Tidak benar.
-Dia menulis dia pernah menjadi pensyarah di Universiti California, Berkeley. Tidak benar.
-Dia menulis dia tidak pernah terlibat dalam mana-mana saman. Ketika itu, Universiti New York sedang menyamannya.
-Bear Stearns mendapat tahu. Tetapi... mereka memaafkannya.
-Ingat detik ini. Ia bukan kali terakhir.
+Masa isi borang kerja Bear Stearns, Epstein tulis beberapa perkara.
+Dia kata dia ada ijazah sarjana dari Universiti New York. Itu tak betul.
+Dia kata dia pernah jadi pensyarah di Universiti California, Berkeley. Pun tak betul.
+Dia kata dia tak pernah terlibat dengan mana-mana saman. Padahal masa tu, Universiti New York tengah saman dia.
+Bear Stearns dapat tahu. Tapi mereka maafkan dia.
+Dan ini bukan kali terakhir Epstein dimaafkan.
 
-Di Bear Stearns, dia bermula sebagai pembantu kepada seorang pedagang lantai, di Bursa Saham Amerika.
-Kemudian, dia dipindahkan ke bahagian yang menasihati pelanggan kaya... tentang cukai.
-Pada sembilan belas lapan puluh, dia menjadi rakan kongsi terhad. Empat tahun selepas tiba. Tanpa ijazah.
-Kemudian... dia pergi.
-Sebelas Mac, sembilan belas lapan puluh satu. Syarikat Seagram membuat tawaran untuk membeli sebuah syarikat perlombongan, St. Joe Minerals. Suruhanjaya Sekuriti Amerika mula menyiasat dagangan orang dalam.
-Keesokan harinya, Epstein meletak jawatan.
-Menurut Bloomberg, majikannya mendapat tahu dia telah meminjamkan lima belas ribu dolar kepada seorang kawan... untuk membeli saham. Satu kemungkinan pelanggaran undang-undang sekuriti.
-Jimmy Cayne, yang kemudian menjadi ketua Bear Stearns, berkata Epstein pergi atas kehendak sendiri.
-Tapi, seperti ditulis Bloomberg... dia pergi dengan awan hitam di atas kepalanya.
+Di Bear Stearns, dia mula sebagai pembantu seorang pedagang lantai di Bursa Saham Amerika.
+Lepas tu dia dipindahkan ke bahagian yang bagi nasihat cukai pada pelanggan kaya.
+Pada sembilan belas lapan puluh, dia dah jadi rakan kongsi terhad. Empat tahun saja selepas masuk, dan masih tanpa ijazah.
+Tapi tak lama lepas tu, dia keluar.
+Sebelas Mac sembilan belas lapan puluh satu, syarikat Seagram buat tawaran untuk beli sebuah syarikat perlombongan, St. Joe Minerals. Suruhanjaya Sekuriti Amerika mula siasat kes dagangan orang dalam.
+Keesokan harinya, Epstein letak jawatan.
+Bloomberg melaporkan, majikan dia dapat tahu dia pinjamkan lima belas ribu dolar pada seorang kawan untuk beli saham. Itu mungkin melanggar undang-undang sekuriti.
+Jimmy Cayne, yang kemudian jadi ketua Bear Stearns, kata Epstein keluar sebab dia sendiri nak keluar.
+Tapi macam yang Bloomberg tulis, dia keluar dengan awan hitam atas kepala.

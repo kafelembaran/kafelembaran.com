@@ -1,28 +1,28 @@
-FAIL ARKIB: EPSTEIN, EPISOD 1 - section D (Enzo natural voice, one call, take 2)
+FAIL ARKIB: EPSTEIN, EPISOD 1 - section D v5 (Enzo, conversational storyteller, one call)
 VOICE: enzo
 STRICT: yes
-STYLE: Read in Malaysian Malay in your natural voice, calm, clear and serious, like a documentary narrator telling a true story. Steady pace of about 130 words per minute. Keep the same pace from start to end. Leave a clear pause at each full stop, a longer pause at each "...", and a long pause of about two seconds at each blank line between sections. English names and words in English: Palm Beach, Robert Meister, Ohio, Leslie Wexner, Victoria's Secret, Harold Levin, New York Times.
+STYLE: Read in Malaysian Malay as a storyteller talking to a friend: relaxed and conversational, but serious about the facts. Natural rhythm, not a fixed pace: a little quicker through the everyday details, slower on the key lines. Short breath at commas, a clear pause at full stops, a slightly longer pause at "...", and a long pause of about two seconds at each blank line between sections. Do not sound like a news anchor or an announcer. Casual words like "tak", "dah", "nak", "tu", "ni", "pun" are spoken casually, as Malaysians say them. English names and words in English: Palm Beach, Robert Meister, Ohio, Leslie Wexner, Victoria's Secret, Harold Levin, New York Times.
 
 --- paste below ---
 
-Sekitar pertengahan lapan puluhan, dalam satu penerbangan ke Palm Beach, Epstein duduk bersebelahan seorang eksekutif insurans, Robert Meister.
-Meister mempunyai seorang kawan dari Ohio. Leslie Wexner. Pemilik empayar pakaian dalam wanita, Victoria's Secret. Seorang bilionair.
-Meister memperkenalkan mereka.
-Penasihat kewangan Wexner ketika itu, Harold Levin, bertemu Epstein sekali. Kemudian dia memberi amaran kepada Wexner. Katanya... ada udang di sebalik batu. Saya tak percaya dia.
-Wexner tidak mendengar. Menurut New York Times, Levin kemudian disingkirkan... selepas Epstein menuduhnya mencuri daripada Wexner.
-Beberapa penasihat lain turut memberi amaran. Seorang ahli lembaga pengarah mengupah penyiasat persendirian.
-Wexner tetap memilih Epstein.
+Sekitar pertengahan lapan puluhan, dalam satu penerbangan ke Palm Beach, Epstein duduk sebelah seorang eksekutif insurans, Robert Meister.
+Meister ada seorang kawan dari Ohio, Leslie Wexner. Bilionair, tuan punya empayar pakaian dalam wanita, Victoria's Secret.
+Meister kenalkan mereka berdua.
+Penasihat kewangan Wexner masa tu, Harold Levin, jumpa Epstein sekali. Lepas tu dia terus beri amaran pada Wexner. Kata dia, ada udang di sebalik batu. Saya tak percaya orang ni.
+Tapi Wexner tak dengar. New York Times melaporkan Levin kemudian disingkirkan, selepas Epstein tuduh dia curi duit Wexner.
+Beberapa penasihat lain pun ada bagi amaran. Seorang ahli lembaga pengarah sampai upah penyiasat persendirian.
+Wexner tetap pilih Epstein.
 
-Julai, sembilan belas sembilan puluh satu.
-Inilah detik paling penting dalam episod ini.
-Wexner menandatangani satu dokumen. Tiga muka surat. Surat kuasa wakil.
-Apa itu surat kuasa wakil?
-Ia dokumen undang-undang yang membenarkan seseorang bertindak atas nama anda. Tandatangannya... dikira tandatangan anda.
-Di Malaysia, ia biasa digunakan. Seorang anak yang bekerja di luar negara, misalnya, memberi surat kuasa wakil kepada abangnya... untuk menjual sebidang tanah di kampung. Satu urusan. Satu tanah.
-Sekarang, ingat kiswah tadi. Bayangkan seseorang menempah kargo, menandatangani invois, dan membayar penghantarannya... semuanya atas nama anda. Di mata undang-undang, andalah yang melakukannya.
-Invois kiswah itu bernilai sepuluh ribu dolar. Surat kuasa wakil Wexner... tidak terhad kepada satu invois. Atau satu tanah.
-Dokumen itu memberi Epstein kuasa penuh untuk melakukan setiap perkara yang perlu... atas nama Wexner.
-Dia boleh menandatangani cek. Mengupah pekerja. Meminjam wang. Membeli dan menjual harta.
-Seorang pakar undang-undang yang meneliti dokumen itu untuk New York Times menjelaskannya dengan mudah. Maksudnya: saya boleh menandatangani nama awak... untuk apa sahaja.
-Ketika itu, Wexner berusia lima puluh tiga tahun. Sihat. Kuasa seperti ini biasanya diberi kepada keluarga, atau peguam. Wexner sendiri kemudian menyifatkannya... perkara biasa.
-Tujuh belas tahun. Dari guru tanpa ijazah... kepada lelaki yang memegang kuasa ke atas harta seorang bilionair.
+Julai sembilan belas sembilan puluh satu.
+Bahagian ni penting, jadi kita perlahan sikit.
+Wexner tandatangan satu dokumen tiga muka surat. Surat kuasa wakil.
+Apa benda surat kuasa wakil ni?
+Senang cerita, ia dokumen yang bagi seseorang hak untuk bertindak atas nama kita. Dia tandatangan, kira macam kita yang tandatangan.
+Di Malaysia, benda ni biasa. Contohnya, seorang anak yang kerja di luar negara bagi surat kuasa wakil pada abangnya, untuk jual sebidang tanah di kampung. Satu urusan, untuk satu tanah.
+Sekarang cuba ingat balik kiswah tadi. Bayangkan ada orang tempah kargo, tandatangan invois, dan bayar penghantaran, semuanya guna nama anda. Di sisi undang-undang, andalah yang buat semua tu.
+Invois kiswah tu cuma sepuluh ribu dolar. Surat kuasa wakil Wexner pula tak terhad pada satu invois, atau satu tanah.
+Dokumen tu bagi Epstein kuasa penuh untuk buat apa saja yang perlu, atas nama Wexner.
+Dia boleh tandatangan cek, ambil pekerja, pinjam duit, beli dan jual harta.
+Seorang pakar undang-undang yang semak dokumen ni untuk New York Times terangkan dengan mudah. Maksudnya, saya boleh tandatangan nama awak untuk apa saja.
+Masa tu Wexner baru lima puluh tiga tahun, dan sihat. Kuasa macam ni biasanya diberi pada ahli keluarga, atau peguam. Tapi kemudian, Wexner sendiri kata ia perkara biasa.
+Tujuh belas tahun sebelum tu, Epstein cuma cikgu tanpa ijazah. Sekarang, dia pegang kuasa atas harta seorang bilionair.

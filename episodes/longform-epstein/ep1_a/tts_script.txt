@@ -1,25 +1,25 @@
-FAIL ARKIB: EPSTEIN, EPISOD 1 - section A (Enzo natural voice, one call, take 2)
+FAIL ARKIB: EPSTEIN, EPISOD 1 - section A v5 (Enzo, conversational storyteller, one call)
 VOICE: enzo
 STRICT: yes
-STYLE: Read in Malaysian Malay in your natural voice, calm, clear and serious, like a documentary narrator telling a true story. Steady pace of about 130 words per minute. Keep the same pace from start to end. Leave a clear pause at each full stop, a longer pause at each "...", and a long pause of about two seconds at each blank line between sections. English names and words in English: Jeffrey Epstein, Sea Gate, Coney Island, Lafayette, Cooper Union, Mark, Dalton, Manhattan, Donald Barr, William Barr.
+STYLE: Read in Malaysian Malay as a storyteller talking to a friend: relaxed and conversational, but serious about the facts. Natural rhythm, not a fixed pace: a little quicker through the everyday details, slower on the key lines. Short breath at commas, a clear pause at full stops, a slightly longer pause at "...", and a long pause of about two seconds at each blank line between sections. Do not sound like a news anchor or an announcer. Casual words like "tak", "dah", "nak", "tu", "ni", "pun" are spoken casually, as Malaysians say them. English names and words in English: Jeffrey Epstein, Sea Gate, Coney Island, Lafayette, Cooper Union, Mark, Dalton, Manhattan, Donald Barr, William Barr.
 
 --- paste below ---
 
-Brooklyn, New York. Tahun lima puluhan.
-Di hujung barat Coney Island, ada sebuah kawasan berpagar bernama Sea Gate.
-Di situlah Jeffrey Epstein membesar. Anak sulung daripada dua beradik.
-Bapanya bekerja dengan Jabatan Taman Bandar New York, sebagai penjaga taman. Ibunya, pembantu sekolah.
-Keluarga biasa. Tapi anak sulungnya... luar biasa dengan nombor.
-Dia melompat dua kelas, dan tamat Sekolah Tinggi Lafayette pada sembilan belas enam puluh sembilan... ketika berusia enam belas tahun.
+Brooklyn, New York, tahun lima puluhan.
+Di hujung barat Coney Island, ada satu kawasan perumahan berpagar, namanya Sea Gate.
+Situlah Jeffrey Epstein membesar. Dia anak sulung, dua beradik.
+Ayahnya kerja dengan Jabatan Taman Bandar New York, jaga taman. Ibunya pembantu di sekolah.
+Keluarga biasa saja. Tapi anak sulung dia ni lain macam bila bab nombor.
+Dia lompat dua kelas, dan habis Sekolah Tinggi Lafayette pada sembilan belas enam puluh sembilan, masa umur enam belas tahun.
 
-Kemudian, dua tahun di Cooper Union. Kolej yang, empat puluh tahun kemudian, dipengerusikan oleh adiknya sendiri, Mark.
-Selepas itu, Universiti New York. Di sinilah rekodnya mula bercanggah.
-Surat rasmi universiti itu menyatakan dia pelajar tanpa ijazah, di Jabatan Muzik. Transkripnya pula menyatakan... matematik.
-Yang pasti, dia tidak tamat. Dan pada sembilan belas tujuh puluh lima, universiti itu menyamannya... kerana cek yuran yang tidak dapat ditunaikan.
+Lepas tu dia masuk Cooper Union, dua tahun. Empat puluh tahun kemudian, kolej yang sama dipengerusikan oleh adiknya sendiri, Mark.
+Kemudian dia ke Universiti New York. Kat sini, rekod dia mula tak sama.
+Surat rasmi universiti tu kata dia pelajar tanpa ijazah, di Jabatan Muzik. Tapi transkrip dia tulis matematik.
+Satu benda yang pasti, dia tak habis belajar. Pada sembilan belas tujuh puluh lima, universiti tu saman dia sebab cek yuran yang tak boleh ditunaikan.
 
-New York, tahun sembilan belas tujuh puluh empat.
-Di sekolah swasta Dalton, di Manhattan, anak-anak keluarga paling kaya di Amerika belajar fizik dan matematik... daripada seorang guru berusia dua puluh satu tahun.
-Tanpa ijazah.
-Siapa yang mengupahnya? Banyak laporan menyebut guru besar sekolah itu, Donald Barr. Bapa kepada William Barr... yang kemudian menjadi Peguam Negara Amerika, dua kali. Kali kedua, pada dua ribu sembilan belas. Tahun Epstein ditangkap.
-Tapi seorang bekas guru Dalton, yang menulis sejarah sekolah itu, berkata ia tidak jelas. Menurut rekod sekolah, Epstein mula bertugas pada satu Julai sembilan belas tujuh puluh empat... sehari selepas kontrak Barr tamat.
-Ini pengajaran pertama kita. Dalam kisah Epstein, cerita yang paling kerap diulang... tidak semestinya yang paling tepat.
+Tahun sembilan belas tujuh puluh empat, di Manhattan.
+Di sekolah swasta Dalton, anak-anak orang paling kaya di Amerika belajar fizik dan matematik dengan seorang cikgu umur dua puluh satu tahun.
+Cikgu ni tak ada ijazah pun.
+Siapa yang ambil dia kerja? Banyak laporan sebut guru besar masa tu, Donald Barr. Dia ni ayah kepada William Barr, yang kemudian jadi Peguam Negara Amerika, dua kali. Kali kedua, pada dua ribu sembilan belas, tahun yang sama Epstein ditangkap.
+Tapi seorang bekas cikgu Dalton yang tulis sejarah sekolah tu kata perkara ni tak jelas. Ikut rekod sekolah, Epstein mula kerja pada satu Julai sembilan belas tujuh puluh empat, sehari selepas kontrak Barr tamat.
+Ini yang kita akan nampak berulang kali dalam kisah Epstein. Cerita yang paling kerap orang ulang, belum tentu yang paling tepat.
