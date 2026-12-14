@@ -1,6 +1,6 @@
 {
  "episode": "episodes/longform-epstein/ep1_b",
- "words": 286,
+ "words": 313,
  "voice_lookup": {
   "sample": [
    {
@@ -163,12 +163,12 @@
  ],
  "voice_wanted": "enzo",
  "post": {
-  "raw_s": 139.8,
-  "final_s": 138.7,
+  "raw_s": 128.8,
+  "final_s": 127.6,
   "tempo": 1.0
  },
  "status": "ok",
  "model": "gemini-3.8-flash-tts",
  "voice": "en-us-enzo",
- "bytes": 6718640
+ "bytes": 6191600
 }
