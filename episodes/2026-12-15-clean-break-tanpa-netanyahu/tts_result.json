@@ -1,6 +1,6 @@
 {
  "episode": "episodes/2026-12-15-clean-break-tanpa-netanyahu",
- "words": 369,
+ "words": 383,
  "voice_lookup": {
   "sample": [
    {
@@ -163,12 +163,12 @@
  ],
  "voice_wanted": "enzo",
  "post": {
-  "raw_s": 161.4,
-  "final_s": 161.0,
+  "raw_s": 177.5,
+  "final_s": 171.5,
   "tempo": 1.0
  },
  "status": "ok",
  "model": "gemini-3.8-flash-tts",
  "voice": "en-us-enzo",
- "bytes": 7757360
+ "bytes": 8529680
 }
