@@ -476,6 +476,12 @@
   "political": true,
   "book": true,
   "tiktok": "no-book cut, commercial OFF",
-  "category": "NEWS_POLITICS"
+  "category": "NEWS_POLITICS",
+  "scheduled": "2026-12-15T15:10:00+08:00",
+  "metricool_ids": {
+   "instagram+youtube": 468972403,
+   "tiktok": 468972469
+  },
+  "note": "3pm slot missed while the request waited; posted 15:10"
  }
 }
