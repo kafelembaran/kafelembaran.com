@@ -1,0 +1,481 @@
+{
+ "slug": "kafelembaran-clean-break-tanpa-netanyahu",
+ "date": "2026-12-15",
+ "style": "kopitiam",
+ "title": [
+  "Netanyahu keluar",
+  "Clean Break tamat?"
+ ],
+ "book": {
+  "title": "Palestin: Dari Sungai ke Segara",
+  "slip_lines": [
+   "Palestin",
+   "Dari Sungai ke Segara"
+  ],
+  "author": "Ayman Rashdan Wong",
+  "shopee": "https://s.shopee.com.my/2LZzXwbY6w"
+ },
+ "say_as": {
+  "Eisenkot": "Ai-zen-kot",
+  "Netanyahu": "Ne-tan-ya-hu",
+  "Clean Break": "Klin Brek",
+  "Smotrich": "Smot-rich",
+  "Dahiya": "Da-hi-ya",
+  "Ra'am": "Ra-am"
+ },
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Nak faham akar konflik ini? Baca Palestin: Dari Sungai ke Segara. Link kat bio.",
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "Israel ada PM baru",
+    "sub": "Khamis, 10 Disember 2026"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_knesset.jpg",
+    "label": "Bangunan Knesset, Baitulmaqdis (gambar hiasan)",
+    "credit": "Foto: Shlomo Spitzer, CC BY 2.5, Wikimedia Commons",
+    "dur": 5
+   },
+   "say": [
+    "Khamis lepas, Israel dapat Perdana Menteri baru."
+   ],
+   "source": "Times of Israel, 10 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "58 lawan 50",
+    "sub": "undi percaya Knesset"
+   },
+   "panel": {
+    "type": "hbars",
+    "title": "Undi percaya, 10 Dis 2026",
+    "rows": [
+     [
+      "Sokong",
+      58,
+      "accent",
+      "58"
+     ],
+     [
+      "Tolak",
+      50,
+      "red",
+      "50"
+     ],
+     [
+      "Berkecuali / tidak hadir",
+      12,
+      "fg",
+      "12"
+     ]
+    ],
+    "at": [
+     2.2,
+     3.0,
+     3.8
+    ]
+   },
+   "say": [
+    {
+     "say": "Gadi Eisenkot, bekas ketua tentera, menang undi parlimen lima puluh lapan lawan lima puluh.",
+     "show": "Gadi Eisenkot, bekas ketua tentera, menang undi parlimen *58 lawan 50*."
+    },
+    "Dia menang dengan bantuan parti Arab, Ra'am, yang sokong dari luar gabungan."
+   ],
+   "source": "Times of Israel; Al Jazeera, 10 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Netanyahu keluar",
+    "sub": "PM paling lama Israel"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "19",
+    "unit": "tahun",
+    "sub": "sebagai Perdana Menteri|dalam 30 tahun terakhir",
+    "at": 2.0
+   },
+   "say": [
+    "Benjamin Netanyahu pun keluar.",
+    {
+     "say": "Dalam tiga puluh tahun ni, dia pegang jawatan tu selama sembilan belas tahun.",
+     "show": "Dalam *30 tahun* ni, dia pegang jawatan tu selama *19 tahun*."
+    }
+   ],
+   "source": "Associated Press, 10 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Hari pertama",
+    "sub": "Jumaat, 11 Disember"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "10",
+    "unit": "terbunuh",
+    "sub": "rakyat Palestin di Gaza|sekurang-kurangnya, kata pegawai kesihatan",
+    "at": 4.5,
+    "color": "red"
+   },
+   "say": [
+    "Tapi keesokan harinya, hari pertama penuh Eisenkot jadi Perdana Menteri,",
+    {
+     "say": "serangan udara Israel bunuh sekurang-kurangnya sepuluh rakyat Palestin di Gaza.",
+     "show": "serangan udara Israel bunuh sekurang-kurangnya *10 rakyat Palestin* di Gaza."
+    }
+   ],
+   "source": "Reuters; AFP, 11 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Antara mangsa",
+    "sub": "Gaza, 11 Disember"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_mawasi.jpg",
+    "label": "Khemah pelarian, Al-Mawasi, Gaza (gambar arkib)",
+    "credit": "Foto: Ashraf Amra / UNRWA, CC BY-SA 3.0 IGO, Wikimedia Commons",
+    "dur": 16
+   },
+   "say": [
+    {
+     "say": "Antaranya, seorang budak perempuan enam tahun, dalam khemah pelarian,",
+     "show": "Antaranya, seorang budak perempuan *6 tahun*, dalam khemah pelarian,"
+    },
+    "dan seorang pemain bola keranjang kebangsaan Palestin.",
+    "Tentera Israel kata sasarannya anggota kumpulan bersenjata.",
+    "Semua ni berlaku, walaupun gencatan senjata masih berkuat kuasa."
+   ],
+   "source": "Reuters; AFP; Hospital Nasser, 11 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "A Clean Break",
+    "sub": "laporan tahun 1996"
+   },
+   "panel": {
+    "type": "quote",
+    "lines": [
+     "A Clean Break:",
+     "A New Strategy",
+     "!for Securing the Realm"
+    ],
+    "at": [
+     0.5,
+     1.2,
+     1.9
+    ],
+    "by": "IASPS, Julai 1996"
+   },
+   "say": [
+    "Pernah dengar laporan Clean Break?",
+    {
+     "say": "Tahun sembilan puluh enam, masa Netanyahu baru jadi Perdana Menteri kali pertama, sekumpulan pakar Amerika tulis satu laporan untuk dia.",
+     "show": "Tahun *1996*, masa Netanyahu baru jadi Perdana Menteri kali pertama, sekumpulan pakar Amerika tulis satu laporan untuk dia."
+    },
+    "Tajuknya, A Clean Break."
+   ],
+   "source": "A Clean Break, IASPS (1996)"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Idea utama",
+    "sub": "putus dengan Oslo"
+   },
+   "panel": {
+    "type": "versus",
+    "left": {
+     "text": "Tanah untuk|keamanan",
+     "note": "Oslo, 1993"
+    },
+    "right": {
+     "text": "Keamanan untuk|keamanan",
+     "note": "Clean Break, 1996"
+    }
+   },
+   "say": [
+    "Idea utamanya senang.",
+    "Lupakan formula tanah untuk keamanan.",
+    "Ganti dengan keamanan untuk keamanan.",
+    "Maknanya, Israel tak perlu serahkan tanah."
+   ],
+   "source": "A Clean Break, IASPS (1996)"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "Netanyahu dah tiada",
+    "sub": "jadi..."
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Clean Break",
+     "tamat?"
+    ],
+    "size": 90
+   },
+   "say": [
+    "Sekarang, orang yang laporan tu ditulis untuk dia dah tak ada kat kerusi tu.",
+    "Jadi, Clean Break pun tamat ke?"
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Yang berubah",
+    "sub": "perjanjian gabungan"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_settlement.jpg",
+    "label": "Penempatan Ma'ale Adumim, Tebing Barat (gambar hiasan)",
+    "credit": "Foto: B1408, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 10
+   },
+   "say": [
+    "Ada yang memang berubah.",
+    "Ikut perjanjian gabungan dia, pentadbiran penempatan yang ditubuhkan oleh menteri sayap kanan, Bezalel Smotrich, akan dibubarkan dalam masa sebulan."
+   ],
+   "source": "Ynetnews, perjanjian gabungan, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Tebing Barat",
+    "sub": "janji kerajaan baru"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_westbank.jpg",
+    "label": "Tebing Barat, dekat Ramallah (gambar arkib)",
+    "credit": "Foto: W. Hagens, domain awam, Wikimedia Commons",
+    "dur": 10
+   },
+   "say": [
+    "Dia juga janji nak tangani keganasan peneroka di Tebing Barat.",
+    "Tekanan ekonomi ke atas Pihak Berkuasa Palestin pula diganti dengan dasar untuk jaga kestabilan kewangannya."
+   ],
+   "source": "Times of Israel; Ynetnews, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "Tapi...",
+    "sub": "yang tak berubah"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Yang tak",
+     "berubah"
+    ],
+    "size": 90
+   },
+   "say": [
+    {
+     "say": "Hirup kopi dulu...",
+     "sfx_after": "ahh_A"
+    },
+    "Tapi ada juga yang tak berubah."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Negara Palestin?",
+    "sub": "pendirian Eisenkot"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Pendirian Eisenkot",
+    "items": [
+     [
+      "Negara Palestin",
+      "off",
+      0.6,
+      "ditolak"
+     ],
+     [
+      "Autonomi terhad",
+      "on",
+      3.0
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Eisenkot tolak negara Palestin.",
+    "Paling jauh, dia pernah sebut pemerintahan sendiri Palestin yang terhad, di bawah kawalan keselamatan Israel."
+   ],
+   "source": "TRT World; EUobserver, 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Dasar kerajaan",
+    "sub": "bukan negara dua bangsa"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_jordan.jpg",
+    "label": "Sungai Jordan (gambar hiasan)",
+    "credit": "Foto: deror_avi, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 8
+   },
+   "say": [
+    "Dasar kerajaannya cuma kata nak elak satu negara dua bangsa, antara Sungai Jordan dan Laut Mediterranean."
+   ],
+   "source": "Axios, 10 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Hamas",
+    "sub": "janji kempen"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "18",
+    "unit": "bulan",
+    "sub": "janji hapuskan Hamas|janji kempen, tiada dalam dasar rasmi",
+    "at": 2.5
+   },
+   "say": [
+    {
+     "say": "Masa kempen, dia janji nak hapuskan Hamas dalam lapan belas bulan.",
+     "show": "Masa kempen, dia janji nak hapuskan Hamas dalam *18 bulan*."
+    }
+   ],
+   "source": "Times of Israel; Jerusalem Post, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Doktrin Dahiya",
+    "sub": "diterangkan Eisenkot, 2008"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_dahieh.jpg",
+    "label": "Dahiyeh, Beirut (gambar arkib)",
+    "credit": "Foto: Magne Hagesæter, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Dan Eisenkot inilah yang terangkan doktrin Dahiya,",
+    "strategi guna kekuatan besar ke atas kawasan yang dianggap pangkalan musuh."
+   ],
+   "source": "Yedioth Ahronoth (2008); TRT World"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "Jadi, mana satu?",
+    "sub": "dua pandangan"
+   },
+   "panel": {
+    "type": "versus",
+    "left": {
+     "text": "Penyokong:|perubahan besar"
+    },
+    "right": {
+     "text": "Pengkritik:|tukar muka saja"
+    }
+   },
+   "say": [
+    "Jadi, mana satu?",
+    "Penyokongnya kata, ini perubahan paling besar dalam beberapa tahun.",
+    "Pengkritik pula kata, yang bertukar cuma mukanya."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pilihan raya Oktober",
+    "sub": "negara Palestin?"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "0",
+    "unit": "calon utama",
+    "sub": "yang sokong negara Palestin|pilihan raya Israel, Okt 2026",
+    "at": 2.5,
+    "color": "red"
+   },
+   "say": [
+    "Malah dalam pilihan raya Oktober lepas, tiada calon utama Israel yang sokong negara Palestin."
+   ],
+   "source": "EUobserver, 2026"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "Clean Break",
+    "sub": "tanpa Netanyahu"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Tak ada tanah",
+     "untuk keamanan"
+    ],
+    "size": 80
+   },
+   "say": [
+    "Kalau macam tu, Clean Break dah tak perlukan Netanyahu.",
+    "Idea tak ada tanah untuk keamanan, dah jadi pendirian ramai di Israel."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan untuk anda",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Tukar PM,",
+     "ubah nasib Palestin?"
+    ],
+    "size": 76
+   },
+   "say": [
+    "Soalan untuk anda.",
+    "Tukar Perdana Menteri, boleh ubah nasib Palestin ke?",
+    "Tulis di komen."
+   ]
+  }
+ ],
+ "sources": [
+  "https://www.timesofisrael.com/gadi-eisenkot-sworn-in-as-israels-15th-prime-minister-ending-netanyahu-era/",
+  "https://www.adn.com/nation-world/2026/12/10/eisenkot-topples-netanyahu-to-become-israels-new-prime-minister/",
+  "https://www.al-monitor.com/originals/2026/12/palestinian-basketball-player-among-10-killed-israeli-strikes-gaza",
+  "https://www.ucanews.com/news/israeli-strikes-kill-10-in-gaza-emergency-workers/116670",
+  "https://www.ynetnews.com/article/h12wl0vl7g",
+  "https://axios.com/2026/12/10/eisenkot-israel-foreign-national-security-shifts",
+  "https://trtworld.com/article/b16f5524dd2c",
+  "https://jpost.com/israel-news/defense-news/article-917811",
+  "https://euobserver.com/233860/no-candidate-in-israeli-election-backs-a-palestinian-state-the-eus-answer-is-more-reforms-not-pressure/"
+ ],
+ "post": {
+  "political": true,
+  "book": true,
+  "tiktok": "no-book cut, commercial OFF",
+  "category": "NEWS_POLITICS"
+ }
+}
