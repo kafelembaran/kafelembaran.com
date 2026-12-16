@@ -35,6 +35,8 @@ S_PL = "Reuters (3 Feb 2026); Pejabat Perdana Menteri Poland"
 S_KR = "Reuters, 5 Feb 2026"
 S_REV = "The New York Times (Jul 2019); Forbes (2019)"
 S_BOOK = "Buku alamat Epstein, didedahkan Gawker (Jan 2015)"
+S_WARD = "The Daily Beast (Vicky Ward, Jul 2019), memetik satu sumber tanpa nama"
+S_ACO25 = "Transkrip temu bual Acosta, Jawatankuasa Pengawasan Dewan AS (Sep 2025)"
 S_OPR = "Laporan OPR Jabatan Kehakiman AS (Nov 2020), nota kaki hlm. 169"
 
 I = [
@@ -97,7 +99,13 @@ I = [
     T(3, "Di Poland", "3 Feb 2026:", "Poland tubuh pasukan khas.", "", "Kaitan dengan perisikan Rusia?", word="pasukan", src=S_PL),
     PH(3, "Kremlin tolak", "KREMLIN", "Kremlin, Moscow", "KREMLIN_CREDIT", src=S_KR),
     T(3, "Pendakwa raya yang", "Pejabat Peguam AS, Florida, 2007:", "perjanjian tanpa pendakwaan.", src=S_OPR),
-    Q(3, "Pendakwa raya yang", "Aset perisikan? \"The answer is no.\"", "Pendakwa raya kes Epstein, kepada penyiasat DOJ", word="ditanya", src=S_OPR),
+    PE(3, "Pendakwa raya yang", "Alex Acosta", ["Peguam AS, Florida Selatan, 2007", "Setiausaha Buruh Trump, 2017-2019"],
+       tag="Tidak pernah didakwa. Menafikan Epstein aset perisikan.", highlight="Pendakwa raya di sebalik perjanjian ringan", word="Acosta,", src=S_OPR),
+    Q(3, "Pada dua ribu sembilan belas", "\"I was told Epstein 'belonged to intelligence' and to leave it alone.\"",
+      "Didakwa diucapkan Acosta, menurut satu sumber tanpa nama", word="kononnya", src=S_WARD),
+    TT(3, "Tapi cerita ni", "Satu sumber tanpa nama.", "Tidak pernah disahkan.", 90, src=S_WARD),
+    Q(3, "Acosta sendiri", "Aset perisikan? \"The answer is no.\"", "Alex Acosta, kepada penyiasat DOJ (OPR, 2020)", src=S_OPR),
+    T(3, "Di depan penyiasat", "Sep 2025, Jawatankuasa Pengawasan Dewan:", "tiada agensi perisikan pernah", "hubungi pejabatnya pasal Epstein.", src=S_ACO25),
     TT(3, "Yang mahkamah sahkan", "Disahkan mahkamah:", "pesalah seks (Florida, 2008)", 100, src=S_PLEA),
     PH(3, "Yang lain, kita", "keep_shelves.jpg", "Fail arkib (gambar hiasan)", WC("Smallison", "CC BY-SA 4.0"), src=S_DOJ),
     # 4: the real question

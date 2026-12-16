@@ -489,11 +489,55 @@
   {
    "part": 3,
    "at": "Pendakwa raya yang",
+   "card": "person",
+   "name": "Alex Acosta",
+   "role": [
+    "Peguam AS, Florida Selatan, 2007",
+    "Setiausaha Buruh Trump, 2017-2019"
+   ],
+   "tag": "Tidak pernah didakwa. Menafikan Epstein aset perisikan.",
+   "gender": "m",
+   "highlight": "Pendakwa raya di sebalik perjanjian ringan",
+   "menace": false,
+   "src": "Laporan OPR Jabatan Kehakiman AS (Nov 2020), nota kaki hlm. 169",
+   "word": "Acosta,"
+  },
+  {
+   "part": 3,
+   "at": "Pada dua ribu sembilan belas",
+   "card": "quote",
+   "text": "\"I was told Epstein 'belonged to intelligence' and to leave it alone.\"",
+   "who": "Didakwa diucapkan Acosta, menurut satu sumber tanpa nama",
+   "src": "The Daily Beast (Vicky Ward, Jul 2019), memetik satu sumber tanpa nama",
+   "word": "kononnya"
+  },
+  {
+   "part": 3,
+   "at": "Tapi cerita ni",
+   "card": "title",
+   "text": "Satu sumber tanpa nama.",
+   "sub": "Tidak pernah disahkan.",
+   "size": 90,
+   "src": "The Daily Beast (Vicky Ward, Jul 2019), memetik satu sumber tanpa nama"
+  },
+  {
+   "part": 3,
+   "at": "Acosta sendiri",
    "card": "quote",
    "text": "Aset perisikan? \"The answer is no.\"",
-   "who": "Pendakwa raya kes Epstein, kepada penyiasat DOJ",
-   "src": "Laporan OPR Jabatan Kehakiman AS (Nov 2020), nota kaki hlm. 169",
-   "word": "ditanya"
+   "who": "Alex Acosta, kepada penyiasat DOJ (OPR, 2020)",
+   "src": "Laporan OPR Jabatan Kehakiman AS (Nov 2020), nota kaki hlm. 169"
+  },
+  {
+   "part": 3,
+   "at": "Di depan penyiasat",
+   "card": "type",
+   "lines": [
+    "Sep 2025, Jawatankuasa Pengawasan Dewan:",
+    "tiada agensi perisikan pernah",
+    "hubungi pejabatnya pasal Epstein."
+   ],
+   "src": "Transkrip temu bual Acosta, Jawatankuasa Pengawasan Dewan AS (Sep 2025)"
   },
   {
    "part": 3,
@@ -1825,6 +1869,49 @@
    "who": "Leslie Wexner, 18 Feb 2026",
    "src": "Kenyataan Wexner kepada Jawatankuasa Pengawasan Dewan, 18 Feb 2026",
    "word": "ditipu"
+  },
+  {
+   "part": 18,
+   "at": "Dalam deposisi hampir",
+   "card": "type",
+   "lines": [
+    "18 Feb 2026:",
+    "deposisi hampir 5 jam."
+   ],
+   "src": "The Hill; The Daily Beast (20 Feb 2026); video deposisi Jawatankuasa Pengawasan Dewan"
+  },
+  {
+   "part": 18,
+   "at": "Peguamnya, Michael",
+   "card": "person",
+   "name": "Michael Levy",
+   "role": [
+    "Peguam Leslie Wexner"
+   ],
+   "highlight": "Bisikan yang tertangkap mikrofon",
+   "tag": "",
+   "gender": "m",
+   "menace": false,
+   "src": "The Hill; The Daily Beast (20 Feb 2026); video deposisi Jawatankuasa Pengawasan Dewan",
+   "word": "Michael"
+  },
+  {
+   "part": 18,
+   "at": "Peguamnya, Michael",
+   "card": "quote",
+   "text": "\"I will f--- kill you if you answer another question with more than five words.\"",
+   "who": "Michael Levy kepada Wexner, dalam nada gurau",
+   "src": "The Hill; The Daily Beast (20 Feb 2026); video deposisi Jawatankuasa Pengawasan Dewan",
+   "word": "saya"
+  },
+  {
+   "part": 18,
+   "at": "Dua-dua ketawa",
+   "card": "title",
+   "text": "Dua-dua ketawa.",
+   "sub": "Wexner: \"OK.\"",
+   "size": 90,
+   "src": "The Hill; The Daily Beast (20 Feb 2026); video deposisi Jawatankuasa Pengawasan Dewan"
   },
   {
    "part": 19,

@@ -65,6 +65,7 @@ S_JET = "Bloomberg (2019)"
 S_FEES = "Bloomberg (2019), akaun diperoleh The New York Times"
 S_CALL = "Nota tulisan tangan DOJ, Ogos 2007 (fail DOJ); ABC News (Feb 2026)"
 S_MEMO = "Memo pendakwa raya 2019 (fail DOJ), dipetik ABC News & CNN (Feb 2026)"
+S_HOT = "The Hill; The Daily Beast (20 Feb 2026); video deposisi Jawatankuasa Pengawasan Dewan"
 S_DEPO = "Kenyataan Wexner kepada Jawatankuasa Pengawasan Dewan, 18 Feb 2026"
 S_PB = "The New York Times (2026); Polis Palm Beach"
 
@@ -194,6 +195,11 @@ B = [
     T(18, "Menjelang Januari", "Jan 2008:", "US$100 juta dipulangkan.", src=S_MEMO),
     PH(18, "Pada dua ribu dua puluh enam, depan", "keep_capitol.jpg", "Kongres Amerika (gambar hiasan)", WC("Diego Delso", "CC BY-SA 3.0"), src=S_DEPO),
     Q(18, "Pada dua ribu dua puluh enam, depan", "\"...duped by a world-class con man.\"", "Leslie Wexner, 18 Feb 2026", word="ditipu", src=S_DEPO),
+    T(18, "Dalam deposisi hampir", "18 Feb 2026:", "deposisi hampir 5 jam.", src=S_HOT),
+    PE(18, "Peguamnya, Michael", "Michael Levy", ["Peguam Leslie Wexner"], highlight="Bisikan yang tertangkap mikrofon", word="Michael", src=S_HOT),
+    Q(18, "Peguamnya, Michael", "\"I will f--- kill you if you answer another question with more than five words.\"",
+      "Michael Levy kepada Wexner, dalam nada gurau", word="saya", src=S_HOT),
+    TT(18, "Dua-dua ketawa", "Dua-dua ketawa.", "Wexner: \"OK.\"", 90, src=S_HOT),
     # 19 ending
     TT(19, "Jadi, siapa Jeffrey", "Siapakah Jeffrey Epstein?", "", 100),
     TT(19, "Yang kita jumpa", "Seorang lelaki yang menipu...", "...dan terus dimaafkan.", 90),
