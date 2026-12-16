@@ -1,0 +1,471 @@
+{
+ "slug": "kafelembaran-g20-padang-golf",
+ "date": "2026-12-16",
+ "style": "kopitiam",
+ "title": [
+  "G20 di padang",
+  "golf Trump"
+ ],
+ "book": {
+  "title": "ADIKUASA",
+  "author": "Ayman Rashdan Wong",
+  "shopee": ""
+ },
+ "say_as": {
+  "Doral": "Do-ral",
+  "Xi Jinping": "Shi Jin-ping",
+  "G20": "G dua puluh"
+ },
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Nak faham macam mana kuasa besar main catur dunia? Baca ADIKUASA, oleh Ayman Rashdan Wong. Link kat bio.",
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "G20 2026",
+    "sub": "14-15 Disember, Miami"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_doral.jpg",
+    "label": "Trump National Doral, Miami (gambar hiasan)",
+    "credit": "Foto: Albert Boneta, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 10
+   },
+   "say": [
+    "Minggu ni, pemimpin dunia berkumpul untuk sidang kemuncak G20.",
+    "Tapi tempatnya bukan dewan persidangan biasa.",
+    "Ia di resort golf milik Donald Trump sendiri, Trump National Doral, di Miami."
+   ],
+   "source": "CBS News; Chicago Council, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "big",
+    "text": "G20",
+    "sub": "tuan rumah bergilir"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Ekonomi terbesar",
+     "dunia"
+    ],
+    "size": 80
+   },
+   "say": [
+    "G20 ni kumpulan ekonomi terbesar dunia.",
+    "Setiap tahun, tuan rumahnya bertukar.",
+    "Tahun ni, giliran Amerika.",
+    "Dan kali ni, lain sikit."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Afrika Selatan",
+    "sub": "ahli pengasas"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_union.jpg",
+    "label": "Union Buildings, Pretoria, Afrika Selatan (gambar hiasan)",
+    "credit": "Foto: Jcgill1000, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 5
+   },
+   "say": [
+    "Afrika Selatan, salah satu ahli pengasas, langsung tak dijemput."
+   ],
+   "source": "Chicago Council on Global Affairs, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Senarai tetamu",
+    "sub": "pilihan tuan rumah"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Senarai tetamu Doral",
+    "items": [
+     [
+      "Afrika Selatan",
+      "off",
+      0.3,
+      "tak dijemput"
+     ],
+     [
+      "Zelensky",
+      "off",
+      0.9,
+      "tak dijemput"
+     ],
+     [
+      "Putin",
+      "on",
+      3.2,
+      "melalui video"
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Presiden Ukraine, Zelensky, pun tak dijemput.",
+    "Tapi Vladimir Putin dapat bercakap, melalui video dari Rusia."
+   ],
+   "source": "CBS News, 14 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Hari pertama",
+    "sub": "14 Disember"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "36",
+    "unit": "ucapan",
+    "sub": "dalam satu sesi|\"mungkin satu rekod\" - Trump",
+    "at": 2.0
+   },
+   "say": [
+    {
+     "say": "Hari pertama, ada tiga puluh enam ucapan.",
+     "show": "Hari pertama, ada *36 ucapan*."
+    },
+    "Trump kata, mungkin satu rekod."
+   ],
+   "source": "Seoul Economic Daily, 16 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Hari kedua",
+    "sub": "sesi tenaga dan AI"
+   },
+   "panel": {
+    "type": "quote",
+    "lines": [
+     "\"Some of you may",
+     "!not get to speak at all.\""
+    ],
+    "at": [
+     1.0,
+     1.8
+    ],
+    "by": "Donald Trump, 15 Dis 2026"
+   },
+   "say": [
+    "Hari kedua, Trump tukar cara.",
+    "Dia kata terus terang, ada yang mungkin langsung tak dapat bercakap.",
+    "Dan memang betul."
+   ],
+   "source": "Seoul Economic Daily, 16 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "8 negara",
+    "sub": "tak sempat bercakap"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Antara yang tak sempat",
+    "items": [
+     [
+      "Korea Selatan",
+      "off",
+      2.5
+     ],
+     [
+      "Indonesia",
+      "off",
+      4.0
+     ],
+     [
+      "Vietnam",
+      "off",
+      4.6
+     ],
+     [
+      "UAE",
+      "off",
+      5.0
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Dia tamatkan sesi awal,",
+    {
+     "say": "dan lapan negara tak sempat bercakap, termasuk Korea Selatan, dan jiran kita, Indonesia.",
+     "show": "dan *8 negara* tak sempat bercakap, termasuk Korea Selatan, dan jiran kita, Indonesia."
+    }
+   ],
+   "source": "Seoul Economic Daily, 16 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Klip tular",
+    "sub": "Xi Jinping keluar bilik"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_greathall.jpg",
+    "label": "Dewan Besar Rakyat, Beijing (gambar hiasan)",
+    "credit": "Foto: Philip Nalangan, CC BY 4.0, Wikimedia Commons",
+    "dur": 12
+   },
+   "say": [
+    "Lepas tu, satu klip tular.",
+    "Presiden China, Xi Jinping, bangun dan keluar dari bilik mesyuarat.",
+    "Kenapa?",
+    "Tak ada sumber yang sahkan.",
+    "Mungkin protes, mungkin sekadar rehat."
+   ],
+   "source": "Klip video sidang G20; sebab tidak disahkan"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Deklarasi Doral",
+    "sub": "15 Disember 2026"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Isi deklarasi",
+    "items": [
+     [
+      "Ekonomi",
+      "on",
+      4.2
+     ],
+     [
+      "Tenaga",
+      "on",
+      4.7
+     ],
+     [
+      "Perdagangan",
+      "on",
+      5.2
+     ],
+     [
+      "Kecerdasan buatan",
+      "on",
+      5.7
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    {
+     "say": "Hirup kopi dulu...",
+     "sfx_after": "ahh_A"
+    },
+    "Hujungnya, Trump umumkan Deklarasi Doral.",
+    "Isinya pasal pertumbuhan ekonomi, tenaga, perdagangan dan kecerdasan buatan."
+   ],
+   "source": "CBS News; MS NOW, 15 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Yang tiada",
+    "sub": "dalam deklarasi"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Tak disebut",
+    "items": [
+     [
+      "Perang Ukraine",
+      "off",
+      1.6
+     ],
+     [
+      "Perang Iran",
+      "off",
+      3.0
+     ],
+     [
+      "Perubahan iklim",
+      "off",
+      4.3
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Tapi tengok apa yang tak ada.",
+    "Tak sebut perang di Ukraine.",
+    "Tak sebut perang Iran.",
+    "Tak sebut perubahan iklim."
+   ],
+   "source": "Teks Deklarasi Doral; laporan media, 15 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Brazil tolak",
+    "sub": "satu-satunya"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_planalto.jpg",
+    "label": "Palácio do Planalto, Brasília (gambar hiasan)",
+    "credit": "Foto: Eduardo Coutinho, CC BY-SA 2.0, Wikimedia Commons",
+    "dur": 8
+   },
+   "say": [
+    "Semua negara yang dijemput tandatangan, kecuali satu.",
+    "Brazil tolak, sebab isu iklim tak disebut langsung."
+   ],
+   "source": "JBizNews; Pollar News, 15 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kyiv",
+    "sub": "masa sidang hampir tamat"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_kyiv.jpg",
+    "label": "Kyiv (gambar hiasan)",
+    "credit": "Foto: Norbert Aepli, CC BY 3.0, Wikimedia Commons",
+    "dur": 6
+   },
+   "say": [
+    "Masa sidang hampir tamat, Rusia serang Kyiv.",
+    {
+     "say": "Tujuh orang terbunuh.",
+     "show": "*7 orang* terbunuh."
+    }
+   ],
+   "source": "Unbiased Headlines (memetik CNN, NBC), 15 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kata Trump",
+    "sub": "di akhir sidang"
+   },
+   "panel": {
+    "type": "quote",
+    "lines": [
+     "\"A historically",
+     "!successful week.\""
+    ],
+    "at": [
+     0.5,
+     1.3
+    ],
+    "by": "Donald Trump, 15 Dis 2026"
+   },
+   "say": [
+    "Trump pula kata, ini minggu yang berjaya, dalam sejarah."
+   ],
+   "source": "Unbiased Headlines (memetik The Hill, NBC), 15 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Makan malam",
+    "sub": "Trump dan Xi"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_doralgolf.jpg",
+    "label": "Padang golf Doral (gambar arkib, 2010)",
+    "credit": "Foto: Cfmyers, CC0, Wikimedia Commons",
+    "dur": 5
+   },
+   "say": [
+    "Habis saja sidang, Trump ada makan malam khas dengan Xi."
+   ],
+   "source": "Rumah Putih, 12 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "10 Januari",
+    "sub": "gencatan perang dagang"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Gencatan dagang",
+     "tamat 10 Januari"
+    ],
+    "size": 76
+   },
+   "say": [
+    {
+     "say": "Topik utama, gencatan perang dagang Amerika dan China, yang tamat sepuluh Januari ni.",
+     "show": "Topik utama, gencatan perang dagang Amerika dan China, yang tamat *10 Januari* ni."
+    },
+    "Trump dah kata, gencatan tu akan disambung."
+   ],
+   "source": "Reuters, 15 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Malaysia?",
+    "sub": "bukan ahli G20"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_ptp.jpg",
+    "label": "Pelabuhan Tanjung Pelepas, Johor (gambar hiasan)",
+    "credit": "Foto: Chareinity, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 10
+   },
+   "say": [
+    "Kenapa kita patut ambil tahu?",
+    "Malaysia bukan ahli G20.",
+    "Tapi kalau perang dagang dua kuasa besar ni meletus semula, eksport kita boleh terkena tempiasnya."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan untuk anda",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Pentas semua negara,",
+     "atau majlis tuan rumah?"
+    ],
+    "size": 70
+   },
+   "say": [
+    "Jadi, G20 masih pentas semua negara?",
+    "Atau dah jadi majlis tuan rumah?",
+    "Tulis di komen."
+   ]
+  }
+ ],
+ "sources": [
+  "https://en.sedaily.com/politics/2026/12/16/trump-abruptly-ends-g20-session-leaving-lee-and-seven",
+  "https://www.cbsnews.com/miami/live-updates/g20-summit-miami-doral-2026-live-updates-road-closures/",
+  "https://unbiasedheadlines.com/article/g20-closes-at-doral-with-a-declaration-that-omits-ukraine-as-russia-strikes-kyiv",
+  "https://pollar.news/en/event/g20-miami-trump-hails-summit",
+  "https://jbiznews.com/g20-leaders-issue-doral-declaration-closing-miami-summit-brazil-withholds-backing/",
+  "https://globalaffairs.org/commentary/analysis/g20-leaders-are-headed-miami-what-expect-2026-summit",
+  "https://www.investing.com/news/commodities-news/us-trade-chief-eyes-shortterm-china-truce-extension-ahead-of-trumpxi-dinner-5088340",
+  "https://www.archyde.com/trump-to-host-xi-for-g20-dinner-as-leaders-seek-to-extend-trade-truce/"
+ ],
+ "post": {
+  "political": true,
+  "book": true,
+  "tiktok": "no-book cut, commercial OFF",
+  "category": "NEWS_POLITICS"
+ }
+}
