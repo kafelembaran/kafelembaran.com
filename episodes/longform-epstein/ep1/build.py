@@ -218,5 +218,43 @@ E = {"slug": "fail-arkib-epstein-episod-1", "title": "Siapakah Jeffrey Epstein? 
      "youtube_title": "Siapakah Jeffrey Epstein? Pemangsa, Pengintip atau Aset Negara? | Fail Arkib Ep. 1",
      "shots": I["shots"] + B, "sources": {},
      "end": {"card": "title", "text": "Seterusnya", "sub": "Episod 2: Palm Beach", "size": 110}}
+E["year_ticks"] = [1953, 1969, 1974, 1976, 1981, 1987, 1991, 2005, 2008, 2017, 2026]
+Y = lambda part, at, year, word=None: dict(part=part, at=at, year=year, **({"word": word} if word else {}))
+E["years"] = [
+    Y(0, "Awal tahun", 2017),
+    Y(1, "Dan masa kain", 2008, word="disabitkan"),
+    Y(2, "Macam mana", 2026),
+    Y(3, "Dalam fail tu, seorang", 2020),
+    Y(3, "Bekas ketua", 2026),
+    Y(3, "Ada satu lagi cerita", 2007),
+    Y(3, "Pada dua ribu sembilan belas", 2019),
+    Y(3, "Di depan penyiasat", 2025),
+    Y(3, "Yang mahkamah sahkan", 2008),
+    Y(4, "Untuk faham", 1953),
+    Y(5, "FAIL ARKIB", None),
+    Y(7, "Brooklyn, New York", 1953),
+    Y(7, "Dia lompat", 1969),
+    Y(8, "Kemudian dia ke", 1971),
+    Y(8, "Satu benda", 1975, word="Pada"),
+    Y(9, "Tahun sembilan belas tujuh", 1974),
+    Y(10, "Awal tahun sembilan belas", 1976),
+    Y(12, "Pada sembilan belas lapan puluh, dia", 1980),
+    Y(12, "Sebelas Mac", 1981),
+    Y(14, "Sembilan belas lapan puluh tujuh", 1987),
+    Y(14, "Enam tahun kemudian", 1993),
+    Y(14, "Washington Post melaporkan", 1994),
+    Y(14, "Bertahun-tahun kemudian", 2018),
+    Y(15, "Sekitar pertengahan", 1986),
+    Y(16, "Julai sembilan belas", 1991),
+    Y(17, "Ada sebuah rumah", 1989),
+    Y(17, "Pada dua ribu sebelas, rumah", 2011),
+    Y(17, "Ada sebuah Boeing", 1991),
+    Y(17, "Dari dua ribu tiga", 2003),
+    Y(18, "Ogos dua ribu tujuh", 2007),
+    Y(18, "Menjelang Januari", 2008),
+    Y(18, "Pada dua ribu dua puluh enam, depan", 2026),
+    Y(19, "Jadi, siapa Jeffrey", None),
+    Y(19, "Sampailah dua ribu lima", 2005),
+]
 json.dump(E, open(EP + "episode.json", "w"), ensure_ascii=False, indent=1)
 print(len(E["shots"]), "shots")

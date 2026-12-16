@@ -496,6 +496,19 @@ def build(ep_dir, stills=False, span=None):
             if hit is None: sys.exit("word anchor not found: %s / %s" % (sh["at"], sh["word"]))
             t0 = hit[1] - 0.12
         shots.append(dict(sh, t0=t0))
+    # running year bar: {"part", "at", "word"?, "year"} entries; year None hides the bar
+    yrs = []
+    for y in E.get("years", []):
+        r = next((r for r in rows if r["part"] == y["part"] and r["text"].startswith(y["at"])), None)
+        if r is None: sys.exit("year anchor not found: %s / %s" % (y["part"], y["at"]))
+        t0 = r["t0"]
+        if y.get("word"):
+            WW = json.load(open(os.path.join(ep_dir, "words.json"))); key = norm(y["word"]).replace(" ", "")
+            hit = next((w for w in WW if r["t0"] - 0.2 <= w[1] < r["t1"] + 0.6 and norm(w[0]).replace(" ", "").startswith(key)), None)
+            if hit is None: sys.exit("year word not found: %s / %s" % (y["at"], y["word"]))
+            t0 = hit[1]
+        yrs.append((t0, y["year"]))
+    yrs.sort()
     shots.append(dict(E["end"], t0=vend + 0.6))
     shots.sort(key=lambda s: s["t0"])
     for k, s in enumerate(shots): s["t1"] = shots[k + 1]["t0"] if k + 1 < len(shots) else total
@@ -539,15 +552,51 @@ def build(ep_dir, stills=False, span=None):
                 fr[:] = (fr * 0.45).astype(np.uint8)
                 blend(fr, s["ot"], (W - s["ot"].width) / 2, H / 2 - s["ot"].height / 2 - 60, min(1, max(0, (age - 0.6) / 1.2)))
             if s["lab"]:
-                y1 = 50 + s["lab"].height
-                fr[40:y1, 40:80 + s["lab"].width] = (fr[40:y1, 40:80 + s["lab"].width] * 0.4).astype(np.uint8)
-                blend(fr, s["lab"], 60, 45, min(1, age / 0.8))
+                LY = 92 if E.get("year_ticks") else 40
+                y1 = LY + 10 + s["lab"].height
+                fr[LY:y1, 40:80 + s["lab"].width] = (fr[LY:y1, 40:80 + s["lab"].width] * 0.4).astype(np.uint8)
+                blend(fr, s["lab"], 60, LY + 5, min(1, age / 0.8))
             fr[H - 66:H] = (fr[H - 66:H] * 0.5).astype(np.uint8)
             if s["cred"]: blend(fr, s["cred"], W - s["cred"].width - 40, H - 52)
         else:
             fr = np.zeros((H, W, 3), np.uint8); s["obj"].draw(fr, age)
             if s.get("photo_end"): pass
         return fr
+
+    TICKS = E.get("year_ticks", [])
+    BX0, BX1, BY = 230, 1690, 30
+    tick_x = {yv: BX0 + (BX1 - BX0) * i / max(1, len(TICKS) - 1) for i, yv in enumerate(TICKS)}
+    fty = font(F_SANS, 19); ftc = font(F_SANS, 26, 700)
+    tick_im = {yv: rgba_text_block([str(yv)], fty, (170, 165, 150, 255), align="center") for yv in TICKS}
+    def year_x(yv):
+        if yv <= TICKS[0]: return tick_x[TICKS[0]]
+        if yv >= TICKS[-1]: return tick_x[TICKS[-1]]
+        for a, b in zip(TICKS, TICKS[1:]):
+            if a <= yv <= b: return tick_x[a] + (tick_x[b] - tick_x[a]) * (yv - a) / max(1, b - a)
+    cur_im = {}
+    def draw_bar(fr, t):
+        if not TICKS or not yrs or t >= vend: return
+        past = [(t0, yv) for t0, yv in yrs if t0 <= t]
+        if not past or past[-1][1] is None: return
+        t0, yv = past[-1]
+        prev = next((p for p in reversed(past[:-1]) if p[1] is not None), None)
+        x_new = year_x(yv)
+        if prev is not None and t - t0 < 0.9:
+            u = (t - t0) / 0.9; u = u * u * (3 - 2 * u)
+            x = year_x(prev[1]) + (x_new - year_x(prev[1])) * u
+        else: x = x_new
+        fade = 1.0
+        if prev is None or (past[-2][1] is None if len(past) > 1 else True): fade = min(1, (t - t0) / 0.6)
+        fr[0:78] = (fr[0:78] * (1 - 0.55 * fade)).astype(np.uint8)
+        cv2.line(fr, (BX0, BY), (BX1, BY), (95, 95, 100), 2, cv2.LINE_AA)
+        for tv, tx in tick_x.items():
+            cv2.line(fr, (int(tx), BY - 6), (int(tx), BY + 6), (120, 120, 125), 2, cv2.LINE_AA)
+            if abs(tx - x) > 62: blend(fr, tick_im[tv], tx - tick_im[tv].width / 2, BY + 12, 0.85 * fade)
+        cv2.line(fr, (BX0, BY), (int(x), BY), (60, 60, 200), 3, cv2.LINE_AA)
+        cv2.circle(fr, (int(x), BY), 13, (40, 40, 120), -1, cv2.LINE_AA)
+        cv2.circle(fr, (int(x), BY), 8, (70, 70, 235), -1, cv2.LINE_AA)
+        if yv not in cur_im: cur_im[yv] = rgba_text_block([str(yv)], ftc, (245, 110, 100, 255), align="center", shadow=True)
+        im = cur_im[yv]; blend(fr, im, x - im.width / 2, BY + 10, fade)
 
     def frame_at(t):
         cur = [s for s in shots if s["t0"] <= t < s["t1"]]
@@ -571,6 +620,7 @@ def build(ep_dir, stills=False, span=None):
                 x, y = int((W - im.width) / 2), int(H - 200 - (im.height - 60))
                 fr[y + 4:y + im.height - 2, max(0, x - 20):min(W, x + im.width + 20)] = (fr[y + 4:y + im.height - 2, max(0, x - 20):min(W, x + im.width + 20)] * 0.5).astype(np.uint8)
                 blend(fr, im, x, y); break
+        if s.get("card") != "board": draw_bar(fr, t)
         if t < 0.8: fr = (fr * (t / 0.8)).astype(np.uint8)
         if t > total - 2.0: fr = (fr * max(0, (total - t) / 2.0)).astype(np.uint8)
         return fr
