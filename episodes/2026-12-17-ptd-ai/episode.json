@@ -1,0 +1,550 @@
+{
+ "slug": "kafelembaran-ptd-ai",
+ "date": "2026-12-17",
+ "style": "kopitiam",
+ "title": [
+  "PTD vs Doktor",
+  "di era AI"
+ ],
+ "book": {
+  "title": "AI Untuk Pemula",
+  "author": "The Patriots",
+  "shopee": "https://s.shopee.com.my/30pm8FUcWl"
+ },
+ "say_as": {
+  "PTD": "P-T-D",
+  "KKM": "K-K-M",
+  "MMA": "M-M-A",
+  "ILO": "I-L-O"
+ },
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Nak mula faham AI dari asas? Baca AI Untuk Pemula, oleh The Patriots. Link kat bio.",
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "sources": [
+  "https://codeblue.galencentre.org (Doctors Get Higher Allowances Than PTD Officers, Says MOH Official, 14 Dis 2026)",
+  "https://berita.rtm.gov.my/nasional/senarai-berita-nasional/senarai-artikel/dakwaan-khairy-mengenai-ptd-dan-sektor-kesihatan-tidak-berasas/",
+  "https://www.sinarharian.com.my/ampArticle/709902",
+  "https://codeblue.galencentre.org/2026/02/time-to-phase-out-colonial-era-ptd-scheme-from-malaysias-civil-service/",
+  "https://codeblue.galencentre.org/2026/02/ptds-play-important-complementary-role-in-health-service-ptd-association/",
+  "https://www.nst.com.my/amp/news/nation/2026/10/1562077/mma-calls-comprehensive-strategy-stem-exodus-public-sector-doctors",
+  "https://bernama.com/en/news.php?id=2508949",
+  "https://www.thestar.com.my/news/nation/2026/11/30/over-6600-civil-servants-trained-in-ai-to-boost-public-service-efficiency-says-gobind",
+  "https://www.ilo.org/publications/generative-ai-and-jobs-refined-global-index-occupational-exposure"
+ ],
+ "post": {
+  "political": true,
+  "book": true,
+  "tiktok": "no-book cut, commercial OFF",
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "category": "NEWS_POLITICS",
+  "manual_upload": true
+ },
+ "scenes": [
+  {
+   "head": {
+    "kind": "big",
+    "text": "PTD vs Doktor",
+    "sub": "perdebatan lama"
+   },
+   "panel": {
+    "type": "versus",
+    "left": {
+     "text": "PTD|pentadbir|generalis"
+    },
+    "right": {
+     "text": "Doktor|pakar|klinikal"
+    }
+   },
+   "say": [
+    "Perdebatan lama, PTD lawan doktor, panas semula."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Dakwaan Khairy",
+    "sub": "bekas Menteri Kesihatan"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_kkm.jpg",
+    "label": "Bangunan KKM, Putrajaya (gambar hiasan)",
+    "credit": "Foto: CEphoto, Uwe Aranas, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Dulu, bekas Menteri Kesihatan, Khairy Jamaluddin, pernah dakwa PTD tak faham realiti sektor kesihatan."
+   ],
+   "source": "RTM; Sinar Harian, Jan 2025"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Jawapan PTD",
+    "sub": "Persatuan PTD"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Dakwaan",
+     "tak berasas"
+    ],
+    "size": 84
+   },
+   "say": [
+    "Persatuan PTD balas, dakwaan itu tak berasas.",
+    "Dasar, kata mereka, dirangka berasaskan data."
+   ],
+   "source": "RTM; Sinar Harian, Jan 2025"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Elaun tetap bulanan",
+    "sub": "kata timbalan KSU KKM"
+   },
+   "panel": {
+    "type": "hbars",
+    "title": "Elaun tetap sebulan",
+    "rows": [
+     [
+      "Pegawai perubatan",
+      2250,
+      "accent",
+      "RM2,250"
+     ],
+     [
+      "PTD",
+      900,
+      "fg",
+      "RM900"
+     ]
+    ],
+    "at": [
+     8.6,
+     13.4
+    ]
+   },
+   "say": [
+    "Minggu ni pula, CodeBlue laporkan, seorang timbalan ketua setiausaha KKM kata, doktor antara yang terima elaun paling tinggi.",
+    {
+     "say": "Pegawai perubatan dapat dua ribu dua ratus lima puluh ringgit elaun tetap sebulan.",
+     "show": "Pegawai perubatan dapat *RM2,250* elaun tetap sebulan."
+    },
+    {
+     "say": "Lebih dua kali ganda PTD... sembilan ratus ringgit.",
+     "show": "Lebih dua kali ganda PTD... *RM900*."
+    }
+   ],
+   "source": "CodeBlue, 14 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Letak jawatan",
+    "sub": "2024 hingga 2026"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "3,510",
+    "unit": "doktor",
+    "sub": "pegawai perubatan letak jawatan|termasuk 1,252 doktor tetap",
+    "at": 2.0
+   },
+   "say": [
+    {
+     "say": "Dalam masa sama, menurut MMA, tiga ribu lima ratus sepuluh pegawai perubatan letak jawatan, antara dua ribu dua puluh empat dan dua ribu dua puluh enam.",
+     "show": "Dalam masa sama, menurut MMA, *3,510 pegawai perubatan* letak jawatan, antara 2024 dan 2026."
+    }
+   ],
+   "source": "MMA, dipetik NST, 23 Okt 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "PTD",
+    "sub": "Pegawai Tadbir dan Diplomatik"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_perdana.jpg",
+    "label": "Perdana Putra, Putrajaya (gambar hiasan)",
+    "credit": "Foto: Stress 043, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 10
+   },
+   "say": [
+    "Jom faham dulu.",
+    "PTD, Pegawai Tadbir dan Diplomatik.",
+    {
+     "say": "Skim elit sejak tahun sembilan belas dua puluh satu, kira-kira sepuluh ribu pegawai.",
+     "show": "Skim elit sejak tahun *1921*, kira-kira *10,000 pegawai*."
+    }
+   ],
+   "source": "CodeBlue, 13 Feb 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Generalis",
+    "sub": "bertukar-tukar kementerian"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Satu pegawai, banyak bidang",
+    "items": [
+     [
+      "Kewangan",
+      "on",
+      2.3
+     ],
+     [
+      "Sumber manusia",
+      "on",
+      3.5
+     ],
+     [
+      "Dasar luar",
+      "on",
+      4.7
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Mereka generalis.",
+    "Hari ni urus kewangan, esok sumber manusia, lusa dasar luar."
+   ],
+   "source": "CodeBlue, 13 Feb 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "PTD di KKM",
+    "sub": "2026"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "0.2%",
+    "unit": "KKM",
+    "sub": "708 daripada 319,200 jawatan",
+    "at": 3.6
+   },
+   "say": [
+    {
+     "say": "Di KKM, ada tujuh ratus lapan jawatan PTD.",
+     "show": "Di KKM, ada *708 jawatan PTD*."
+    },
+    {
+     "say": "Cuma kosong perpuluhan dua peratus tenaga kerja.",
+     "show": "Cuma *0.2%* tenaga kerja."
+    }
+   ],
+   "source": "CodeBlue, 13 Feb 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Lebih separuh",
+    "sub": "di tempat penting"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Di mana PTD KKM berada",
+    "items": [
+     [
+      "Pengurusan hospital",
+      "on",
+      2.5
+     ],
+     [
+      "Pengurusan negeri",
+      "on",
+      3.7
+     ],
+     [
+      "Sumber manusia",
+      "on",
+      4.7
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Tapi lebih separuh di tempat penting... pengurusan hospital, pengurusan negeri, dan sumber manusia."
+   ],
+   "source": "CodeBlue, 14 Feb 2026 (Persatuan PTD)"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "AI masuk",
+    "sub": "Januari 2026"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_kertas.jpg",
+    "label": "Kertas kerja pejabat (gambar hiasan)",
+    "credit": "Foto: lejoe, CC BY 2.0, Openverse",
+    "dur": 10
+   },
+   "say": [
+    "Hirup kopi dulu...",
+    "Sekarang, masuk AI.",
+    "Januari lalu, Perdana Menteri kata AI boleh sediakan draf awal surat rasmi, sebelum diperhalusi pegawai."
+   ],
+   "source": "Bernama, Jan 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Dilatih AI",
+    "sub": "sehingga November 2026"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "6,600+",
+    "unit": "pegawai",
+    "sub": "penjawat awam dilatih guna AI",
+    "at": 1.5
+   },
+   "say": [
+    {
+     "say": "Sampai November, lebih enam ribu enam ratus penjawat awam dah dilatih guna AI.",
+     "show": "Sampai November, lebih *6,600 penjawat awam* dah dilatih guna AI."
+    }
+   ],
+   "source": "The Star; NST, 30 Nov 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Paling terdedah",
+    "sub": "kajian ILO, 2025"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Kerja yang AI buat laju",
+    "items": [
+     [
+      "Draf surat",
+      "off",
+      7.8
+     ],
+     [
+      "Minit mesyuarat",
+      "off",
+      8.8
+     ],
+     [
+      "Ringkasan laporan",
+      "off",
+      9.9
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Di sinilah generalis paling terdedah.",
+    "Kajian ILO dapati, kerja perkeranian dan pejabat paling terdedah kepada AI generatif.",
+    "Draf surat.",
+    "Minit mesyuarat.",
+    "Ringkasan laporan."
+   ],
+   "source": "ILO-NASK, Generative AI and Jobs, Mei 2025"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Luas, tak dalam",
+    "sub": "kekuatan AI"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_server.jpg",
+    "label": "Pusat data (gambar hiasan)",
+    "credit": "Foto: NeoSpire, CC BY 2.0, Openverse",
+    "dur": 5
+   },
+   "say": [
+    "Kerja yang luas tapi tak dalam... itulah yang AI paling laju buat."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pakar",
+    "sub": "lain ceritanya"
+   },
+   "panel": {
+    "type": "versus",
+    "left": {
+     "text": "Generalis|kerja dokumen",
+     "mark": "no",
+     "note": "paling terdedah AI"
+    },
+    "right": {
+     "text": "Pakar|kerja tangan,|lesen, risiko",
+     "mark": "yes",
+     "note": "AI membantu"
+    }
+   },
+   "say": [
+    "Pakar, lain ceritanya.",
+    "Doktor periksa pesakit dengan tangan sendiri, pegang lesen, dan tanggung risiko bila silap.",
+    "AI boleh bantu, tapi susah nak ganti."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kekuatan generalis",
+    "sub": "hujah Persatuan PTD"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Menyelaras",
+     "banyak kementerian"
+    ],
+    "size": 76
+   },
+   "say": [
+    "Tapi generalis ada satu kekuatan.",
+    "Menyelaras banyak kementerian, dan nampak gambaran besar.",
+    "Itu hujah Persatuan PTD."
+   ],
+   "source": "CodeBlue, 14 Feb 2026 (Persatuan PTD)"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Reformasi?",
+    "sub": "cadangan Galen Centre"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_hkl.jpg",
+    "label": "Hospital Kuala Lumpur (gambar hiasan)",
+    "credit": "Foto: Chongkian, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 10
+   },
+   "say": [
+    "Jadi, macam mana PTD patut berubah?",
+    "Galen Centre cadang skim ini dikurangkan berperingkat, dan jawatan PTD di KKM jadi skim pentadbiran kesihatan sendiri."
+   ],
+   "source": "CodeBlue, 13 Feb 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Britain",
+    "sub": "Mac 2025"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_whitehall.jpg",
+    "label": "Whitehall, London (gambar hiasan)",
+    "credit": "Foto: Adrian Pingstone, domain awam, Wikimedia Commons",
+    "dur": 4
+   },
+   "say": [
+    "Britain dah mula tinggalkan model generalis tulen."
+   ],
+   "source": "CodeBlue, 13 Feb 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Singapura",
+    "sub": "had 10 tahun"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_singapura.jpg",
+    "label": "Shenton Way, Singapura (gambar hiasan)",
+    "credit": "Foto: Terence Ong, CC BY-SA 2.0, Wikimedia Commons",
+    "dur": 6
+   },
+   "say": [
+    "Singapura kekalkan pentadbir elit, tapi setiausaha tetapnya dihadkan sepuluh tahun."
+   ],
+   "source": "CodeBlue, 13 Feb 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Jalan tengah?",
+    "sub": "satu kemungkinan"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Generalis + satu kepakaran",
+    "items": [
+     [
+      "Data",
+      "on",
+      5.5
+     ],
+     [
+      "Kesihatan",
+      "on",
+      6.2
+     ],
+     [
+      "Kewangan",
+      "on",
+      7.1
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Satu jalan tengah... PTD kekal generalis, tapi setiap pegawai ada satu bidang kepakaran.",
+    "Data, kesihatan, atau kewangan."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pembahagian kerja",
+    "sub": "di era AI"
+   },
+   "panel": {
+    "type": "versus",
+    "left": {
+     "text": "AI|kerja kertas"
+    },
+    "right": {
+     "text": "Manusia|keputusan dan|tanggungjawab"
+    }
+   },
+   "say": [
+    "Biar AI buat kerja kertas.",
+    "Manusia buat keputusan, dan tanggung akibatnya."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan untuk anda",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Hapus, ubah,",
+     "atau kekal?"
+    ],
+    "size": 76
+   },
+   "say": [
+    "Jadi, PTD patut dihapuskan, diubah, atau dikekalkan?",
+    "Tulis di komen."
+   ]
+  }
+ ]
+}
