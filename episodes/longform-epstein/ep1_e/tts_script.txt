@@ -1,7 +1,7 @@
-FAIL ARKIB: EPSTEIN, EPISOD 1 - section E v5 (Enzo, conversational storyteller, one call)
+FAIL ARKIB: EPSTEIN, EPISOD 1 - section E v6 (Enzo, conversational storyteller, one call)
 VOICE: enzo
 STRICT: yes
-STYLE: Read in Malaysian Malay as a storyteller talking to a friend: relaxed and conversational, but serious about the facts. Natural rhythm, not a fixed pace: a little quicker through the everyday details, slower on the key lines. Short breath at commas, a clear pause at full stops, a slightly longer pause at "...", and a long pause of about two seconds at each blank line between sections. Do not sound like a news anchor or an announcer. Casual words like "tak", "dah", "nak", "tu", "ni", "pun" are spoken casually, as Malaysians say them. English names and words in English: Wexner, Manhattan, Boeing seven two seven, Ohio, New York Times, Epstein, Florida.
+STYLE: Read in Malaysian Malay as a storyteller talking to a friend: relaxed and conversational, but serious about the facts. Natural rhythm, not a fixed pace: a little quicker through the everyday details, slower on the key lines. Short breath at commas, a clear pause at full stops, a slightly longer pause at "...", and a long pause of about two seconds at each blank line between sections. Do not sound like a news anchor or an announcer. Casual words like "tak", "dah", "nak", "tu", "ni", "pun" are spoken casually, as Malaysians say them. English names and words in English: Wexner, Manhattan, Boeing seven two seven, Ohio, New York Times, Epstein, Florida. "Michael Levy" in English.
 
 --- paste below ---
 
@@ -18,7 +18,7 @@ Padahal masa tu Wexner baru enam puluh sembilan tahun, dan masih ketuai syarikat
 Beberapa bulan kemudian, ikut memo pendakwa raya, peguam Wexner dakwa Epstein dah seleweng beberapa ratus juta dolar.
 Mereka tarik balik surat kuasa wakil tu. Tapi mereka tak buat laporan polis. Sebaliknya, peguam mereka berunding untuk selesaikan secara senyap.
 Menjelang Januari dua ribu lapan, Epstein pulangkan seratus juta dolar.
-Pada dua ribu dua puluh enam, depan ahli Kongres, Wexner kata dia ditipu oleh seorang penipu bertaraf dunia. Dia nafikan tahu apa-apa pasal jenayah Epstein.
+Pada dua ribu dua puluh enam, depan ahli Kongres, Wexner kata dia ditipu oleh seorang penipu bertaraf dunia. Dia nafikan tahu apa-apa pasal jenayah Epstein. Dalam deposisi hampir lima jam tu, ada satu detik yang tertangkap mikrofon. Peguamnya, Michael Levy, berbisik di telinga Wexner, dalam nada gurau: saya akan bunuh awak, kalau awak jawab satu lagi soalan lebih daripada lima patah perkataan. Dua-dua ketawa. Wexner jawab, okey. Dan deposisi pun bersambung.
 
 Jadi, siapa Jeffrey Epstein?
 Kalau tengok permulaan cerita dia, kita belum jumpa seorang pengintip. Yang kita jumpa, seorang lelaki yang menipu, dan terus dimaafkan.

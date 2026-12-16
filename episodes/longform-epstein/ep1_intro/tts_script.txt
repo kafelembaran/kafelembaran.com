@@ -1,7 +1,7 @@
-FAIL ARKIB: EPSTEIN, EPISOD 1 - INTRO v5 (Enzo, conversational storyteller, one call)
+FAIL ARKIB: EPSTEIN, EPISOD 1 - INTRO v6 (Acosta) (Enzo, conversational storyteller, one call)
 VOICE: enzo
 STRICT: yes
-STYLE: Read in Malaysian Malay as a storyteller talking to a friend: relaxed and conversational, but serious about the facts. Natural rhythm, not a fixed pace: a little quicker through the everyday details, slower on the key lines. Short breath at commas, a clear pause at full stops, a slightly longer pause at "...", and a long pause of about two seconds at each blank line between sections. Do not sound like a news anchor or an announcer. Casual words like "tak", "dah", "nak", "tu", "ni", "pun" are spoken casually, as Malaysians say them. At "Siapa tuan pulau ni?" slow down and build tension; leave a full beat before the name "Jeffrey Epstein". English names in English: "Jeffrey Epstein", "Mossad" as "mo-sad", "Kremlin", "FBI" as letters "ef, bi, ai", "Caribbean" as "ka-ri-bi-yen". "New Mexico", "Manhattan", "Florida" in English.
+STYLE: Read in Malaysian Malay as a storyteller talking to a friend: relaxed and conversational, but serious about the facts. Natural rhythm, not a fixed pace: a little quicker through the everyday details, slower on the key lines. Short breath at commas, a clear pause at full stops, a slightly longer pause at "...", and a long pause of about two seconds at each blank line between sections. Do not sound like a news anchor or an announcer. Casual words like "tak", "dah", "nak", "tu", "ni", "pun" are spoken casually, as Malaysians say them. At "Siapa tuan pulau ni?" slow down and build tension; leave a full beat before the name "Jeffrey Epstein". English names in English: "Jeffrey Epstein", "Mossad" as "mo-sad", "Kremlin", "FBI" as letters "ef, bi, ai", "Caribbean" as "ka-ri-bi-yen". "New Mexico", "Manhattan", "Florida" in English. "Alex Acosta", "Vicky Ward" in English.
 
 --- paste below ---
 
@@ -30,7 +30,7 @@ Ada yang kata dia pemangsa. Ada yang kata dia pengintip. Ada juga yang kata dia 
 Dalam fail tu, seorang pemberi maklumat FBI dakwa Epstein ejen Mossad, perisikan Israel. Tapi itu dakwaan satu sumber saja, dan tak pernah disahkan.
 Bekas ketua Mossad pula nafikan. Kata dia, Epstein bukan ejen, bukan apa-apa pun.
 Di Poland, Perdana Menterinya tubuhkan pasukan khas untuk siasat kalau Epstein ada kaitan dengan perisikan Rusia. Kremlin tolak dakwaan tu.
-Pendakwa raya yang bagi Epstein perjanjian ringan pada dua ribu tujuh pun pernah ditanya secara rasmi, Epstein ni aset perisikan ke? Jawapan dia, tidak.
+Ada satu lagi cerita yang selalu disebut. Pendakwa raya yang bagi Epstein perjanjian ringan dulu, Alex Acosta, kemudian jadi Setiausaha Buruh dalam kabinet Trump. Pada dua ribu sembilan belas, wartawan Vicky Ward melaporkan, masa Acosta ditapis untuk jawatan tu, dia kononnya kata, dia pernah diberitahu yang Epstein milik perisikan, dan suruh biarkan saja. Tapi cerita ni datang daripada satu sumber tanpa nama, dan tak pernah disahkan. Acosta sendiri nafikan. Di depan penyiasat Kongres pada dua ribu dua puluh lima, dia kata tiada siapa dari agensi perisikan pernah hubungi pejabatnya pasal Epstein.
 Yang mahkamah sahkan cuma satu. Epstein pesalah seks yang memangsakan gadis bawah umur.
 Yang lain, kita semak satu-satu, ikut fail.
 
