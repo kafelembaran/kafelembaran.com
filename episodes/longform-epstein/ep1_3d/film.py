@@ -1,7 +1,7 @@
 import sys,json,base64,subprocess,time,os,asyncio
 from playwright.sync_api import sync_playwright
 HERE=os.path.dirname(os.path.abspath(__file__));mode=sys.argv[1]
-subprocess.run(['/home/claude/three/node_modules/.bin/esbuild',HERE+'/world.js','--bundle','--format=iife','--outfile=/tmp/w3/world.js','--log-level=error'],check=True,env={**os.environ,'NODE_PATH':'/home/claude/three/node_modules'})
+subprocess.run(['/home/claude/three/node_modules/.bin/esbuild',HERE+'/'+os.environ.get('WORLD','world2.js'),'--bundle','--format=iife','--outfile=/tmp/w3/world.js','--log-level=error'],check=True,env={**os.environ,'NODE_PATH':'/home/claude/three/node_modules'})
 f=lambda n:base64.b64encode(open(HERE+'/../../../video/fonts/'+n,'rb').read()).decode()
 html=f"""<meta charset=utf8><style>@font-face{{font-family:Anton;src:url(data:font/ttf;base64,{f('Anton.ttf')})}}@font-face{{font-family:Inter;font-weight:100 900;src:url(data:font/ttf;base64,{f('Inter.ttf')})}}</style><script>window.TIMING={open(HERE+'/timing.json').read()}</script>"""
 p0=f'/tmp/w3/i{os.getpid()}.html';open(p0,'w').write(html)
