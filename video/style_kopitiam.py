@@ -162,10 +162,12 @@ class Intro:
 
 class Outro:
     LAND = LAND
-    def __init__(self, book_lines, author, clock_secs):
+    def __init__(self, book_lines, author, clock_secs, slip_spec=None):
         self.secs = clock_secs; self.bg = TILES.copy(); self.bg.alpha_composite(_marble(W, 1100), (0, 560))
         self.cup = cup_img(260, GREEN)
-        if book_lines:
+        if slip_spec:   # episode.json "outro_slip": [small top line, big line(s)..., small line, red line]
+            lines = [(slip_spec[0], 46, "inter", KOPI)] + [(b, 120, "anton", RED) for b in slip_spec[1:-2]] + [(slip_spec[-2], 44, "inter", KOPI), (slip_spec[-1], 56, "inter", RED)]
+        elif book_lines:
             lines = [("Baca buku ini", 46, "inter", KOPI)] + [(b, 120, "anton", RED) for b in book_lines] + [(author, 44, "inter", KOPI), ("Link buku kat bio", 56, "inter", RED)]
         else:      # no-book version (political topics on TikTok: no commercial content)
             lines = [("Isu seterusnya", 46, "inter", KOPI), ("Ikut kami", 120, "anton", RED), ("@kafe.lembaran", 64, "inter", KOPI)]
@@ -180,7 +182,7 @@ class Outro:
         if k > 0:
             lay = Image.new("RGBA", (W, H), (0, 0, 0, 0)); ld = ImageDraw.Draw(lay)
             ld.text((70, 1330), "kafelembaran.com", font=F("inter", 50, 800), fill=KOPI[:3] + (int(255 * k),))
-            ld.text((70, 1400), "@kafe.lembaran di TikTok, YouTube dan Instagram", font=F("inter", 32, 500), fill=(70, 60, 50, int(255 * k)))
+            ld.text((70, 1400), "@kafe.lembaran di TikTok dan YouTube", font=F("inter", 32, 500), fill=(70, 60, 50, int(255 * k)))
             fr.alpha_composite(lay)
         return fr
 
@@ -191,7 +193,7 @@ def build(ep, SCN, OUT_T, SUBS, SUB_END, intro_a, intro_b, OFF, panels_list):
     stamps = {i: stamp_img(sc["head"]["text"]) for i, sc in enumerate(ep["scenes"]) if sc["head"]["kind"] == "stamp"}
     intro = Intro(ep["title"][0], ep["title"][1], OFF + SCN[0], intro_a, intro_b, gag=ep.get("_gag"), quote=ep.get("intro_quote"))
     nobook = ep.get("_nobook")
-    outro = Outro(None if nobook else ep["book"].get("slip_lines", [ep["book"]["title"]]), "" if nobook else ep["book"]["author"], OUT_T - SCN[0])
+    outro = Outro(None if nobook else ep["book"].get("slip_lines", [ep["book"]["title"]]), "" if nobook else ep["book"]["author"], OUT_T - SCN[0], ep.get("outro_slip"))
 
     def scene(i, tv):
         sc = ep["scenes"][i]; age = tv - SCN[i]; dur = (SCN[i + 1] if i + 1 < len(SCN) else OUT_T) - SCN[i]

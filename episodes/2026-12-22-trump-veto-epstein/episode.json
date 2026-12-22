@@ -1,0 +1,494 @@
+{
+ "slug": "kafelembaran-trump-veto-epstein",
+ "date": "2026-12-22",
+ "style": "kopitiam",
+ "title": [
+  "Trump veto",
+  "fail Epstein"
+ ],
+ "book": {
+  "title": "",
+  "author": "",
+  "shopee": ""
+ },
+ "outro_slip": [
+  "Tonton di YouTube",
+  "Fail Arkib",
+  "Episod 1: Siapakah Jeffrey Epstein?",
+  "Kafe Lembaran"
+ ],
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Nak faham siapa Jeffrey Epstein dari awal? Tonton siri Fail Arkib, di saluran YouTube Kafe Lembaran.",
+ "max_gap": 0.45,
+ "voice_tempo": 1.0,
+ "post": {
+  "political": true,
+  "book": false,
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "tiktok": "commercial OFF",
+  "manual_upload": true
+ },
+ "note": "voice.wav: 'Lebih' trimmed at 38.6 s; tts_script.txt left as recorded (a push would regenerate the voice)",
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "Veto tengah malam",
+    "sub": "Rabu, 16 Dis 2026"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_whitehouse.jpg",
+    "label": "Rumah Putih (gambar arkib)",
+    "credit": "Foto: CC0, Openverse",
+    "dur": 9
+   },
+   "say": [
+    "Rabu lepas, kurang dua puluh minit sebelum tengah malam, Presiden Donald Trump guna kuasa veto."
+   ],
+   "source": "NBC News; Axios, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Sasarannya",
+    "sub": "undang-undang fail Epstein"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Epstein Files",
+     "Transparency",
+     "Act II"
+    ],
+    "size": 76
+   },
+   "say": [
+    "Sasarannya, satu undang-undang baru tentang fail Jeffrey Epstein."
+   ],
+   "source": "NBC News; Axios, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kongres tolak",
+    "sub": "kurang 24 jam kemudian"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_senate.jpg",
+    "label": "Capitol, Washington DC (gambar hiasan)",
+    "credit": "Foto: Beethoven, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Kurang dua puluh empat jam kemudian... Kongres tolak veto itu."
+   ],
+   "source": "TheWrap; Axios, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Dewan Perwakilan",
+    "sub": "415 lawan 5"
+   },
+   "panel": {
+    "type": "hbars",
+    "title": "Undi tolak veto",
+    "rows": [
+     [
+      "Sokong",
+      415,
+      "accent",
+      "415"
+     ],
+     [
+      "Bantah",
+      5,
+      "red",
+      "5"
+     ]
+    ],
+    "at": [
+     1.4,
+     2.6
+    ]
+   },
+   "say": [
+    {
+     "say": "Dewan Perwakilan, empat ratus lima belas undi lawan lima.",
+     "show": "Dewan Perwakilan, *415 undi* lawan *5*."
+    }
+   ],
+   "source": "TheWrap; Axios, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Senat",
+    "sub": "98 lawan 1"
+   },
+   "panel": {
+    "type": "hbars",
+    "title": "Undi tolak veto",
+    "rows": [
+     [
+      "Sokong",
+      98,
+      "accent",
+      "98"
+     ],
+     [
+      "Bantah",
+      1,
+      "red",
+      "1"
+     ]
+    ],
+    "at": [
+     1.0,
+     1.7
+    ]
+   },
+   "say": [
+    {
+     "say": "Senat, sembilan puluh lapan lawan satu.",
+     "show": "Senat, *98* lawan *1*."
+    }
+   ],
+   "source": "TheWrap; Axios, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kali pertama",
+    "sub": "penggal kedua Trump"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Veto pertama",
+     "yang ditolak"
+    ],
+    "size": 80
+   },
+   "say": [
+    "Ini kali pertama veto Trump ditolak, sejak dia kembali ke Rumah Putih."
+   ],
+   "source": "TheWrap; Axios, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Undang-undang 1",
+    "sub": "November 2025"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_doj.jpg",
+    "label": "Jabatan Kehakiman Amerika, Washington DC",
+    "credit": "Foto: Gunnar Klack, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Jom faham dulu.",
+    "Tahun lepas, Trump sendiri tandatangan undang-undang pertama,",
+    "yang paksa Jabatan Kehakiman dedahkan fail Epstein."
+   ],
+   "source": "NPR; AP, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Yang dah keluar",
+    "sub": "setakat ini"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "3.5",
+    "unit": "juta",
+    "sub": "muka surat didedahkan",
+    "at": 0.6
+   },
+   "say": [
+    {
+     "say": "Tiga setengah juta muka surat dah keluar.",
+     "show": "*3.5 juta* muka surat dah keluar."
+    }
+   ],
+   "source": "NPR; AP, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Tapi...",
+    "sub": "kata ahli Kongres"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_boxes.jpg",
+    "label": "Kotak dokumen arkib (gambar hiasan)",
+    "credit": "Foto: The National Archives UK, CC BY 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Tapi ramai ahli Kongres kata, banyak dokumen masih disimpan, atau dihitamkan."
+   ],
+   "source": "NPR; AP, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Undang-undang 2",
+    "sub": "tiada tarikh baru"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Tiada tarikh baru.",
+     "Tapi ada hak baru."
+    ],
+    "size": 70
+   },
+   "say": [
+    "Jadi lahir undang-undang kedua.",
+    {
+     "say": "Epstein Files Transparency Act Two.",
+     "show": "Epstein Files Transparency *Act II*."
+    },
+    "Ia tak tetapkan tarikh baru."
+   ],
+   "source": "Axios; TMZ, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Siapa boleh saman?",
+    "sub": "Jabatan Kehakiman"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Hak untuk saman",
+    "items": [
+     [
+      "Mangsa",
+      "on",
+      0.9
+     ],
+     [
+      "Kerajaan negeri",
+      "on",
+      2
+     ],
+     [
+      "Ahli Kongres",
+      "on",
+      3.4
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Tapi ia beri mangsa, peguam negara negeri, dan ahli Kongres,",
+    "hak untuk saman Jabatan Kehakiman di mahkamah."
+   ],
+   "source": "Axios; TMZ, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kenapa veto?",
+    "sub": "alasan Trump"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Alasan Trump",
+    "items": [
+     [
+      "Perlembagaan",
+      "on",
+      5.0
+     ],
+     [
+      "Dedah identiti saksi",
+      "on",
+      6.8
+     ],
+     [
+      "Membazir masa",
+      "on",
+      8.3
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Hirup kopi dulu...",
+    "Kenapa Trump veto?",
+    "Dia kata undang-undang ini bercanggah dengan perlembagaan,",
+    "boleh dedahkan identiti saksi, dan membazir masa."
+   ],
+   "source": "Kenyataan veto Trump, PBS; SCMP, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kata Trump",
+    "sub": "kenyataan veto"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "\"Berita",
+     "semalam\""
+    ],
+    "size": 96
+   },
+   "say": [
+    "Dia panggil isu ini, berita semalam."
+   ],
+   "source": "Kenyataan veto Trump, PBS; SCMP, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kenapa mereka sokong?",
+    "sub": "menurut Trump"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_capitol.jpg",
+    "label": "Kongres Amerika (gambar hiasan)",
+    "credit": "Foto: Diego Delso, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Dan dia kata, ahli Kongres takut menentang, sebab takut disalah tuduh bersubahat dengan Epstein."
+   ],
+   "source": "Kenyataan veto Trump, PBS; SCMP, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Trump dalam fail",
+    "sub": "disebut, bukan dituduh"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Nama disebut.",
+     "Tak pernah",
+     "dituduh."
+    ],
+    "size": 76
+   },
+   "say": [
+    "Nama Trump memang muncul berulang kali dalam fail yang dah didedahkan.",
+    "Tapi dia tak pernah dituduh melakukan kesalahan berkaitan Epstein, dan dia nafikan sebarang salah laku."
+   ],
+   "source": "AP; NBC News, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Saman pertama",
+    "sub": "dakwaan mangsa"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "180",
+    "unit": "/ 350",
+    "sub": "nama mangsa tak dihitamkan|(dakwaan dalam saman)",
+    "at": 6.0
+   },
+   "say": [
+    "Beberapa jam selepas veto ditolak... saman pertama masuk.",
+    {
+     "say": "Sekumpulan mangsa dakwa, Jabatan Kehakiman gagal hitamkan seratus lapan puluh daripada tiga ratus lima puluh nama mangsa.",
+     "show": "Sekumpulan mangsa dakwa, Jabatan Kehakiman gagal hitamkan *180 daripada 350* nama mangsa."
+    }
+   ],
+   "source": "Fox23/TNND; The Hill; NPR, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Oklahoma",
+    "sub": "pun saman"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_oklahoma.jpg",
+    "label": "Capitol negeri Oklahoma (gambar hiasan)",
+    "credit": "Foto: w_lemay, CC BY-SA 2.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Peguam Negara Oklahoma, seorang Republikan, pun saman."
+   ],
+   "source": "Fox23/TNND; The Hill; NPR, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Jawapan kerajaan",
+    "sub": "Todd Blanche"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_doj.jpg",
+    "label": "Jabatan Kehakiman Amerika, Washington DC",
+    "credit": "Foto: Gunnar Klack, CC BY-SA 4.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Peguam Negara Amerika, Todd Blanche, pula kata,",
+    "Jabatan Kehakiman sedia lawan undang-undang ini di mahkamah."
+   ],
+   "source": "CBS News; NPR, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Pusingan baru",
+    "sub": "di mahkamah"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_court.jpg",
+    "label": "Mahkamah persekutuan (gambar hiasan)",
+    "credit": "Foto: AgnosticPreachersKid, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Jadi, pertarungan baru bermula.",
+    "Kali ini, bukan di Kongres.",
+    "Tapi di mahkamah."
+   ],
+   "source": "CBS News; NPR, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan untuk anda",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Apa lagi dalam",
+     "fail Epstein?"
+    ],
+    "size": 76
+   },
+   "say": [
+    "Bila presiden sendiri veto, dan partinya sendiri tolak veto itu...",
+    "apa sebenarnya yang masih ada dalam fail Epstein?",
+    "Tulis pendapat anda di komen."
+   ]
+  }
+ ]
+}
