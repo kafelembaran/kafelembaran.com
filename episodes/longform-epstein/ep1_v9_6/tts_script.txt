@@ -1,0 +1,36 @@
+FAIL ARKIB: EPSTEIN, EPISOD 1 v9 - rakaman 6 (babak 12-14)
+VOICE: enzo
+STRICT: yes
+STYLE: Read in Malaysian Malay as a storyteller talking to a friend: relaxed and conversational, but serious about the facts. Natural rhythm, not a fixed pace: a little quicker through the everyday details, slower on the key lines. Short breath at commas, a clear but short pause at full stops, a slightly longer pause at "...", and a pause of about one and a half seconds at each blank line between sections. Keep the story moving: each paragraph should flow into the next, with no sudden stops. Do not sound like a news anchor or an announcer. Casual words like "tak", "dah", "nak", "tu", "ni", "pun" are spoken casually, as Malaysians say them. Names in English: Wexner, Manhattan, Boeing, Ohio, New York Times, Florida, Michael Levy, Bear Stearns, Towers, Palm Beach. The last three lines are slow and quiet; leave a beat before "mereka tak nak diam".
+
+--- paste below ---
+
+Dan kuasa tu kekal di tangan dia selama enam belas tahun.
+Sepanjang tempoh tu, dia uruskan jualan saham milik amanah keluarga Wexner, nilainya lebih satu perpuluhan tiga bilion dolar.
+Ingat rumah agam di Manhattan tadi? Wexner beli rumah tu pada sembilan belas lapan puluh sembilan, dengan harga rekod, tiga belas perpuluhan dua juta dolar. Pada dua ribu sebelas, rumah tu bertukar milik kepada syarikat Epstein. Harganya... sifar dolar.
+Ada sebuah Boeing tujuh dua tujuh, yang dulu milik syarikat Wexner. Dan sebuah estet di Ohio.
+Ikut kiraan New York Times, semua ni bernilai lebih kurang seratus juta dolar.
+Dari dua ribu tiga sampai dua ribu enam saja, syarikat Epstein kutip dua ratus lapan juta dolar dalam bentuk yuran.
+Sebahagian daripada kekayaan yang kita nampak di awal cerita tadi... datang melalui seorang bilionair yang tak dengar amaran.
+
+Kita lompat ke depan sekejap, ke saat kuasa tu akhirnya ditarik balik.
+Ogos dua ribu tujuh. Masa Epstein tengah disiasat di Florida, seorang pendakwa raya persekutuan telefon peguam Wexner. Dia tanya pasal hubungan Wexner dengan pengurus wangnya.
+Ikut nota tulisan tangan Jabatan Kehakiman, peguam tu jawab, Wexner dah sangat tua, dan tak ada hubungan dengan pengurus wang dia.
+Padahal masa tu Wexner baru enam puluh sembilan tahun, dan masih ketuai syarikat dia.
+Beberapa bulan kemudian, ikut memo pendakwa raya, peguam Wexner dakwa Epstein dah seleweng beberapa ratus juta dolar.
+Mereka tarik balik surat kuasa wakil tu. Tapi mereka tak buat laporan polis. Sebaliknya, peguam mereka berunding untuk selesaikan secara senyap. Menjelang Januari dua ribu lapan, Epstein pulangkan seratus juta dolar.
+Tiada laporan polis. Semuanya selesai di belakang tabir.
+Hampir dua puluh tahun kemudian, pada dua ribu dua puluh enam, Wexner berdepan ahli Kongres. Dia kata dia ditipu oleh seorang penipu bertaraf dunia, dan dia nafikan tahu apa-apa pasal jenayah Epstein.
+Dalam deposisi hampir lima jam tu, ada satu detik yang tertangkap mikrofon. Peguamnya, Michael Levy, berbisik di telinga Wexner, dalam nada gurau: saya akan bunuh awak, kalau awak jawab satu lagi soalan lebih daripada lima patah perkataan.
+Dua-dua ketawa. Wexner jawab, okey. Dan deposisi pun bersambung.
+
+Jadi, siapa Jeffrey Epstein?
+Kalau tengok permulaan cerita dia, kita belum jumpa seorang pengintip. Yang kita jumpa, seorang lelaki yang menipu... dan terus dimaafkan.
+Bear Stearns maafkan borang palsu dia.
+Pelabur minyak kalah atas isu teknikal.
+Nama dia digugurkan daripada kes Towers.
+Wexner dapat amaran banyak kali, tapi tetap serahkan kuasa penuh. Bila duit dia hilang, dia tak lapor polis pun.
+Setiap kali Epstein tertangkap menipu, ada saja orang yang maafkan dia.
+Sampailah dua ribu lima, di Palm Beach, Florida.
+Ibu bapa seorang budak perempuan umur empat belas tahun pergi ke balai polis.
+Dan kali ni... mereka tak nak diam.
