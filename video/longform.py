@@ -309,6 +309,17 @@ class Photo:
         return cv2.warpAffine(self.im, M, (W, H), flags=cv2.INTER_LINEAR, borderMode=cv2.BORDER_REFLECT)
 
 
+class LazyPhoto:
+    """Loads its picture on first use; only the last 4 pictures stay in memory."""
+    live = []
+    def __init__(self, path, fit): self.a = (path, fit); self.p = None
+    def frame(self, u, seed):
+        if self.p is None:
+            self.p = Photo(*self.a); LazyPhoto.live.append(self)
+            if len(LazyPhoto.live) > 4: LazyPhoto.live.pop(0).p = None
+        return self.p.frame(u, seed)
+
+
 class Card:
     """Black card. kind: type (typewriter lines), title (big serif), quote, levels."""
     def __init__(self, spec):
@@ -513,7 +524,7 @@ def build(ep_dir, stills=False, span=None):
     shots.sort(key=lambda s: s["t0"])
     for k, s in enumerate(shots): s["t1"] = shots[k + 1]["t0"] if k + 1 < len(shots) else total
     for s in shots:
-        s["obj"] = Photo(os.path.join(ep_dir, s["photo"]), s.get("fit", "cover")) if "photo" in s else Card(s)
+        s["obj"] = LazyPhoto(os.path.join(ep_dir, s["photo"]), s.get("fit", "cover")) if "photo" in s else Card(s)
     # subtitles: pre-render; split long lines into chunks by word count
     fsub = font(F_SANS, 42)
     subs = []
@@ -640,8 +651,8 @@ def build(ep_dir, stills=False, span=None):
     d, sr = drone(total, gaps)
     dpath = os.path.join(out_dir, "drone.wav")
     with wave.open(dpath, "wb") as w: w.setnchannels(1); w.setsampwidth(2); w.setframerate(sr); w.writeframes(d.tobytes())
-    vid = os.path.join(out_dir, "video_only.mp4")
-    ff = subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS),
+    vid = os.path.join(out_dir, "video_only%s.mp4" % (("_" + os.environ["LF_SEG"].split("/")[0]) if os.environ.get("LF_SEG") else ""))
+    ff = None if os.environ.get("LF_MUX") else subprocess.Popen(["ffmpeg", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "bgr24", "-s", f"{W}x{H}", "-r", str(FPS),
                            "-i", "-", "-vf", "hqdn3d=3:3:0:0", "-c:v", "libx264", "-preset", "veryfast", "-crf", "25", "-pix_fmt", "yuv420p", vid], stdin=subprocess.PIPE)
     T0, T1 = 0.0, total
     if span:
@@ -649,11 +660,14 @@ def build(ep_dir, stills=False, span=None):
         st, t = [], 0.0
         for p in Pp["parts"]: st.append(t); t += p["dur"] + Pp["jeda_s"]
         T0 = st[a]; T1 = (st[b + 1] if b + 1 < len(st) else total)
-    n = int((T1 - T0) * FPS)
-    for i in range(n):
+    n = int((T1 - T0) * FPS) if ff else 0; i0 = 0      # LF_MUX: video_only.mp4 already joined, add audio only
+    seg = os.environ.get("LF_SEG")                      # "k/m": render only the k-th of m frame ranges to video_only_k.mp4
+    if seg: k_, m_ = map(int, seg.split("/")); i0, n = n * k_ // m_, n * (k_ + 1) // m_
+    for i in range(i0, n):
         ff.stdin.write(frame_at(T0 + i / FPS).tobytes())
         if i % (FPS * 30) == 0: print("frame", i, "/", n, flush=True)
-    ff.stdin.close(); ff.wait()
+    if ff: ff.stdin.close(); ff.wait()
+    if seg: return
     final = os.path.join(out_dir, E["slug"] + (f"-parts{span[0]}-{span[1]}" if span else "") + ".mp4")
     subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", vid, "-i", os.path.join(ep_dir, "voice.wav"), "-i", dpath,
                     "-filter_complex", "[1:a]aresample=48000,adelay=0|0,apad[v];[2:a]volume=1.0[d];[v][d]amix=inputs=2:duration=longest:normalize=0,"
