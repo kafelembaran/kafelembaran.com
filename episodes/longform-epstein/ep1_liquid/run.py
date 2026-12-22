@@ -2,7 +2,7 @@ import sys,os,json,ctypes,subprocess,time,re,numpy as np
 from PIL import Image,ImageDraw,ImageFont,ImageFilter
 import shapes as S
 HERE=S.HERE;C=ctypes.CDLL('/tmp/lq/liquid.so');fp=np.ctypeslib.ndpointer('f4');f=ctypes.c_float;I=ctypes.c_int
-C.blend.argtypes=[fp,fp,fp,f,f,fp,fp,fp,f,f,f,fp,I,I,I,I,f,f,f,f,f];C.render.argtypes=[np.ctypeslib.ndpointer('u1'),I,I,fp,I,I,I]+[f]*14
+C.colour.argtypes=[np.ctypeslib.ndpointer('u1')]*2+[f]*4;C.blend.argtypes=[fp,fp,fp,f,f,fp,fp,fp,f,f,f,fp,I,I,I,I,f,f,f,f,f];C.render.argtypes=[np.ctypeslib.ndpointer('u1'),I,I,fp,I,I,I]+[f]*14
 W,H=1080,1920;TM=json.load(open(HERE+'/timing.json'));WD=TM['words'];TOT=TM['total'];SG=TM['segs']
 w=lambda s,n=0:[q[1] for q in WD if re.sub(r'\W','',q[0].lower())==s][n]
 TN=w('jeffrey');TE=SG[5][1]+.75
@@ -52,7 +52,7 @@ def layers():
         cur['w'].append(q);cur['b']=b
     ft=N(52,700)
     for i,c in enumerate(cp):
-        e=min(c['b']+.45,cp[i+1]['a'] if i+1<len(cp) else 99);tx=' '.join(c['w'])
+        e=min(c['b']+.45,cp[i+1]['a']-.05 if i+1<len(cp) else 99);tx=' '.join(c['w'])
         def f_(d,tx=tx):m=d.textlength(tx,font=ft);d.rectangle((540-m/2-22,1426,540+m/2+22,1500),fill=(0,0,0,165));d.text((540,1463),tx,font=ft,fill='white',anchor='mm')
         Lr.append((layer(f_),c['a']-.05,-e))   # negative end = hard cut
     return Lr
@@ -64,11 +64,23 @@ class R:
             pth=f"/tmp/lq/{nm}_{hashlib.md5((nm+S.src(nm)).encode()).hexdigest()[:12]}.npy"
             if not os.path.exists(pth):np.save(pth,S.fin(fn()))
             s.SH[nm]=np.load(pth)
+        z=np.zeros((S.nz,S.ny,S.nx,5),'u1');s.CO={}
+        sig=hashlib.md5(open(HERE+'/shapes.py').read().encode()).hexdigest()[:12]
+        for nm in S.ALL:
+            if nm not in S.CALL:s.CO[nm]=z;continue
+            pth=f'/tmp/lq/col_{nm}_{sig}.npy'
+            if not os.path.exists(pth):np.save(pth,S.cfin(S.CALL[nm]()))
+            s.CO[nm]=np.load(pth)
         s.N=noises();s.g=np.empty((S.nz,S.ny,S.nx),'f4');s.L=layers()
     def frame(s,t):
         p,n,k,m,u,(yw,pt,wa)=state(t);i=[c[1] for c in CUES];am=.0035+.05*m+(.009*np.exp(-max(u-1,0)*3) if u<4 else 0);q=[am*np.sin(t*a+b) for a,b in((2.3,0),(1.9,2),(2.9,4))]
         dr=drops(t,m,u,int(max(k_ for k_,(a,_) in enumerate(CUES) if t>=a)));C.blend(s.g,s.SH[p],s.SH[n],k,.085*m,*s.N,*q,dr,len(dr),S.nx,S.ny,S.nz,S.ox,S.oy,S.oz,S.h,.16)
         fr=np.empty((H,W,3),'u1');gl=rg(t,TN,TN+.18)*(1-rg(t,TE,TE+.15))*(1+.08*np.sin(t*5));yaw=yw+.1*np.sin(t*.55)
+        # a named colour arrives on its word; an obvious colour arrives with the shape
+        a0=max(a for a,_ in CUES if t>=a);kc=rg(u,.3,.85);rv=rm=rg(t,a0+.2,a0+1.05)
+        if n=='bld':rv=rg(t,w('berjalur')+.1,w('putih')+.35);rm=0
+        if n=='dome':rv=1.;kc=rg(u,.0,.05);rm=rg(t,w('warna')-.05,w('emas')+.35)
+        sea=rg(t,w('laut')-1.2,w('laut')+.5)*(1-rg(t,w('siapa')-.25,w('siapa')+.7));C.colour(s.CO[p],s.CO[n],kc,rv,rm,sea)
         zoom=5.6-.35*rg(t,TN-.1,TN+1.2)*(1-rg(t,TE,TE+.6));C.render(fr,W,H,s.g,S.nx,S.ny,S.nz,S.ox,S.oy,S.oz,S.h,t,yaw,pt+.05,zoom,-.12,wa,gl,.085,.52,.27)
         for l,a,b in s.L:
             if b<0:over(fr,l,1. if a<=t<-b else 0)

@@ -10,13 +10,8 @@ def put(y,a,g):
     i=max(0,int(a*sr));y=y[:max(0,n-i)];m[i:i+len(y)]+=g*y
 def bub(f,d,up=1.9):   # one bubble: rising resonant blip
     q=np.arange(int(d*sr))/sr;fr=f*(1+(up-1)*(q/d)**1.6);return np.sin(2*np.pi*np.cumsum(fr)/sr)*np.exp(-q*5/d)*np.minimum(1,q/.004)
-def swish(d=.85):      # thick liquid pull: moving band of noise
-    k=int(d*sr);x=rng.standard_normal(k);o=np.zeros(k);N=12
-    for i in range(N):
-        c=260+900*np.sin(np.pi*(i+.5)/N);a=i*k//N;w_=np.zeros(k);s=k//N;lo,hi=max(0,a-s),min(k,a+2*s);w_[lo:hi]=np.hanning(hi-lo);o+=ss.sosfilt(ss.butter(2,[c*.7,c*1.4],'band',fs=sr,output='sos'),x)*w_
-    return o/np.abs(o).max()*np.sin(np.pi*np.arange(k)/k)**.8
 for j,c in enumerate(C):
-    put(swish(),c-.1,.13);put(bub(95,.34,.6),c+.02,.17)
+    put(bub(95,.34,.6),c+.02,.17)
     for i in range(7):put(bub(rng.uniform(190,620),rng.uniform(.05,.13),rng.uniform(1.4,2.4)),c+.08+.6*rng.random(),rng.uniform(.03,.075))
 for i in range(3):       # drips match the falling drops on screen
     k=0

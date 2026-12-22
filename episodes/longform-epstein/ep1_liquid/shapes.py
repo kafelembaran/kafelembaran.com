@@ -115,3 +115,75 @@ def src(n):
     for k in('frame_','bld','frame','extr','m2','text'):
         if k+'(' in s and k!=f.__name__:s+=inspect.getsource(globals()[k])
     return s
+
+# ---------------- colours: (rgb 0-1, weight, metal) per voxel
+WHITE=(.93,.94,.95);GOLD=(.98,.74,.22);DK=(.10,.11,.13);RED=(.80,.07,.05)
+def vol(w=1.):
+    c=np.zeros((nz,ny,nx,5),'f4');c[...,3]=w;return c
+def put(c,mask,rgb,w=1.,m=0.):
+    c[np.broadcast_to(mask,c.shape[:3])]=(*rgb,w,m)
+def c_none():return vol(0)
+def c_plane():
+    x,y,z=rot(X,Y-.12,Z,-.95,.2,.16);x,y,z=x/1.12,y/1.12,z/1.12;ax=abs(x);c=vol();put(c,True,WHITE)
+    put(c,(abs(y+.004)<.017)&(ax>.06)&(ax<.16)&(z<.6)&(z>-.62),RED);put(c,(y>.085)&(z<-.52)&(ax<.07),RED)
+    for a,b in((.33,.12),(.62,-.04)):put(c,cap(ax,y,z,(a,-.13,b+.14),(a,-.125,b-.1),.062,.05)<.012,(.20,.24,.30))
+    put(c,(z>.66)&(z<.765)&(y>.045)&(y<.1),(.03,.05,.08));return c
+def c_doc():
+    x,y,z=rot(X,Y-.1,Z,.3,-.08,-.06);c=vol();put(c,True,(.95,.89,.74))
+    def l(d,P):
+        d.rectangle([P(-.45,.62),P(.12,.5)],fill=255)
+        for i,w in enumerate((.9,.82,.9,.6,.9,.74)):y0=.34-i*.13;d.rectangle([P(-.45,y0),P(-.45+w,y0-.05)],fill=255)
+    g=lambda q:np.broadcast_to(q,(nz,ny,nx))
+    # masks were cut on the grid plane, so test them in the same plane
+    put(c,(g(m2(l))<.006)&(z>-.0),(.09,.08,.09));put(c,(abs(L(X-.3,Y+.58)-.12)<.036)&(z>-.0),RED);return c
+def fcol(c,x,y,z,s,own):
+    x,y,z=x/s,y/s,z/s;put(c,own,GOLD,1,1);ins=own&(abs(x)<.475)&(abs(y)<.635)&(z>-.12);put(c,ins,(.38,.68,.90))
+    t1=(y<(.12-1.15*abs(x+.13)));t2=(y<(-.12-1.1*abs(x-.24)));put(c,ins&t2,(.30,.58,.30));put(c,ins&t1,(.16,.42,.26));put(c,ins&(L(x-.2,y-.36)<.125),(1,.80,.18))
+def c_frame(pic=True):
+    c=vol();x,y,z=rot(X,Y-.1,Z,-.28,0,0)
+    if pic:fcol(c,x,y,z,1.02,np.ones_like(X,bool))
+    else:put(c,True,GOLD,1,1)
+    return c
+def c_three():
+    c=vol()
+    for cx,cy,cz,a in((-.86,-.02,-.12,.5),(.86,-.02,-.12,-.5),(0,.14,.16,0)):
+        x,y,z=rot(X-cx,Y-cy,Z-cz,-a,0,0);fcol(c,x,y,z,.6,(X<-.43) if cx<0 else (X>.43) if cx>0 else abs(X)<=.43)
+    return c
+def c_cloth():
+    c=vol();put(c,True,(.055,.055,.065));f=.085*np.sin(X*9+.8*np.sin((Y-.05)*2))*(.35+.65*np.clip((.8-(Y-.05))/1.4,0,1));z=Z-f
+    def orn(d,P):
+        def rc(a,b,w=6):d.rectangle([P(-a,b[1]),P(a,b[0])],outline=255,width=w)
+        rc(.6,(-.68,.76),9);rc(.52,(.42,.62),7);rc(.52,(-.56,-.36),7)
+        def st(cx,cy,r,w):
+            for k in(0,np.pi/4):d.line([P(cx+r*np.cos(k+i*np.pi/2),cy+r*np.sin(k+i*np.pi/2)) for i in range(5)],fill=255,width=w,joint='curve')
+        for i in range(6):st(-.42+i*.168,.52,.07,5);st(-.42+i*.168,-.46,.07,5)
+        st(0,.05,.3,11);st(0,.05,.17,9);q=P(0,.05);d.ellipse([q[0]-17,q[1]-17,q[0]+17,q[1]+17],fill=255)
+    put(c,(np.broadcast_to(m2(orn),(nz,ny,nx))<.007)&(z>.02),GOLD,1,1);return c
+def c_island():
+    c=vol();n=.03*np.sin(9*X+2)*np.sin(11*Z);put(c,True,(.90,.78,.52));put(c,Y+.6*n>-.85,(.22,.48,.24));pass
+    for px,pz,H,b,s in((-.12,.05,.5,.22,1.15),(.42,-.12,.12,.16,.85)):
+        y0=-.72;pts=[(px+b*(i/8)**2,y0+(H-y0)*i/8,pz) for i in range(9)];tx,ty,tz=pts[-1];cr=(L(X-tx,Y-ty,Z-tz)<.62*s)&(Y>ty-.4*s)&(Y>-.62);put(c,cr,(.16,.56,.24))
+        tr=np.minimum.reduce([cap(X,Y,Z,pts[i],pts[i+1],.045) for i in range(8)]);put(c,(tr<.02)&(Y<ty-.03)&(Y>-.8),(.52,.34,.20))
+        for a in(0,2.1,4.2):put(c,L(X-tx-.055*np.cos(a),Y-ty+.05,Z-tz-.055*np.sin(a))<.055,(.36,.20,.10))
+    return c
+def c_bld(dome):
+    x,y,z=rot(X,Y,Z,.42);c=vol();put(c,True,WHITE);put(c,(np.sin((y+.12)*2*np.pi/.2)<0)&(y<-.15)&(y>-.96)&(abs(x)<.65)&(abs(z)<.535),(.12,.42,.95))
+    for a in(-.62,.62):put(c,(L(x-a,z-.52)<.085)&(y>-1),WHITE)
+    ar=lambda cx,w,y0,H:np.minimum(rb(x-cx,y-(y0+H/2),z*0,w,H/2,1,.005),L(x-cx,y-(y0+H))-w)
+    a=ar(0,.17,-1,.45);put(c,(a<.045)&(z>.44)&(z<.62),WHITE);put(c,(a<.002)&(z>.36)&(z<.62),(.50,.28,.14))
+    for cx in(-.38,.38):a=ar(cx,.085,-.66,.2);put(c,(a<.035)&(z>.44)&(z<.62),WHITE);put(c,(a<.002)&(z>.36)&(z<.62),(1,.72,.24))
+    put(c,y<-.945,(.72,.66,.56),.85)
+    if dome:put(c,(y>.045)&(L(x,z)<.5),GOLD,1,1)
+    return c
+def c_man():
+    c=vol();put(c,True,(.03,.03,.035),.62);g=lambda q:np.broadcast_to(q,(nz,ny,nx));F_=Z>.05
+    def v_(dw,P):dw.polygon([P(-.15,.09),P(-.02,-.6),P(.02,-.6),P(.15,.09)],fill=255)
+    def t_(dw,P):dw.polygon([P(-.045,.03),P(.045,.03),P(.03,-.07),P(.075,-.46),P(0,-.57),P(-.075,-.46),P(-.03,-.07)],fill=255)
+    def l_(dw,P):
+        for s in(-1,1):dw.polygon([P(s*.17,.08),P(s*.3,-.12),P(s*.23,-.2),P(s*.27,-.25),P(s*.03,-.66),P(s*.02,-.6)],fill=255)
+    put(c,(g(m2(v_))<0)&F_,(.94,.94,.93));put(c,(g(m2(l_))<.004)&F_,(.03,.03,.035),.85);put(c,(g(m2(t_))<.004)&F_,(.90,.05,.04));return c
+CALL={'plane':c_plane,'doc':c_doc,'frame':c_frame,'three':c_three,'empty':lambda:c_frame(False),'cloth':c_cloth,'island':c_island,'bld':lambda:c_bld(False),'dome':lambda:c_bld(True),'man':c_man}
+def cfin(c):
+    from scipy.ndimage import gaussian_filter
+    for i in range(5):c[...,i]=gaussian_filter(c[...,i],.95)
+    return (np.clip(c,0,1)*255+.5).astype('u1').copy(order='C')
