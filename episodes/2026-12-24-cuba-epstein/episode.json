@@ -1,0 +1,629 @@
+{
+ "slug": "kafelembaran-cuba-epstein",
+ "date": "2026-12-24",
+ "style": "kopitiam",
+ "title": [
+  "Perang untuk tutup",
+  "fail Epstein?"
+ ],
+ "book": {
+  "title": "",
+  "author": "",
+  "shopee": ""
+ },
+ "outro_slip": [
+  "Tonton di YouTube",
+  "Fail Arkib",
+  "Episod 1: Siapakah Jeffrey Epstein?",
+  "Kafe Lembaran"
+ ],
+ "intro_say": "Biar saya terangkan isu ini... di antara dua hirupan kopi.",
+ "outro_say": "Tapi siapa sebenarnya Jeffrey Epstein, sampai failnya boleh buat orang syak satu perang? Jawapannya bermula dalam Fail Arkib, Episod Satu. Tonton sekarang, di YouTube Kafe Lembaran.",
+ "max_gap": 0.85,
+ "voice_tempo": 1.0,
+ "post": {
+  "political": true,
+  "book": false,
+  "platforms": [
+   "tiktok",
+   "youtube"
+  ],
+  "tiktok": "commercial OFF",
+  "manual_upload": true
+ },
+ "scenes": [
+  {
+   "head": {
+    "kind": "type",
+    "text": "Tengok tarikh ni",
+    "sub": "satu demi satu"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Fail dan perang",
+    "items": [
+     [
+      "Fail",
+      "on",
+      0.3
+     ],
+     [
+      "Perang",
+      "on",
+      0.6
+     ],
+     [
+      "Fail",
+      "on",
+      0.9
+     ],
+     [
+      "Perang",
+      "on",
+      1.2
+     ],
+     [
+      "Fail",
+      "on",
+      1.5
+     ],
+     [
+      "?",
+      "on",
+      1.8
+     ]
+    ],
+    "cols": 2
+   },
+   "say": [
+    "Cuba tengok tarikh-tarikh ni."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "19 Nov 2025",
+    "sub": "fail"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_boxes.jpg",
+    "label": "Kotak dokumen arkib (gambar hiasan)",
+    "credit": "Foto: The National Archives UK, CC BY 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Sembilan belas November, tahun lepas.",
+    "Undang-undang fail Epstein diluluskan."
+   ],
+   "source": "AP; NPR, 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "3 Jan 2026",
+    "sub": "perang"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_map_ven.jpg",
+    "label": "Peta Venezuela",
+    "credit": "Data peta: Natural Earth",
+    "dur": 9
+   },
+   "say": [
+    "Tiga Januari.",
+    "Amerika serang Venezuela."
+   ],
+   "source": "IBTimes, Jan 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "30 Jan 2026",
+    "sub": "fail"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "3",
+    "unit": "juta",
+    "sub": "muka surat fail Epstein keluar",
+    "at": 1.6
+   },
+   "say": [
+    "Tiga puluh Januari.",
+    {
+     "say": "Tiga juta muka surat fail Epstein keluar.",
+     "show": "*3 juta* muka surat fail Epstein keluar."
+    }
+   ],
+   "source": "NPR; PBS, 30 Jan 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "28 Feb 2026",
+    "sub": "perang"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_tehran.jpg",
+    "label": "Tehran, Iran (gambar arkib 2007)",
+    "credit": "Foto: Amir1140, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Dua puluh lapan Februari.",
+    "Amerika dan Israel bom Iran."
+   ],
+   "source": "Bloomberg; International IDEA, Feb 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "17 Dis 2026",
+    "sub": "fail"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_capitol.jpg",
+    "label": "Kongres Amerika (gambar hiasan)",
+    "credit": "Foto: Diego Delso, CC BY-SA 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Tujuh belas Disember.",
+    "Kongres tolak veto Trump,",
+    "tentang fail Epstein yang kedua."
+   ],
+   "source": "TheWrap; Axios, 17 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "22 Dis 2026",
+    "sub": "marin ke Cuba"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_ship.jpg",
+    "label": "Kapal amfibi Amerika (gambar arkib 2003)",
+    "credit": "Foto: Tentera Laut AS, domain awam",
+    "dur": 9
+   },
+   "say": [
+    "Dan dua puluh dua Disember.",
+    "Amerika dilaporkan hantar ratusan tentera,",
+    "kebanyakannya marin... ke Cuba."
+   ],
+   "source": "AP; ABC News, 22 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Fail. Perang.",
+    "sub": "berulang"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "",
+    "items": [
+     [
+      "Fail",
+      "on",
+      0.5
+     ],
+     [
+      "Perang",
+      "on",
+      1.4
+     ],
+     [
+      "Fail",
+      "on",
+      2.6
+     ],
+     [
+      "Perang",
+      "on",
+      3.5
+     ],
+     [
+      "Fail",
+      "on",
+      4.4
+     ]
+    ],
+    "cols": 2
+   },
+   "say": [
+    "Fail.",
+    "Perang.",
+    "Fail.",
+    "Perang.",
+    "Fail..."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kebetulan?",
+    "sub": "atau tidak"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Kebetulan?"
+    ],
+    "size": 96
+   },
+   "say": [
+    "Kebetulan?"
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Setakat hari ini",
+    "sub": "24 Dis 2026"
+   },
+   "panel": {
+    "type": "photo",
+    "file": "photos/keep_havana.jpg",
+    "label": "Havana, Cuba (gambar arkib)",
+    "credit": "Foto: Ilgın Çelikdemir, CC BY 3.0, Wikimedia Commons",
+    "dur": 9
+   },
+   "say": [
+    "Setakat hari ini, Amerika belum serang Cuba.",
+    "Trump pun belum buat keputusan muktamad."
+   ],
+   "source": "The New York Times, dipetik bdnews24, 24 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Kata pegawai AS",
+    "sub": "cuma latihan"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "\"Latihan\"",
+     "di Guantanamo"
+    ],
+    "size": 72
+   },
+   "say": [
+    "Pegawai Amerika kata, tentera tu cuma pergi berlatih,",
+    "di pangkalan mereka di Guantanamo."
+   ],
+   "source": "AP; ABC News, 22 Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Taylor Greene",
+    "sub": "bekas ahli Kongres"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Marjorie",
+     "Taylor Greene",
+     "Republikan"
+    ],
+    "size": 66
+   },
+   "say": [
+    "Tapi sehari selepas veto ditolak,",
+    "bekas ahli Kongres Republikan, Marjorie Taylor Greene, keluarkan satu video."
+   ],
+   "source": "National Security Journal; IBTimes, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Apa dia tulis",
+    "sub": "18 Dis 2026"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "\"Gangguan",
+     "besar\""
+    ],
+    "size": 76
+   },
+   "say": [
+    "Dia tulis, kerajaan Trump perlukan gangguan besar, untuk ubah berita."
+   ],
+   "source": "National Security Journal; IBTimes, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Ramalan Greene",
+    "sub": "bukan fakta"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Ramalan Greene",
+    "items": [
+     [
+      "Mungkin perang",
+      "on",
+      1.2
+     ],
+     [
+      "Sasaran: Cuba",
+      "on",
+      2.8
+     ],
+     [
+      "Alasan: komunis",
+      "on",
+      5.6
+     ],
+     [
+      "Iran juga",
+      "on",
+      9.4
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Ramalannya?",
+    "Mungkin perang.",
+    "Sasaran paling mungkin, Cuba.",
+    "Alasannya nanti, nak selamatkan rakyat Cuba daripada komunis.",
+    "Dan Iran pun mungkin diserang lagi."
+   ],
+   "source": "National Security Journal; IBTimes, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Marco Rubio",
+    "sub": "dakwaan Greene"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Rubio",
+     "untung politik?",
+     "(dakwaan)"
+    ],
+    "size": 66
+   },
+   "say": [
+    "Dia juga dakwa, Setiausaha Negara, Marco Rubio, boleh dapat untung politik,",
+    {
+     "say": "kalau dia bertanding jadi presiden pada dua ribu dua puluh lapan.",
+     "show": "kalau dia bertanding jadi presiden pada *2028*."
+    }
+   ],
+   "source": "National Security Journal; IBTimes, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Tiada bukti",
+    "sub": "ramalan sahaja"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Ramalan,",
+     "bukan bukti"
+    ],
+    "size": 80
+   },
+   "say": [
+    "Itu ramalan Greene.",
+    "Dia tak tunjuk sebarang bukti."
+   ],
+   "source": "National Security Journal; IBTimes, Dis 2026"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Bukan seorang",
+    "sub": "tinjauan Mac 2026"
+   },
+   "panel": {
+    "type": "bignum",
+    "num": "52%",
+    "unit": "",
+    "sub": "bakal pengundi percaya|(1,272 orang, 6-8 Mac)",
+    "at": 4.2
+   },
+   "say": [
+    "Tapi bukan dia seorang yang curiga.",
+    {
+     "say": "Satu tinjauan dapati, lima puluh dua peratus responden percaya,",
+     "show": "Satu tinjauan dapati, *52%* responden percaya,"
+    },
+    "perang Iran sebahagiannya untuk alih perhatian daripada Epstein."
+   ],
+   "source": "Data for Progress, dibiayai Drop Site dan Zeteo"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Wag the dog",
+    "sub": "nama taktik ni"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Ekor yang",
+     "goyangkan",
+     "anjing"
+    ],
+    "size": 80
+   },
+   "say": [
+    "Hirup kopi dulu...",
+    "Taktik ni ada nama.",
+    "Wag the dog.",
+    "Ekor yang goyangkan anjing."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Tahun 1998",
+    "sub": "Bill Clinton"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Tuduhan",
+     "yang sama"
+    ],
+    "size": 70
+   },
+   "say": [
+    {
+     "say": "Tahun sembilan belas sembilan puluh lapan, Bill Clinton pun kena tuduhan sama.",
+     "show": "Tahun *1998*, Bill Clinton pun kena tuduhan sama."
+    }
+   ],
+   "source": "FPRI, 2017"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "3 hari kemudian",
+    "sub": "Ogos 1998"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Ogos 1998",
+    "items": [
+     [
+      "Mengaku: Lewinsky",
+      "on",
+      1.2
+     ],
+     [
+      "Bom Sudan",
+      "on",
+      4.0
+     ],
+     [
+      "Bom Afghanistan",
+      "on",
+      4.8
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Tiga hari selepas dia mengaku tentang Monica Lewinsky,",
+    "Amerika bom Sudan dan Afghanistan."
+   ],
+   "source": "FPRI, 2017"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Tapi...",
+    "sub": "tarikh bukan bukti"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Tarikh dekat",
+     "bukan bukti"
+    ],
+    "size": 76
+   },
+   "say": [
+    "Tapi, tarikh yang dekat bukan bukti.",
+    "Senarai tadi pun memilih tarikh."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Hujah menentang",
+    "sub": "dua sebelah"
+   },
+   "panel": {
+    "type": "chips",
+    "title": "Yang tak masuk senarai",
+    "items": [
+     [
+      "Iran: Jun 2025",
+      "on",
+      0.8
+     ],
+     [
+      "Cuba: awal 2026",
+      "on",
+      5.4
+     ],
+     [
+      "\"Mengarut\"",
+      "on",
+      9.6
+     ]
+    ],
+    "cols": 1
+   },
+   "say": [
+    "Amerika dah bom Iran sejak Jun tahun lepas,",
+    "sebelum undang-undang Epstein wujud.",
+    "Tekanan terhadap Cuba pula bermula sejak awal tahun.",
+    "Dan bila ditanya pasal Iran,",
+    "Rumah Putih kata teori ni mengarut."
+   ],
+   "source": "ABC News; WiredJa; The Guardian, dipetik Raw Story"
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Dua kemungkinan",
+    "sub": "anda pilih"
+   },
+   "panel": {
+    "type": "versus",
+    "left": {
+     "text": "Perang untuk|tutup cerita",
+     "note": "kemungkinan 1"
+    },
+    "right": {
+     "text": "Cerita dan perang|kebetulan bertembung",
+     "note": "kemungkinan 2"
+    }
+   },
+   "say": [
+    "Jadi, ada dua kemungkinan.",
+    "Perang untuk tutup cerita.",
+    "Atau cerita yang kebetulan bertembung dengan perang."
+   ]
+  },
+  {
+   "head": {
+    "kind": "type",
+    "text": "Soalan untuk anda",
+    "sub": "tulis di komen"
+   },
+   "panel": {
+    "type": "text",
+    "lines": [
+     "Yang mana",
+     "satu?"
+    ],
+    "size": 80
+   },
+   "say": [
+    "Pada pendapat anda, yang mana satu?",
+    "Tulis di komen."
+   ]
+  }
+ ]
+}
